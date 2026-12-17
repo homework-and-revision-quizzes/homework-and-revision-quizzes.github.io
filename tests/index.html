@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests: data check and engine</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Verdana, Arial, sans-serif; font-size: 18px; line-height: 1.6; background: #fbf8f1; color: #1f1f1f; max-width: 70ch; margin: 2rem auto; padding: 0 1rem; }
+  li { margin: .25rem 0; } .fail { font-weight: 700; } pre { white-space: pre-wrap; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Tests: data check and engine</h1>
+<p>Checks every data file listed in <code>data/tests.json</code>, then runs the engine tests on the Year 13 file. Open this page through a local server, as for the site.</p>
+<p id="total" role="status">Running.</p>
+<ol id="list"></ol>
+</main>
+<script src="../js/engine.js"></script>
+<script src="harness.js"></script>
+<script src="engine.test.js"></script>
+<script>
+(async function () {
+  var total = document.getElementById('total'), list = document.getElementById('list');
+  try {
+    var cat = (await (await fetch('../data/tests.json')).json()).tests, y13 = null;
+    for (var t of cat) {
+      var raw = await (await fetch('../' + t.file)).json();
+      runValidation(raw, t.expect, t.id);
+      if (t.id === 'y13-ethics') y13 = raw;
+    }
+    if (y13) runEngineTests(y13);
+  } catch (e) { total.textContent = 'Could not load the data: ' + e.message; return; }
+  var fails = 0;
+  T.results.forEach(function (r) {
+    var li = document.createElement('li');
+    li.textContent = (r.ok ? 'Pass: ' : 'Fail: ') + r.name;
+    if (!r.ok) { fails++; li.className = 'fail'; var p = document.createElement('pre'); p.textContent = r.msg; li.appendChild(p); }
+    list.appendChild(li);
+  });
+  total.textContent = (T.results.length - fails) + ' passed, ' + fails + ' failed.';
+})();
+</script>
+</body>
+</html>
