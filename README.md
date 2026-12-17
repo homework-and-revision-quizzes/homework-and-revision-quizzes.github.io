@@ -1,6 +1,11 @@
-# Adaptive self-test (Year 13 Ethics)
+# Adaptive revision self-tests
 
-A static revision self-test. Students answer the 72 questions with no feedback. They then see their score and which misconceptions their answers point to, and get a second go at exactly those ideas, with feedback after each answer.
+One engine, many tests. Live at https://homework-and-revision-quizzes.github.io/
+
+- Year 13 Ethics: https://homework-and-revision-quizzes.github.io/?test=y13-ethics
+- Year 12 Ethics: https://homework-and-revision-quizzes.github.io/?test=y12-ethics
+
+A static revision self-test. Students answer the questions with no feedback. They then see their score and which misconceptions their answers point to, and get a second go at exactly those ideas, with feedback after each answer.
 
 Plain HTML, CSS and JavaScript. There's no framework, no build step, no backend and no outside requests. Answers are kept only in the browser's `localStorage`.
 

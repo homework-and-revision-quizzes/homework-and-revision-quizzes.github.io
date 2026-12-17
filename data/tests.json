@@ -3,7 +3,26 @@
     {
       "id": "y13-ethics",
       "file": "data/y13-ethics.json",
-      "expect": { "questions": 72, "sections": 8, "topics": 16, "misconceptions": 19, "followups": 38 }
+      "title": "Year 13 Ethics",
+      "expect": {
+        "questions": 72,
+        "sections": 8,
+        "topics": 16,
+        "misconceptions": 19,
+        "followups": 38
+      }
+    },
+    {
+      "id": "y12-ethics",
+      "file": "data/y12-ethics.json",
+      "title": "Year 12 Ethics",
+      "expect": {
+        "questions": 50,
+        "sections": 3,
+        "topics": 12,
+        "misconceptions": 15,
+        "followups": 0
+      }
     }
   ]
 }

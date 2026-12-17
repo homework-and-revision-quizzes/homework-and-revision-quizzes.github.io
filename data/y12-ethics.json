@@ -1,0 +1,1309 @@
+{
+ "title": "Year 12 Ethics: 50-question knowledge check",
+ "key": "CACCDDCAADAACBDDBCBBAABBDDBDCBCDCBACCBAABDBCADABAD",
+ "sections": [
+  [
+   "ETHICAL TERMS",
+   0
+  ],
+  [
+   "NATURAL LAW",
+   10
+  ],
+  [
+   "SITUATION ETHICS",
+   30
+  ]
+ ],
+ "topics": [
+  [
+   "ETHICAL TERMS",
+   "A. What is ethics?",
+   0
+  ],
+  [
+   "ETHICAL TERMS",
+   "B. Objective and subjective",
+   3
+  ],
+  [
+   "ETHICAL TERMS",
+   "C. Absolutism and relativism",
+   5
+  ],
+  [
+   "ETHICAL TERMS",
+   "D. Deontological and teleological",
+   7
+  ],
+  [
+   "NATURAL LAW",
+   "E. Telos: Aristotle and Aquinas",
+   10
+  ],
+  [
+   "NATURAL LAW",
+   "F. The four tiers of law",
+   15
+  ],
+  [
+   "NATURAL LAW",
+   "G. Primary and secondary precepts",
+   20
+  ],
+  [
+   "NATURAL LAW",
+   "H. Double effect and evaluating natural law",
+   25
+  ],
+  [
+   "SITUATION ETHICS",
+   "I. Fletcher’s three approaches and agape",
+   30
+  ],
+  [
+   "SITUATION ETHICS",
+   "J. The six propositions",
+   35
+  ],
+  [
+   "SITUATION ETHICS",
+   "K. The four working principles and conscience",
+   40
+  ],
+  [
+   "SITUATION ETHICS",
+   "L. Evaluating situation ethics",
+   45
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "stem": "Ben says: ‘Obviously you should turn the tram. Everyone would.’ Amira asks: ‘But why is it right?’ What is Amira doing that Ben is not?",
+   "options": [
+    "Showing that the tram case has no right answer",
+    "Giving a subjective opinion in place of an objective fact",
+    "Asking for the reasons behind a moral belief, which is the work of ethics",
+    "Applying a rule without looking at the consequences"
+   ],
+   "answer": "C",
+   "tags": [
+    "M2",
+    "M2",
+    "correct",
+    "M4"
+   ],
+   "notes": [
+    "Amira is not saying there is no answer; she is asking what reason makes turning the tram right.",
+    "Amira gives no opinion at all; she asks Ben to justify his.",
+    "Ethics asks for the reasons behind what we believe is right, which is exactly what Amira's 'why?' does.",
+    "Amira applies no rule; following a rule whatever the consequences would be deontological reasoning, and she is only asking a question."
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "Natural law and situation ethics are both normative theories. What does that mean?",
+   "options": [
+    "They set out how we ought to act and decide what is right",
+    "They describe how most people in a society actually behave",
+    "They examine what moral words such as ‘good’ really mean",
+    "They deal with one practical issue, such as euthanasia"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M1",
+    "M1",
+    "M1"
+   ],
+   "notes": [
+    "Normative theories tell us how we ought to act and how to work out what is right.",
+    "Describing how people actually behave is a factual survey; normative theories say how we ought to behave.",
+    "Asking what moral words like 'good' mean is meta-ethics, a different level that you will study in depth next year.",
+    "Dealing with one practical issue such as euthanasia is applied ethics, which uses normative theories but is not one."
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "Which of these is a question in meta-ethics?",
+   "options": [
+    "Is it right for a business to pay as little tax as the law allows?",
+    "Should we judge an action by its results or by duty?",
+    "What do we mean when we call an action ‘good’?",
+    "How many people in Britain think that lying is wrong?"
+   ],
+   "answer": "C",
+   "tags": [
+    "M1",
+    "M1",
+    "correct",
+    "M1"
+   ],
+   "notes": [
+    "Asking whether a business practice is right is applied ethics, because it takes one practical issue.",
+    "Choosing between results and duty is a normative question about how we should decide what is right.",
+    "Meta-ethics asks what moral words such as 'good' mean; well spotted, as you will not study it in depth until next year.",
+    "Counting how many people hold a view is a factual survey, not a question in ethics at all."
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "Which statement treats morality as objective?",
+   "options": [
+    "Torture is wrong for me, but it may well be right for you or for others",
+    "Torture is wrong because the society I live in strongly disapproves of it",
+    "Torture is wrong whether or not anyone believes that it is",
+    "Torture is wrong because I find it upsetting"
+   ],
+   "answer": "C",
+   "tags": [
+    "M2",
+    "M2",
+    "correct",
+    "M2"
+   ],
+   "notes": [
+    "'Wrong for me, right for you' makes morality depend on the person, which is subjective.",
+    "If society's disapproval makes it wrong, morality depends on what a group thinks, so it is not objective.",
+    "Objective means true whatever anyone believes, like a fact that holds even if nobody accepts it.",
+    "Finding something upsetting is a feeling about it, so this makes morality subjective."
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Which claim would a subjectivist make and an objectivist reject?",
+   "options": [
+    "Some acts are wrong even if a whole society approves of them",
+    "Reason can discover moral truths that hold for everyone",
+    "A moral belief can be mistaken, just as a factual belief can",
+    "A moral judgement only reports the view of whoever makes it"
+   ],
+   "answer": "D",
+   "tags": [
+    "M2",
+    "M2",
+    "M2",
+    "correct"
+   ],
+   "notes": [
+    "This is the objectivist's claim: something can be wrong even when everyone approves of it.",
+    "Moral truths that hold for everyone are objective, so a subjectivist would reject this.",
+    "A belief can only be mistaken if there is a truth to get wrong, which is the objectivist view.",
+    "For a subjectivist, a moral judgement just reports the speaker's view, with no further fact behind it."
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "Which of these is an absolutist claim?",
+   "options": [
+    "Killing is wrong in most cases, but each case must be judged on its merits",
+    "Whether killing is wrong depends on the culture you live in",
+    "Killing is wrong only when it leads to more harm than good",
+    "Killing an innocent person is always wrong, whatever the situation or outcome"
+   ],
+   "answer": "D",
+   "tags": [
+    "M3",
+    "M3",
+    "M3",
+    "correct"
+   ],
+   "notes": [
+    "'Most cases' and 'judged on its merits' allow exceptions, which is a relativist position, not an absolutist one.",
+    "Making right and wrong depend on culture is a form of relativism.",
+    "Judging killing by its results makes the answer depend on the situation, so it is not absolutist.",
+    "Absolutists hold that some acts are always wrong, whatever the situation or outcome."
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "An absolutist and a relativist both say that lying is usually wrong. Where do they disagree?",
+   "options": [
+    "On whether telling lies usually has bad consequences for other people",
+    "On whether morality comes from God",
+    "On whether lying could ever be right in a particular situation",
+    "On whether most people tell lies"
+   ],
+   "answer": "C",
+   "tags": [
+    "none",
+    "M5",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "Both can agree that lying usually harms people; that is a fact about consequences, not their disagreement.",
+    "Absolutists and relativists can each be religious or not; the split is about exceptions, not about God.",
+    "The absolutist says lying is never right; the relativist says it depends on the situation.",
+    "How many people lie is a fact about behaviour, and both sides could accept it."
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "What makes an ethical theory teleological?",
+   "options": [
+    "It judges an act by the end or outcome it brings about",
+    "It judges an act by whether it follows a duty or a rule",
+    "It is based on belief in God",
+    "It says that right and wrong are a matter of personal opinion"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M4",
+    "M5",
+    "M2"
+   ],
+   "notes": [
+    "Teleological theories judge an act by its end or outcome; telos means 'end'.",
+    "Judging an act by duty or rule is the deontological approach, the opposite of teleological.",
+    "Belief in God does not decide this: natural law and situation ethics are both religious but are classified differently.",
+    "That is subjectivism; a teleological theory still claims there is a right answer, found in the outcome."
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Which pairing matches the way the two theories are usually classified?",
+   "options": [
+    "Natural law is deontological; situation ethics is teleological",
+    "Natural law is teleological; situation ethics is deontological",
+    "Both are deontological, because both are Christian theories",
+    "Both are teleological, because both judge an act only by its results"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M4",
+    "M5",
+    "M4"
+   ],
+   "notes": [
+    "Natural law judges the act against its precepts (deontological); situation ethics judges by the most loving outcome (teleological).",
+    "Natural law starts from telos, but it judges acts by precepts; situation ethics judges by the loving outcome, so it is the teleological one.",
+    "Being Christian does not make a theory deontological: Fletcher's theory is Christian and judges by outcomes.",
+    "Natural law does not judge only by results; some acts break a precept whatever good follows."
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "Which line of reasoning about the tram and the surgeon is deontological?",
+   "options": [
+    "Turn the tram: five deaths are a worse outcome than one",
+    "Kill the one patient: five lives saved is the better result",
+    "Do whatever leads to the most loving outcome for everyone involved",
+    "The surgeon must not kill one patient to save five: the duty not to harm comes first"
+   ],
+   "answer": "D",
+   "tags": [
+    "M4",
+    "M4",
+    "M4",
+    "correct"
+   ],
+   "notes": [
+    "Comparing outcomes, five deaths against one, is teleological reasoning.",
+    "'The better result' is reasoning from consequences, so this is teleological.",
+    "Aiming at the most loving outcome is Fletcher's situation ethics, which is teleological.",
+    "It appeals to a duty not to harm that holds whatever the numbers, which is Foot's point about the surgeon."
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "What did Aristotle mean by telos?",
+   "options": [
+    "The end or purpose that a thing aims at by its nature",
+    "The rule that a thing has been commanded to follow by its maker",
+    "The pleasure or satisfaction that a thing produces when it is used",
+    "The cause that first brought a thing into being"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M6",
+    "M6",
+    "M6"
+   ],
+   "notes": [
+    "Telos is the end or purpose a thing aims at by its nature, like an acorn becoming an oak.",
+    "Telos is not a command from outside; for Aristotle it lies in the thing's own nature.",
+    "Purpose is not pleasure: a knife's telos is to cut, whether or not anyone enjoys using it.",
+    "Telos is about what a thing is for, not about how it first came to exist."
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "For Aristotle, what is eudaimonia?",
+   "options": [
+    "Flourishing over a whole life",
+    "A feeling of pleasure or contentment",
+    "Obedience to the laws of the city in which you live",
+    "Life with God after death"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M6",
+    "none",
+    "M6"
+   ],
+   "notes": [
+    "Eudaimonia is flourishing: living well over a whole life, not a passing mood.",
+    "Eudaimonia is not a feeling; feelings come and go, but flourishing is judged over a whole life.",
+    "Aristotle's eudaimonia is about living and reasoning well, not simply obeying the city's laws.",
+    "Aristotle means living well in this life; it is Aquinas who places our ultimate end with God."
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "Aristotle’s function argument concludes that the human good is reasoning well. What is its key step?",
+   "options": [
+    "Humans were designed by God, so they must obey him",
+    "Most people say they want happiness, so happiness is good",
+    "Reason is what is distinctive about humans, so a good human uses it well",
+    "Humans are animals, so the human good is survival and reproduction"
+   ],
+   "answer": "C",
+   "tags": [
+    "M6",
+    "none",
+    "correct",
+    "M6"
+   ],
+   "notes": [
+    "The function argument reasons from what humans are like, not from God's design; Aquinas brings God in later.",
+    "The argument is not a survey of what people want; it reasons from what is distinctive about humans.",
+    "Reason is what sets humans apart, so a good human is one who reasons well.",
+    "Survival and reproduction are shared with other animals; Aristotle looks for what only humans do, which is reason."
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "How does Aquinas develop Aristotle’s idea of telos?",
+   "options": [
+    "He says our purpose can be known only from the Bible",
+    "He says God gives each thing its purpose, which reason can work out",
+    "He rejects telos and replaces it with obedience to the rules of the Church",
+    "He says each person chooses their own purpose in life"
+   ],
+   "answer": "B",
+   "tags": [
+    "M5",
+    "correct",
+    "M5",
+    "M6"
+   ],
+   "notes": [
+    "Aquinas says reason can work out our purpose, so we do not need the Bible to know it.",
+    "Aquinas keeps telos but says God gives each thing its purpose, and human reason can discover it.",
+    "Aquinas keeps telos at the centre; natural law is worked out by reason, not handed down as Church rules.",
+    "For Aquinas, as for Aristotle, purpose is given by our nature, not chosen by each person."
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "An acorn and a knife both have a telos. What is the important difference between them?",
+   "options": [
+    "The acorn is a living thing, so it cannot be said to have a purpose at all",
+    "The knife can fail to achieve its purpose, but the acorn cannot",
+    "Only the knife’s purpose can be worked out by reason",
+    "The knife’s purpose comes from its maker; the acorn’s from its own nature"
+   ],
+   "answer": "D",
+   "tags": [
+    "M6",
+    "none",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "Living things do have a telos for Aristotle: the acorn's is to grow into an oak.",
+    "An acorn can fail too, for example by never growing into an oak.",
+    "Reason can work out both purposes; the difference is where each purpose comes from.",
+    "A maker gives the knife its purpose, but the acorn's purpose is in its own nature."
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "Which of these is an example of divine law?",
+   "options": [
+    "The speed limit on a motorway",
+    "The precept to preserve life, known by reason",
+    "God’s plan for the universe, known fully only to him",
+    "The Ten Commandments"
+   ],
+   "answer": "D",
+   "tags": [
+    "M7",
+    "M7",
+    "M7",
+    "correct"
+   ],
+   "notes": [
+    "A speed limit is made by people, so it is human law.",
+    "A precept known by reason is natural law; divine law is what God reveals in scripture.",
+    "God's whole plan, known fully only to him, is eternal law, the top tier.",
+    "Divine law is what God reveals in scripture, such as the Ten Commandments."
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "According to Aquinas, what is natural law?",
+   "options": [
+    "The laws of physics that govern the natural world",
+    "The part of the eternal law that human reason can grasp",
+    "Whatever behaviour is found among animals",
+    "The laws a society passes for the common good"
+   ],
+   "answer": "B",
+   "tags": [
+    "M7",
+    "correct",
+    "M7",
+    "M7"
+   ],
+   "notes": [
+    "'Natural' here does not mean physics; it means the moral law that human reason can grasp.",
+    "Aquinas calls natural law our share, through reason, in God's eternal law.",
+    "Natural law is not copying animals; it is what reason works out about human purpose.",
+    "Laws a society passes are human law, the lowest tier."
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "In 1963 Martin Luther King broke segregation laws and cited Aquinas in his defence. Which of Aquinas’ ideas supports him?",
+   "options": [
+    "Human law is the highest tier, so it must be changed before it is broken",
+    "Divine law tells Christians to obey those in authority",
+    "A human law that conflicts with natural law is ‘a perversion of law’",
+    "Secondary precepts can never be broken"
+   ],
+   "answer": "C",
+   "tags": [
+    "M7",
+    "M7",
+    "correct",
+    "M8"
+   ],
+   "notes": [
+    "Human law is the lowest tier, not the highest, so it answers to the tiers above it.",
+    "King's point was the opposite: a human law out of line with natural law has no claim on us.",
+    "Aquinas says a human law that departs from natural law is 'no longer a law but a perversion of law'.",
+    "Secondary precepts can fail in particular cases, and the question is about human law anyway."
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "Which list gives the four tiers in order, from highest to lowest?",
+   "options": [
+    "Divine, eternal, natural, human",
+    "Eternal, divine, natural, human",
+    "Eternal, natural, divine, human",
+    "Natural, eternal, divine, human"
+   ],
+   "answer": "B",
+   "tags": [
+    "M7",
+    "correct",
+    "M7",
+    "M7"
+   ],
+   "notes": [
+    "Eternal law comes first: it is God's whole plan, and divine law is the revealed part of it.",
+    "Eternal law, then divine (revealed), then natural (known by reason), then human law.",
+    "As we teach it, divine law (scripture) sits above natural law (reason).",
+    "Natural law is not the top tier; it is our share in the eternal law above it."
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "Why, for Aquinas, is divine law needed as well as natural law?",
+   "options": [
+    "Natural law applies only to people who are Christians",
+    "Revelation guides us where reason alone cannot reach",
+    "Human reason can know nothing at all about right and wrong",
+    "Divine law replaces the primary precepts"
+   ],
+   "answer": "B",
+   "tags": [
+    "M5",
+    "correct",
+    "M5",
+    "M7"
+   ],
+   "notes": [
+    "Natural law is known by reason, so it applies to everyone, not only Christians.",
+    "Scripture reveals what human reason alone cannot reach.",
+    "Aquinas trusts reason: it can work out the primary precepts for itself.",
+    "Divine law adds to natural law; it does not cancel the primary precepts."
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "Which is Aquinas’ first precept, known through synderesis?",
+   "options": [
+    "Good is to be done and pursued, and evil is to be avoided",
+    "Love your neighbour as yourself",
+    "Act so as to produce the greatest happiness",
+    "Never treat a person merely as a means"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M13",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "This is the synderesis rule: do good and avoid evil, the starting point for all the precepts.",
+    "'Love your neighbour' is the commandment Fletcher builds on, not Aquinas' first precept.",
+    "Greatest happiness is utilitarianism's principle, not natural law's.",
+    "That principle belongs to Kant, another theory on the course, not to Aquinas."
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Which of these is NOT one of the five primary precepts?",
+   "options": [
+    "Pursue pleasure",
+    "Live in an ordered society",
+    "Educate the young",
+    "Worship God"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "none",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "Pleasure is not among the five: preservation of life, ordered society, worship, education, reproduction (POWER).",
+    "Living in an ordered society is one of the five primary precepts, the O in POWER.",
+    "Educating the young is one of the five primary precepts, the E in POWER.",
+    "Worship of God is one of the five primary precepts, the W in POWER."
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "How do secondary precepts differ from primary precepts?",
+   "options": [
+    "They are revealed in scripture, while primary precepts come from reason",
+    "Reason works them out, and they can fail in particular cases",
+    "They matter less, so they can be ignored when they are inconvenient",
+    "They are made by governments, while primary precepts come from God"
+   ],
+   "answer": "B",
+   "tags": [
+    "M7",
+    "correct",
+    "M8",
+    "M7"
+   ],
+   "notes": [
+    "Scripture is divine law; secondary precepts are worked out by reason from the primary precepts.",
+    "Reason derives secondary precepts from primary ones; they hold in most cases but can fail in some.",
+    "They can fail in particular cases, but that is not the same as ignoring them when inconvenient.",
+    "Laws made by governments are human law; secondary precepts come from reason."
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Aquinas says goods held in trust should normally be returned, but not if the owner wants them back to fight against his own country. What does this example show?",
+   "options": [
+    "Primary precepts can be set aside whenever the most loving outcome demands it",
+    "Secondary precepts usually hold but can fail in some circumstances",
+    "The end always justifies the means",
+    "Promises never have to be kept if keeping them has become inconvenient"
+   ],
+   "answer": "B",
+   "tags": [
+    "M13",
+    "correct",
+    "M13",
+    "M8"
+   ],
+   "notes": [
+    "Love overriding a rule is Fletcher's idea, and for Aquinas it is the secondary precept, not a primary one, that gives way.",
+    "Returning goods is a secondary precept: right in most cases, but it fails here.",
+    "'The end justifies the means' is Fletcher's fifth proposition, not Aquinas' point.",
+    "Aquinas says the rule normally holds; it fails only in a serious case, not for convenience."
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A student cheats in an exam to get the grade she wants. How would Aquinas describe what she is pursuing?",
+   "options": [
+    "A real good, because she is using her reason to succeed",
+    "Evil for its own sake, because she knows that cheating is wrong",
+    "A secondary precept, because it applies to her situation",
+    "An apparent good: it looks good but takes her away from her true end"
+   ],
+   "answer": "D",
+   "tags": [
+    "none",
+    "none",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "Using reason is not enough; she has reasoned badly about what is really good for her.",
+    "Aquinas says nobody chooses evil as evil; we go wrong by chasing something that only seems good.",
+    "Cheating is not a precept at all; secondary precepts are rules that reason derives from the primary ones.",
+    "The grade looks good, but getting it this way leads her away from her true purpose."
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A surgeon removes a pregnant woman’s cancerous womb to save her life, and the foetus dies. Why can double effect permit this?",
+   "options": [
+    "A good result makes the act right, whatever was intended",
+    "The foetus is not yet a person, so no wrong is done",
+    "The mother has given her consent to the operation",
+    "The death is foreseen, but it is not intended"
+   ],
+   "answer": "D",
+   "tags": [
+    "M9",
+    "none",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "Double effect is not about results alone; the intention and the means matter.",
+    "Double effect does not rely on that claim; it accepts that a death occurs and asks whether it was intended.",
+    "Consent is not one of the four conditions of double effect.",
+    "The surgeon intends to remove the cancer; the foetus's death is foreseen but not intended."
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "A man is pushed off a footbridge so that his body stops a tram and saves five people. Which condition of double effect does this break?",
+   "options": [
+    "There must be a proportionately serious reason for allowing the bad effect",
+    "The good effect must not come about by means of the bad effect",
+    "The bad effect must not be foreseen at all by the person who is acting",
+    "The act must save more lives than it costs"
+   ],
+   "answer": "B",
+   "tags": [
+    "M9",
+    "correct",
+    "M9",
+    "M9"
+   ],
+   "notes": [
+    "That is a real condition, but saving five is a serious reason, so it is not the one broken here.",
+    "Here the man's death is the means of saving the five, which double effect forbids.",
+    "Foreseeing a bad effect is allowed; the condition is that it must not be intended.",
+    "Counting lives is not one of the four conditions; double effect is not a numbers test."
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "Which of these is a criticism of the doctrine of double effect?",
+   "options": [
+    "It forbids every act that has a bad side effect, however good the aim",
+    "It takes no account at all of what a person meant to do",
+    "It can be used only by people who believe in God",
+    "Nobody can see an intention from outside"
+   ],
+   "answer": "D",
+   "tags": [
+    "M9",
+    "M9",
+    "M5",
+    "correct"
+   ],
+   "notes": [
+    "Double effect permits acts with bad side effects, provided the four conditions are met.",
+    "It does the opposite: intention is at the centre of double effect.",
+    "Double effect is an argument from reason about intention, so non-believers can use it too.",
+    "Because intentions are hidden, a person can redescribe what they 'really' intended."
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "‘Humans can reproduce, so they ought to reproduce.’ Which criticism targets this step?",
+   "options": [
+    "Secondary precepts can fail in particular cases (Aquinas)",
+    "Intentions cannot be seen from outside by anyone else",
+    "You cannot derive an ‘ought’ from an ‘is’ (Hume)",
+    "Rules pile up and override the person (Fletcher)"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "M9",
+    "correct",
+    "M13"
+   ],
+   "notes": [
+    "That is Aquinas' own point about flexibility, not a criticism of moving from 'can' to 'ought'.",
+    "That criticism is aimed at double effect, not at the step from a fact to a duty.",
+    "Hume's point: a fact about what is the case does not, alone, tell us what ought to be done.",
+    "Fletcher's legalism charge is about rules overriding people, not about this step in the argument."
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "Which strength would a supporter of natural law claim for it?",
+   "options": [
+    "It lets each person decide what is the most loving thing in the situation",
+    "It rests on reason, so anyone can work out the primary precepts",
+    "It judges every act by its consequences alone",
+    "It needs no view about human nature or purpose"
+   ],
+   "answer": "B",
+   "tags": [
+    "M13",
+    "correct",
+    "M4",
+    "M6"
+   ],
+   "notes": [
+    "Deciding what is most loving in the situation is Fletcher's approach, not natural law's.",
+    "Because it rests on reason, anyone can work out the primary precepts, whatever their culture.",
+    "Judging by consequences alone is teleological; natural law judges acts against its precepts.",
+    "Natural law depends on a view of human purpose (telos), which is exactly what its critics question."
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "Why does Fletcher reject legalism?",
+   "options": [
+    "Every rule is wrong, so rules should be ignored",
+    "Rules come from the Church and not from the Bible",
+    "Rules pile up to cover every case, until the law matters more than the person",
+    "Rules cannot be worked out by human reason"
+   ],
+   "answer": "C",
+   "tags": [
+    "M11",
+    "none",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "Fletcher does not reject all rules; that is antinomianism, which he also rejects.",
+    "Fletcher's objection is not about where rules come from but about what they do to people.",
+    "Fletcher says laws multiply to cover every exception until the rule matters more than the person.",
+    "Fletcher's complaint is not that rules are unknowable, but that they override the person."
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "In Christian theology, what is antinomianism?",
+   "options": [
+    "The view that rules are advice which love may set aside",
+    "The view that people should do whatever makes them happiest",
+    "The view that moral rules apply whatever the situation",
+    "The view that grace frees believers from the moral law"
+   ],
+   "answer": "D",
+   "tags": [
+    "M11",
+    "M11",
+    "M11",
+    "correct"
+   ],
+   "notes": [
+    "Rules as advice that love may set aside is situationism, Fletcher's middle way.",
+    "Antinomianism is a claim about grace and the law, not a licence to do what makes you happy.",
+    "Rules that apply whatever the situation is legalism, the opposite extreme.",
+    "Antinomians hold that grace frees believers from the moral law, so no rules bind them."
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "A situationist and an antinomian both break a rule. What is the difference between them?",
+   "options": [
+    "The situationist breaks a rule only when the law of the land allows it",
+    "The antinomian breaks rules out of love; the situationist does so for pleasure",
+    "The situationist respects the rule and breaks it only for love’s sake",
+    "There is no difference: Fletcher treats the two positions as the same"
+   ],
+   "answer": "C",
+   "tags": [
+    "none",
+    "M11",
+    "correct",
+    "M11"
+   ],
+   "notes": [
+    "The law of the land is not Fletcher's test; love is.",
+    "It is the situationist who acts for love, and neither breaks rules for pleasure.",
+    "The situationist knows and respects the rule, and sets it aside only when love requires it.",
+    "Fletcher rejects antinomianism as 'literally unprincipled'; his own view keeps rules as guidance."
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "Which is the best description of agape?",
+   "options": [
+    "The warm affection that we feel for our own family and close friends",
+    "Unconditional love that wills the good of the other person",
+    "Romantic love between two people",
+    "A feeling of sympathy for people who are suffering"
+   ],
+   "answer": "B",
+   "tags": [
+    "M10",
+    "correct",
+    "M10",
+    "M10"
+   ],
+   "notes": [
+    "Affection for family is storge; agape goes out to anyone, liked or not.",
+    "Agape is unconditional and wills the other person's good, friend or enemy.",
+    "Romantic love is eros; agape does not depend on attraction.",
+    "Sympathy is a feeling; agape is an attitude you can hold towards people you feel nothing for."
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "Why can agape be commanded when other kinds of love cannot?",
+   "options": [
+    "It is an attitude of the will, not a feeling",
+    "It is the strongest feeling, so it is the hardest to resist",
+    "It comes naturally to everyone",
+    "It applies only to people we already care about"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M10",
+    "M10",
+    "M10"
+   ],
+   "notes": [
+    "You cannot be ordered to feel something, but you can choose to will someone's good.",
+    "Agape is not a feeling at all, strong or weak; it is an attitude of the will.",
+    "It does not come naturally, which is why it has to be commanded and chosen.",
+    "Agape reaches enemies too: 'love your enemies' (Matthew 5:44)."
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "‘Only one thing is intrinsically good; namely love.’ What does ‘intrinsically’ mean here?",
+   "options": [
+    "Good because of the results it leads to",
+    "Good because God has commanded it",
+    "Good in itself",
+    "Good because most people value it"
+   ],
+   "answer": "C",
+   "tags": [
+    "none",
+    "M5",
+    "correct",
+    "M2"
+   ],
+   "notes": [
+    "Good because of its results is the opposite idea; intrinsically good means good in itself.",
+    "Fletcher's claim is that love is good in itself, not good because it is commanded.",
+    "Intrinsically good means good in itself, whatever the situation.",
+    "Popularity does not make something intrinsically good; that would make it depend on people's views."
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "Fletcher says that ‘justice is love distributed’. Which example fits this proposition?",
+   "options": [
+    "A judge gives every offender the same sentence, whatever the case",
+    "A passer-by feels pity for a stranger in the street",
+    "A doctor with one unit of plasma works out who should receive it",
+    "A soldier obeys an order that he believes is wrong"
+   ],
+   "answer": "C",
+   "tags": [
+    "M11",
+    "M10",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "Identical treatment whatever the case is legalism; Fletcher's justice weighs the actual situation.",
+    "Pity is a feeling; Fletcher's justice is love 'using its head' and calculating.",
+    "Justice is love working out how to share fairly when not everyone can be helped.",
+    "Obeying an order you think is wrong is neither love nor justice in Fletcher's sense."
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "‘Only the end justifies the means.’ What does Fletcher say a situationist must weigh?",
+   "options": [
+    "The end only: a loving aim makes any act right",
+    "The end, the means, the motive and the foreseeable consequences",
+    "The motive only: a person who means well cannot do wrong",
+    "The rule first, and then whether an exception is allowed"
+   ],
+   "answer": "B",
+   "tags": [
+    "M12",
+    "correct",
+    "M12",
+    "M11"
+   ],
+   "notes": [
+    "A loving aim is not enough; Fletcher also weighs the means, the motive and the consequences.",
+    "Fletcher weighs all four: the end, the means, the motive and the foreseeable consequences.",
+    "Meaning well is only one of four things to weigh; good motives can still lead to unloving results.",
+    "Starting from the rule and allowing exceptions is closer to legalism; the situationist starts from love."
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "What does it mean to say that love’s decisions are made ‘situationally, not prescriptively’?",
+   "options": [
+    "There is no rule book: love decides each case as it arises",
+    "Every situation has a rule that fits it exactly",
+    "Love follows whatever the majority decide in each case",
+    "Decisions should be made by trained experts and not by individuals"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M11",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "No decision is fixed in advance; love decides in each situation.",
+    "A rule for every situation is legalism, which Fletcher rejects.",
+    "Fletcher's test is love, not what the majority think.",
+    "Fletcher puts the decision on the person in the situation, not on experts."
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "Mrs Bergmeier, held in a prison camp, became pregnant by a guard so that she would be sent home to her family. What does Fletcher use this case to show?",
+   "options": [
+    "That breaking a rule can be the most loving act",
+    "That adultery is wrong whatever good comes of it",
+    "That people in extreme situations cannot be blamed for anything",
+    "That a loving feeling is enough to make an act right"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M11",
+    "M11",
+    "M10"
+   ],
+   "notes": [
+    "Fletcher calls it 'sacrificial adultery': breaking the rule reunited her family, so he sees it as loving.",
+    "That is the legalist view, which Fletcher uses this case to challenge.",
+    "Fletcher is not excusing everything; he argues this act was right because it served love.",
+    "Fletcher judges by the loving result for her family, not by anyone's feelings."
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "Which question does pragmatism tell the situationist to ask?",
+   "options": [
+    "What is true in theory?",
+    "What will work here?",
+    "What does the rule say?",
+    "What would most people do in this situation?"
+   ],
+   "answer": "B",
+   "tags": [
+    "M14",
+    "correct",
+    "M11",
+    "none"
+   ],
+   "notes": [
+    "Pragmatism turns away from theory and asks what will actually work.",
+    "Pragmatism: the decision has to work in the real situation.",
+    "Starting from the rule is legalism; the pragmatist asks what works.",
+    "What most people would do is not Fletcher's test; what works for love is."
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "Fletcher says situation ethics ‘relativizes the absolute, it does not absolutize the relative’. What does he mean?",
+   "options": [
+    "Nothing at all is absolute, and that includes love",
+    "Each person’s opinion is as good as any other",
+    "Rules are absolute, but love changes with the situation",
+    "Rules are relative to love, but love itself is not relative to anything"
+   ],
+   "answer": "D",
+   "tags": [
+    "M11",
+    "M11",
+    "M11",
+    "correct"
+   ],
+   "notes": [
+    "Fletcher keeps one absolute, love; without it this would be antinomianism.",
+    "Decisions are relative to love, not to each person's opinion.",
+    "It is the other way round: love is the fixed point and rules give way to it.",
+    "Love is the one absolute, and every rule is relative to it."
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "A situationist says: ‘I cannot prove that love is the highest good. I start from faith that it is, and reason from there.’ Which working principle is this?",
+   "options": [
+    "Pragmatism",
+    "Positivism",
+    "Personalism",
+    "Relativism"
+   ],
+   "answer": "B",
+   "tags": [
+    "M14",
+    "correct",
+    "M14",
+    "M14"
+   ],
+   "notes": [
+    "Pragmatism asks what works; this speaker is talking about starting from faith.",
+    "Positivism: love is posited by faith as the starting point, not proved first.",
+    "Personalism puts people before rules or things; this is about faith as a starting point.",
+    "Relativism says rules are relative to love; this is about where the commitment to love comes from."
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "‘Things are to be used; people are to be loved.’ Which of these gets that the wrong way round?",
+   "options": [
+    "Breaking a promise in order to save a life",
+    "Giving money to a charity whose work you have never seen",
+    "Buying cheap clothes made by badly treated workers",
+    "Selling a car that you no longer need"
+   ],
+   "answer": "C",
+   "tags": [
+    "M14",
+    "none",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "Breaking a promise to save a life puts a person before a rule, which is personalism working properly.",
+    "Nobody is being used here, so nothing is the wrong way round.",
+    "The clothes are loved and the workers are used, which is Fletcher's picture of what is 'immoral'.",
+    "Selling a car uses a thing as a thing, which is exactly what Fletcher allows."
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "What does Fletcher mean by calling conscience ‘a verb, not a noun’?",
+   "options": [
+    "It is the activity of weighing up a decision before we act",
+    "It is an inner voice that speaks when we are about to do wrong",
+    "It is the feeling of guilt that follows when we make a bad decision",
+    "It is the set of rules that our culture has taught us"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M15",
+    "M15",
+    "M15"
+   ],
+   "notes": [
+    "Conscience is something you do: weighing up a decision, guided by love, before you act.",
+    "An inner voice is conscience as a noun, the picture Fletcher rejects.",
+    "Guilt looks back; Fletcher's conscience is the deciding itself, before the act.",
+    "Fletcher says conscience is not the value system your culture gave you."
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "What was William Barclay’s objection to situation ethics?",
+   "options": [
+    "It gives people so many rules that they cannot think for themselves",
+    "It takes no interest in the results of an action",
+    "It cares more about laws than about persons",
+    "It trusts people to be wise and loving enough to decide without rules"
+   ],
+   "answer": "D",
+   "tags": [
+    "M11",
+    "M4",
+    "M11",
+    "correct"
+   ],
+   "notes": [
+    "That is the complaint against legalism; situation ethics has almost no rules.",
+    "Situation ethics is teleological, so results are central to it.",
+    "That is Fletcher's charge against legalism; his own theory puts persons first.",
+    "Barclay says people must first be 'morally and lovingly fit' to decide, otherwise they need law."
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "John Macquarrie called situation ethics ‘incurably individualist’. What problem does he see?",
+   "options": [
+    "It cannot be a shared morality for a whole society",
+    "It gives individuals too little freedom to decide for themselves",
+    "It treats individuals as less important than rules",
+    "It was written only for Christians, so it cannot guide anyone else"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "none",
+    "M11",
+    "none"
+   ],
+   "notes": [
+    "Macquarrie says an ethic for a society must guide groups, and situation ethics only guides individuals.",
+    "Macquarrie's worry is the opposite: too much is left to the individual.",
+    "That describes legalism; situation ethics puts the individual person before rules.",
+    "Macquarrie's point is about individuals and society, not about who the theory was written for."
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "Which text would a critic use to argue that Fletcher’s reading of Jesus is one-sided?",
+   "options": [
+    "‘The Sabbath was made for man, not man for the Sabbath’ (Mark 2:27)",
+    "‘If you love me, keep my commandments’ (John 14:15)",
+    "‘Love your neighbour as yourself’ (Mark 12:31)",
+    "‘Love your enemies’ (Matthew 5:44)"
+   ],
+   "answer": "B",
+   "tags": [
+    "none",
+    "correct",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "Fletcher uses this text himself, to show Jesus putting people before rules.",
+    "Here Jesus links love to keeping commandments, which Fletcher's reading leaves out.",
+    "This is the commandment Fletcher builds on, so it supports him.",
+    "This supports Fletcher: it shows agape reaching even enemies."
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "A critic says: ‘Situation ethics is just personal opinion.’ What is Fletcher’s best reply?",
+   "options": [
+    "Love is the one absolute: decisions are relative to love, not preference",
+    "Everyone’s opinion is equally valid",
+    "Rules are always wrong, so opinion is all we have",
+    "Most people agree with situation ethics"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M11",
+    "M11",
+    "none"
+   ],
+   "notes": [
+    "Fletcher keeps love as the one absolute, so decisions answer to love, not to what I prefer.",
+    "That is the critic's charge restated; Fletcher denies that all opinions are equal, because love is the test.",
+    "Rejecting all rules is antinomianism, which Fletcher calls unprincipled.",
+    "Popularity is not a moral argument, and Fletcher never relies on it."
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "How could a defender of natural law answer Fletcher’s charge that it is ‘legalism’?",
+   "options": [
+    "Natural law has no rules at all, only love",
+    "The primary precepts change from one situation to the next",
+    "Natural law judges acts only by their consequences",
+    "Secondary precepts are not absolute: they can fail in particular cases"
+   ],
+   "answer": "D",
+   "tags": [
+    "M13",
+    "M8",
+    "M4",
+    "correct"
+   ],
+   "notes": [
+    "'Only love' is Fletcher's position; natural law does have precepts.",
+    "Primary precepts do not change; it is the secondary precepts that can fail in particular cases.",
+    "Natural law does not judge by consequences alone; it judges acts against the precepts.",
+    "Aquinas says secondary precepts hold 'in the majority of cases', so natural law is less rigid than 'legalism' suggests."
+   ]
+  }
+ ],
+ "misconceptions": [
+  {
+   "id": "M1",
+   "name": "Mixing up the levels of ethics",
+   "explanation": "You have confused different kinds of ethical question: normative theories say how we ought to act, applied ethics takes one practical issue, and meta-ethics asks what moral words mean. A survey of what people actually do or think is none of these. Meta-ethics is in the introduction to the course and it is good to know the idea, but you will not study it in depth until this time next year."
+  },
+  {
+   "id": "M2",
+   "name": "Treating opinion or approval as what makes something right",
+   "explanation": "You are mixing up objective and subjective. Objective means true whatever anyone thinks; subjective means it depends on the view of a person or a group. Asking 'why is it right?' is not the same as saying there is no right answer."
+  },
+  {
+   "id": "M3",
+   "name": "Mixing up absolutism and relativism",
+   "explanation": "An absolutist says some acts are always wrong, whatever the situation or outcome. As soon as a claim allows exceptions, or depends on culture, situation or results, it is relativist."
+  },
+  {
+   "id": "M4",
+   "name": "Mixing up deontological and teleological",
+   "explanation": "Deontological theories judge the act itself against a duty or rule. Teleological theories judge it by the end or outcome. Natural law is classed as deontological, even though it starts from telos; situation ethics is teleological, because the most loving outcome decides."
+  },
+  {
+   "id": "M5",
+   "name": "Thinking a religious theory must rest on the Bible or God's commands",
+   "explanation": "Being religious does not settle how a theory works. Aquinas says human reason can work out natural law, so it applies to everyone, not only Christians. Fletcher says love is good in itself, not good because it is commanded."
+  },
+  {
+   "id": "M6",
+   "name": "Misreading telos and eudaimonia",
+   "explanation": "Telos is the end or purpose a thing aims at by its own nature. It is not a command, a pleasure, or something each person chooses. Eudaimonia is flourishing over a whole life, not a feeling, and it is Aquinas, not Aristotle, who says our ultimate end lies with God."
+  },
+  {
+   "id": "M7",
+   "name": "Mixing up the four tiers of law",
+   "explanation": "The order is eternal law (God's whole plan), divine law (what scripture reveals), natural law (what reason grasps) and human law (what societies pass). Each lower tier answers to the ones above it, so a human law that breaks natural law is 'a perversion of law'."
+  },
+  {
+   "id": "M8",
+   "name": "Treating all of natural law's rules as equally fixed, or equally flexible",
+   "explanation": "Primary precepts do not change. Secondary precepts are worked out from them by reason and hold in most cases, but Aquinas says they can fail in particular situations. That is different from ignoring a rule because it is inconvenient."
+  },
+  {
+   "id": "M9",
+   "name": "Reading double effect as 'a good result makes it right'",
+   "explanation": "Double effect is about intention and means, not about adding up results. The bad effect may be foreseen but must not be intended, and the good must not come about by means of the bad. All four conditions have to be met."
+  },
+  {
+   "id": "M10",
+   "name": "Treating agape as a feeling",
+   "explanation": "Agape is not affection, romance or sympathy. It is an attitude of the will: choosing the good of the other person, liked or not. That is why it can be commanded, and why it reaches enemies as well as friends."
+  },
+  {
+   "id": "M11",
+   "name": "Mixing up Fletcher's three approaches",
+   "explanation": "Legalism lets the rule decide whatever the situation, and antinomianism says grace frees believers from the law, so no rules bind. Situationism is Fletcher's middle way: respect the rules as advice, but set them aside when love requires it. It is not 'anything goes' or just opinion, because love is the one absolute."
+  },
+  {
+   "id": "M12",
+   "name": "Thinking a loving aim or a good motive makes any act right",
+   "explanation": "'Only the end justifies the means' does not mean meaning well is enough. Fletcher says the situationist must weigh the end, the means, the motive and the foreseeable consequences together."
+  },
+  {
+   "id": "M13",
+   "name": "Giving one theory's idea to the other",
+   "explanation": "You have put an idea from situation ethics into natural law, or the other way round. Love deciding the case and 'the end justifies the means' belong to Fletcher. Precepts, telos and double effect belong to Aquinas."
+  },
+  {
+   "id": "M14",
+   "name": "Mixing up the four working principles",
+   "explanation": "Pragmatism asks what will work, and relativism makes rules relative to love. Positivism starts from faith that love is the highest good, and personalism puts people before rules and things."
+  },
+  {
+   "id": "M15",
+   "name": "Treating conscience as a thing you have",
+   "explanation": "For Fletcher, conscience is 'a verb, not a noun'. It is not an inner voice, a feeling of guilt or the rules your culture taught you. It is the activity of weighing up a decision, guided by love, before you act."
+  }
+ ]
+}
