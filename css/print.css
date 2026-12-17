@@ -1,0 +1,14 @@
+/* Clean print: black on white, no controls. */
+@page { margin: 15mm; }
+html, html[data-size] { font-size: 11pt; }
+body { background: #fff; color: #000; }
+.site-header, .site-footer, .skip, .actions, .no-print, .copy-status, button { display: none !important; }
+.wrap { max-width: none; padding: 0; }
+.print-only { display: block; font-weight: 700; }
+h1 { margin-top: 0; }
+table.scores, .card, .panel { background: #fff; }
+tr, li, .card, .feedback { break-inside: avoid; page-break-inside: avoid; }
+h2, h3 { break-after: avoid; page-break-after: avoid; }
+details > :not(summary) { display: block; }
+summary { color: #000; text-decoration: none; }
+a { color: #000; }
