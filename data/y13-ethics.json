@@ -1,0 +1,2662 @@
+{
+ "title": "Year 13 Ethics: 72-question knowledge check",
+ "key": "AABDCAADBCBCABAACDDBBDCADCDCDABDBDABABABCABDACCABDBDCBCADDBCBDCDBCCADCCA",
+ "sections": [
+  [
+   "NATURAL LAW",
+   0
+  ],
+  [
+   "SITUATION ETHICS",
+   7
+  ],
+  [
+   "KANTIAN ETHICS",
+   15
+  ],
+  [
+   "UTILITARIANISM",
+   24
+  ],
+  [
+   "BUSINESS ETHICS",
+   33
+  ],
+  [
+   "EUTHANASIA",
+   41
+  ],
+  [
+   "CONSCIENCE",
+   51
+  ],
+  [
+   "SEXUAL ETHICS",
+   60
+  ]
+ ],
+ "topics": [
+  [
+   "NATURAL LAW",
+   "A. Precepts, reason and real goods",
+   0
+  ],
+  [
+   "NATURAL LAW",
+   "B. Double effect and evaluating natural law",
+   4
+  ],
+  [
+   "SITUATION ETHICS",
+   "C. Agape and Fletcher's method",
+   7
+  ],
+  [
+   "SITUATION ETHICS",
+   "D. Evaluating situation ethics",
+   11
+  ],
+  [
+   "KANTIAN ETHICS",
+   "E. Duty and the categorical imperative",
+   15
+  ],
+  [
+   "KANTIAN ETHICS",
+   "F. The postulates and evaluating Kant",
+   20
+  ],
+  [
+   "UTILITARIANISM",
+   "G. Bentham and act utilitarianism",
+   24
+  ],
+  [
+   "UTILITARIANISM",
+   "H. Mill, rule utilitarianism and evaluation",
+   28
+  ],
+  [
+   "BUSINESS ETHICS",
+   "I. Responsibility and whistle-blowing",
+   33
+  ],
+  [
+   "BUSINESS ETHICS",
+   "J. Kant and utilitarianism in business",
+   37
+  ],
+  [
+   "EUTHANASIA",
+   "K. Types, the law and the value of life",
+   41
+  ],
+  [
+   "EUTHANASIA",
+   "L. The theories, omissions and autonomy",
+   46
+  ],
+  [
+   "CONSCIENCE",
+   "M. Aquinas",
+   51
+  ],
+  [
+   "CONSCIENCE",
+   "N. Freud, the two compared and the umbrella view",
+   55
+  ],
+  [
+   "SEXUAL ETHICS",
+   "O. Marriage, homosexuality and the law",
+   60
+  ],
+  [
+   "SEXUAL ETHICS",
+   "P. Secular thinking and the four theories",
+   66
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "stem": "Which of these is a secondary precept?",
+   "options": [
+    "Do not steal",
+    "Reproduce",
+    "Live in an ordered society",
+    "Do good and avoid evil"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M1",
+    "M1",
+    "M1"
+   ],
+   "notes": [
+    "It is worked out by reason from the primary precept to live in an ordered society.",
+    "Reproduction is one of the five primary precepts; secondary precepts are the rules reason derives from them.",
+    "This is a primary precept. 'Do not steal' is a secondary precept derived from it.",
+    "This is the synderesis rule, the first principle behind every precept, not a secondary precept."
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "‘The five primary precepts are the most important part of natural law.’ Which reply names the strongest rival?",
+   "options": [
+    "Reason and eternal law, because the precepts are derived from them",
+    "Secondary precepts, because these are the rules that never fail",
+    "Double effect, because it judges every act by its outcome",
+    "Agape, because in the end love decides each case"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M1",
+    "M2",
+    "M8"
+   ],
+   "notes": [
+    "The precepts are what reason grasps of the eternal law, so their source has the better claim to come first.",
+    "Secondary precepts can fail in particular cases, so they cannot outrank the primary precepts.",
+    "Double effect is about intention and means, not outcomes, and it serves the precepts.",
+    "Love deciding the case is Fletcher's situation ethics, not natural law."
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "Aquinas says secondary precepts hold ‘in the majority of cases’. What follows?",
+   "options": [
+    "A primary precept can be dropped if most people agree",
+    "A secondary precept can fail in an unusual case",
+    "Every precept gives way to the most loving outcome",
+    "Secondary precepts are advice that anyone may ignore"
+   ],
+   "answer": "B",
+   "tags": [
+    "M1",
+    "correct",
+    "M8",
+    "M1"
+   ],
+   "notes": [
+    "Primary precepts never change, and 'the majority of cases' is not about what most people think.",
+    "Returning borrowed goods is his example: right in most cases, wrong if the owner means to do harm.",
+    "The most loving outcome is Fletcher's test, not Aquinas'.",
+    "They normally bind; they fail only in a serious and unusual case, not whenever we choose."
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "A man has an affair because it makes him happy. For Aquinas, what has gone wrong?",
+   "options": [
+    "He has chosen evil while knowing it to be evil",
+    "He has broken divine law, the only law against it",
+    "Nothing, as long as nobody is harmed by it",
+    "He has taken an apparent good for a real good"
+   ],
+   "answer": "D",
+   "tags": [
+    "none",
+    "none",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "Aquinas says nobody chooses evil as evil; we go wrong by chasing what only seems good.",
+    "Reason can see that adultery harms ordered society, so natural law forbids it as well.",
+    "Judging an act by the harm it causes is utilitarian reasoning, not natural law.",
+    "The pleasure looks good to him, but it leads him away from his true purpose."
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Which act fails the test of double effect?",
+   "options": [
+    "Removing a cancerous womb, knowing the foetus will die",
+    "Giving pain relief that may also shorten life",
+    "Giving a lethal injection to end a patient's pain",
+    "Fighting off an attacker, who dies from the blow"
+   ],
+   "answer": "C",
+   "tags": [
+    "M2",
+    "M2",
+    "correct",
+    "M2"
+   ],
+   "notes": [
+    "The death is foreseen but not intended, and it is not the means of the cure.",
+    "The aim is pain relief; a shorter life is a foreseen side effect, not the means.",
+    "Here the death is intended, and it is the means by which the pain ends.",
+    "This is Aquinas' own example: the aim is self-defence, and the death is not intended."
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "Natural law is usually classed as deontological. Why do some say it is also teleological?",
+   "options": [
+    "Its precepts come from the purpose of human life",
+    "It judges each act by the consequences it produces",
+    "It lets love override a rule in a hard case",
+    "It was developed by a Christian thinker"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "M8",
+    "none"
+   ],
+   "notes": [
+    "The precepts judge the act, but they are worked out from our telos.",
+    "Judging by consequences is utilitarianism or situation ethics; natural law judges the act against the precepts.",
+    "Love overriding the rule is Fletcher's idea, not Aquinas'.",
+    "Being Christian does not settle the label: Fletcher is Christian and his theory is teleological."
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "‘Human nature is not fixed, and it is not the same for everyone.’ Which claim of natural law does this attack?",
+   "options": [
+    "That all humans share one purpose which reason can find",
+    "That secondary precepts can fail in some cases",
+    "That intention matters as much as the result when judging an act",
+    "That human law is the lowest of the four tiers"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M1",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "If there is no single human nature, there is no single telos to derive precepts from.",
+    "That is Aquinas' own point about flexibility, not what the critic is attacking.",
+    "The criticism is about human nature and purpose, not about intention.",
+    "The criticism is about human nature, not about the order of the tiers."
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "A nurse dislikes a rude patient but still works hard for his good. Why is this agape?",
+   "options": [
+    "She must feel some warmth for him underneath",
+    "She is keeping to the rules of her profession",
+    "Agape is owed to people who depend on us",
+    "Agape is a choice of the will, not a feeling"
+   ],
+   "answer": "D",
+   "tags": [
+    "M3",
+    "M3",
+    "M3",
+    "correct"
+   ],
+   "notes": [
+    "Agape needs no warm feeling at all; it is an attitude of the will.",
+    "Following a rule is the legalist's test; agape is willing the person's good.",
+    "Agape goes out to everyone, enemies included, not only to those who depend on us.",
+    "She wills his good without liking him, which is why agape can be commanded."
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Which sentence would Fletcher accept?",
+   "options": [
+    "No rule has any value, so decide afresh each time",
+    "Rules are useful guides, but love may set them aside",
+    "A rule may be broken whenever the majority gain",
+    "Rules bind unless scripture itself allows an exception"
+   ],
+   "answer": "B",
+   "tags": [
+    "M3",
+    "correct",
+    "M8",
+    "M3"
+   ],
+   "notes": [
+    "That is antinomianism, which Fletcher rejects; he keeps rules as guidance.",
+    "This is situationism, his middle way between legalism and antinomianism.",
+    "Majority gain is a utilitarian test; Fletcher's test is love for the persons involved.",
+    "That is legalism: the rule still decides, which is what Fletcher rejects."
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "‘The legalist puts the law first; the situationist puts people first.’ Which working principle is this?",
+   "options": [
+    "Pragmatism",
+    "Positivism",
+    "Personalism",
+    "Relativism"
+   ],
+   "answer": "C",
+   "tags": [
+    "M3",
+    "M3",
+    "correct",
+    "M3"
+   ],
+   "notes": [
+    "Pragmatism asks what will work in practice; this sentence is about who comes first.",
+    "Positivism is starting from faith that love is the highest good.",
+    "Personalism is ethics centred on people, not on laws or objects.",
+    "Relativism makes rules relative to love; this sentence is about people coming before law."
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "‘Justice is love distributed.’ What problem is this proposition meant to solve?",
+   "options": [
+    "How to feel affection for complete strangers",
+    "How to love when people's needs compete",
+    "How to treat every case in exactly the same way",
+    "How to prove that love is the highest good"
+   ],
+   "answer": "B",
+   "tags": [
+    "M3",
+    "correct",
+    "M3",
+    "M3"
+   ],
+   "notes": [
+    "Agape is not affection, so there is no such problem to solve.",
+    "Justice is love using its head: working out who gets what when not all can be helped.",
+    "Identical treatment whatever the case is legalism; love weighs the actual situation.",
+    "Fletcher says this cannot be proved; it is accepted by faith (positivism)."
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "‘Situation ethics is entirely subjective.’ Which reply defends Fletcher?",
+   "options": [
+    "Each person's idea of love is as good as any other",
+    "Fletcher provides a rule for each type of case",
+    "Agape is a fixed test, not what I happen to want",
+    "The Church decides what love requires"
+   ],
+   "answer": "C",
+   "tags": [
+    "M3",
+    "M3",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "That concedes the charge; Fletcher says love is a standard that can be got wrong.",
+    "He gives no such rules; a rule for every case would be legalism.",
+    "Decisions answer to love, the one absolute, not to personal preference.",
+    "Fletcher leaves the decision with the person in the situation."
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "Why is predicting consequences a particular problem for situation ethics?",
+   "options": [
+    "The right act depends on an outcome nobody can be sure of",
+    "Fletcher says that consequences do not matter",
+    "Its rules were written without thought for results",
+    "It forbids acting until the outcome is certain"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "M3",
+    "none"
+   ],
+   "notes": [
+    "It is teleological, so if the outcome is uncertain, so is the right act.",
+    "The opposite: the most loving outcome decides. Ignoring results is a deontological idea.",
+    "It has no fixed rules; its one test is the most loving result.",
+    "Fletcher asks us to act on the foreseeable consequences, not to wait for certainty."
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "Which is a fair criticism of situation ethics, not a misreading of it?",
+   "options": [
+    "It lets people do whatever they feel like",
+    "People can deceive themselves about what love requires",
+    "It has no absolute of any kind",
+    "It puts rules before the real needs of the person involved"
+   ],
+   "answer": "B",
+   "tags": [
+    "M3",
+    "correct",
+    "M3",
+    "M3"
+   ],
+   "notes": [
+    "A misreading: love, not feeling or preference, is the test.",
+    "Barclay's worry: we are not always wise or loving enough to judge without rules.",
+    "A misreading: love is the one absolute.",
+    "A misreading: that is Fletcher's own charge against legalism."
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "Situation ethics is built on Jesus' command to love. Why do some Christians still reject it?",
+   "options": [
+    "The Bible also gives commandments, which Fletcher treats as guidance only",
+    "Jesus himself never once set aside a religious rule in the Gospels",
+    "Agape is not an idea found in the Bible",
+    "It tells Christians to follow the law of the land"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "none",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "'If you love me, keep my commandments' (John 14:15) links love to keeping the law.",
+    "He did: healing on the Sabbath is one of Fletcher's own examples.",
+    "Agape is the New Testament's own word for this love.",
+    "Fletcher's test is love, not the law of the land."
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A shopkeeper gives correct change only because cheating would lose him customers. What does Kant say?",
+   "options": [
+    "It fits duty, but it has no moral worth",
+    "The act is good, because the result is honest dealing",
+    "The act is wrong, because he profits from it",
+    "The act is good, because he chose it freely"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "M4",
+    "M4"
+   ],
+   "notes": [
+    "The act is the right one, but it is done from self-interest, not from duty.",
+    "Judging by the result is consequentialist; for Kant the motive of duty is what counts.",
+    "Profit does not make it wrong; it just means the act earns no moral credit.",
+    "A free choice is needed, but the act must also be done for the sake of duty."
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "Which is a hypothetical imperative?",
+   "options": [
+    "Tell the truth",
+    "Never treat a person merely as a means",
+    "If you want to be trusted, tell the truth",
+    "Act only on a maxim you could will for everyone"
+   ],
+   "answer": "C",
+   "tags": [
+    "M4",
+    "M4",
+    "correct",
+    "M4"
+   ],
+   "notes": [
+    "With no 'if', this commands whatever you want, so it is categorical.",
+    "This is the second formula of the categorical imperative.",
+    "It depends on a goal: drop the goal and the command drops too.",
+    "This is the first formula of the categorical imperative."
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "Kant says the maxim ‘make false promises when it suits me’ fails the universal law test. Why?",
+   "options": [
+    "If everyone did it, people would be far less happy",
+    "Most people would never agree to it",
+    "God has forbidden lying",
+    "If everyone did it, promising would be impossible"
+   ],
+   "answer": "D",
+   "tags": [
+    "M5",
+    "M5",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "That is a test of consequences; Kant's test is whether the maxim contradicts itself.",
+    "The test is not a vote; it asks whether the maxim can be universalised without contradiction.",
+    "Kant's test rests on reason alone, not on God's commands.",
+    "Nobody would believe a promise, so the maxim destroys the practice it relies on: a contradiction."
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "Which act treats a person merely as a means?",
+   "options": [
+    "Paying a taxi driver to take you home",
+    "Asking a teacher to explain a hard idea",
+    "Hiring a builder at a wage you both agreed",
+    "Borrowing on a promise you mean to break"
+   ],
+   "answer": "D",
+   "tags": [
+    "M5",
+    "M5",
+    "M5",
+    "correct"
+   ],
+   "notes": [
+    "You use the driver, but not merely: they agree and are paid.",
+    "Using someone's help with their agreement still respects them as an end.",
+    "A fair agreement treats the builder as an end as well as a means.",
+    "The lender cannot consent to your real plan, so they are only being used."
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "What does the kingdom of ends formula ask you to imagine?",
+   "options": [
+    "A heaven in which the good are finally rewarded",
+    "Making laws as if everyone were an end",
+    "A society arranged to give the most happiness",
+    "A state where the ruler's commands are our duties"
+   ],
+   "answer": "B",
+   "tags": [
+    "M5",
+    "correct",
+    "M8",
+    "M4"
+   ],
+   "notes": [
+    "That is closer to the summum bonum; the kingdom of ends is a test for maxims.",
+    "Act as a law-maker for a community of rational beings who all count as ends.",
+    "Maximising happiness is utilitarianism, not Kant.",
+    "For Kant duty comes from our own reason, not from obeying a ruler."
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "Why does Kant postulate immortality?",
+   "options": [
+    "Fear of punishment is our reason for doing our duty",
+    "The summum bonum cannot be reached in this life",
+    "Scripture teaches that there is life after death",
+    "Reason can prove that the soul survives death"
+   ],
+   "answer": "B",
+   "tags": [
+    "M4",
+    "correct",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "Acting from fear would not be acting from duty, so it would have no moral worth.",
+    "Virtue should be joined with happiness; that does not happen here, so reason supposes an afterlife.",
+    "Kant argues from reason and morality, not from scripture.",
+    "A postulate is something morality has to assume; Kant does not claim a proof."
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Why does Kant postulate freedom?",
+   "options": [
+    "If we are able to do a thing, we ought to do it",
+    "We ought to do only what brings us some benefit",
+    "Whatever is possible is also permitted",
+    "A duty assumes we are free to do it"
+   ],
+   "answer": "D",
+   "tags": [
+    "none",
+    "M4",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "Being able to do something does not make it a duty; the point is that duty needs freedom.",
+    "Benefit to ourselves is inclination, which gives an act no moral worth.",
+    "Being able to do something does not make it permitted; the categorical imperative decides that.",
+    "Without freedom, moral commands would be pointless: we cannot have a duty to do what we cannot choose."
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A murderer asks where your friend is hiding. Why is this case a problem for Kant?",
+   "options": [
+    "Kant says results decide, and here they are unclear",
+    "Kant gives no guidance about lying",
+    "The duty not to lie seems to hold even to save a life",
+    "Kant lets feelings for a friend override duty"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "none",
+    "correct",
+    "M4"
+   ],
+   "notes": [
+    "Kant does not judge by results; that is why the case is hard for him.",
+    "He gives very clear guidance: never lie. That is the problem.",
+    "Kant allows no exception, which many find too rigid when two duties clash.",
+    "Feelings are inclination; for Kant they never override duty."
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Two people need your help and you can only help one. Why is this a problem for Kant?",
+   "options": [
+    "The categorical imperative does not rank competing duties",
+    "Kant says to help whoever would be made happiest",
+    "Kant says that helping others is never a duty",
+    "Kant says to follow your feelings in such cases"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "none",
+    "M4"
+   ],
+   "notes": [
+    "Both duties pass the test, and Kant gives no way of choosing between them.",
+    "Choosing by happiness is utilitarian; Kant does not decide by results.",
+    "Helping others is a duty for Kant; the problem is two such duties at once.",
+    "Feelings are inclination; Kant never lets them decide what duty is."
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "What does the principle of utility tell us to do?",
+   "options": [
+    "Do whatever the majority vote for",
+    "Seek your own greatest happiness",
+    "Follow the rules God gave for human happiness",
+    "Maximise pleasure over pain for all affected"
+   ],
+   "answer": "D",
+   "tags": [
+    "M7",
+    "M7",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "It is not a vote: it adds up everyone's pleasure and pain, the minority's included.",
+    "That is egoism; utilitarianism counts everyone affected equally.",
+    "Bentham's principle rests on pleasure and pain, not on God's commands.",
+    "Everyone affected counts, and each counts equally."
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Which pair are both criteria in Bentham's hedonic calculus?",
+   "options": [
+    "Purity and quality",
+    "Extent and motive",
+    "Intensity and duration",
+    "Higher and lower"
+   ],
+   "answer": "C",
+   "tags": [
+    "M6",
+    "none",
+    "correct",
+    "M6"
+   ],
+   "notes": [
+    "Purity is one of the seven, but quality is Mill's idea; Bentham measures quantity only.",
+    "Extent is one of the seven, but motive is not; the calculus measures pleasure and pain.",
+    "Both are among the seven: how strong the pleasure is and how long it lasts.",
+    "Higher and lower pleasures are Mill's distinction, not part of Bentham's calculus."
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "Bentham held that, if the quantity of pleasure is equal, a simple game is as good as poetry. What is his point?",
+   "options": [
+    "Simple pleasures are better than intellectual ones",
+    "Poetry gives a higher kind of pleasure than games",
+    "Pleasure is impossible to measure",
+    "Only the amount of pleasure counts, not its kind"
+   ],
+   "answer": "D",
+   "tags": [
+    "M6",
+    "M6",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "He says they are equal if the quantity is equal, not that simple ones are better.",
+    "That is Mill's reply to Bentham, not Bentham's own view.",
+    "Bentham thinks it can be measured; that is what the hedonic calculus is for.",
+    "For Bentham pleasures differ in quantity only."
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "A crowd will riot unless a man they wrongly believe guilty is executed. Why is this case used against act utilitarianism?",
+   "options": [
+    "It shows that consequences can never be predicted",
+    "It shows utilitarians care only about themselves",
+    "The sums seem to allow killing an innocent",
+    "It shows that following rules gives worse results"
+   ],
+   "answer": "C",
+   "tags": [
+    "none",
+    "M7",
+    "correct",
+    "M6"
+   ],
+   "notes": [
+    "In this case the consequences are clear; the problem is what they seem to justify.",
+    "Nobody doing the sums gains personally; utilitarianism counts everyone affected.",
+    "Preventing the riot outweighs one life, so the sums seem to permit an obvious injustice.",
+    "The opposite: the case is often used to argue for rule utilitarianism."
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "Mill says it is ‘better to be Socrates dissatisfied than a fool satisfied’. Why?",
+   "options": [
+    "Suffering is good for a person's character",
+    "Clever people's happiness counts for more than other people's",
+    "Pleasure is not what makes an act right",
+    "Higher pleasures are worth more than lower ones"
+   ],
+   "answer": "D",
+   "tags": [
+    "none",
+    "M6",
+    "M6",
+    "correct"
+   ],
+   "notes": [
+    "Mill does not praise suffering; he ranks kinds of pleasure.",
+    "Mill ranks kinds of pleasure, not kinds of people; each person still counts equally.",
+    "Mill is still a utilitarian: happiness is the test, but quality matters as well as quantity.",
+    "Pleasures of the mind are better in quality, whatever the quantity of lower pleasure."
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "How does a rule utilitarian decide whether to break a promise?",
+   "options": [
+    "Ask which rule about promises brings most happiness if all follow it",
+    "Add up the pleasure and pain of this one act",
+    "Ask whether the maxim can be universalised",
+    "Keep it, because a promise is a duty whatever the results"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M6",
+    "M8",
+    "M8"
+   ],
+   "notes": [
+    "The rule is tested by utility, and then the act is judged by the rule.",
+    "That is act utilitarianism, which judges each act separately.",
+    "That is Kant's test; it looks for contradiction, not for happiness.",
+    "That is deontological; a rule utilitarian's rules are justified by their results."
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "A rule utilitarian and Kant both say ‘do not lie’. What is the difference?",
+   "options": [
+    "Kant allows exceptions and the utilitarian allows none",
+    "One rests the rule on results, the other on reason",
+    "The utilitarian's rule is a command from God",
+    "There is none, as both theories are deontological"
+   ],
+   "answer": "B",
+   "tags": [
+    "M8",
+    "correct",
+    "none",
+    "M8"
+   ],
+   "notes": [
+    "It is the other way round: Kant allows no exceptions to the duty not to lie.",
+    "The same rule, with different foundations: happiness for one, duty for the other.",
+    "The utilitarian's rule comes from what produces happiness.",
+    "Rule utilitarianism is still teleological: its rules are justified by outcomes."
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "Why does act utilitarianism struggle with the special duties parents have to their own children?",
+   "options": [
+    "It says that children's happiness does not count",
+    "It gives parents a fixed rule that can never be broken",
+    "It holds that duties come from reason, not from results",
+    "It counts everyone equally, so my child has no special claim"
+   ],
+   "answer": "D",
+   "tags": [
+    "M7",
+    "M6",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "Everyone's pleasure and pain counts, children included; that is the source of the problem.",
+    "Fixed rules belong to rule utilitarianism; act utilitarianism judges each act afresh.",
+    "That is Kant; act utilitarianism decides by results alone.",
+    "The calculus cannot say why I should pay for my child's education before helping strangers in greater need."
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "A town would be happier overall if one small group were banned from the park. What problem for utilitarianism does this show?",
+   "options": [
+    "Happiness cannot really be measured or compared between people",
+    "Total happiness can be gained at a minority's expense",
+    "Utilitarianism always sides with the minority",
+    "The majority's wishes cannot be known"
+   ],
+   "answer": "B",
+   "tags": [
+    "none",
+    "correct",
+    "M7",
+    "none"
+   ],
+   "notes": [
+    "That is a real objection, but this case assumes the totals can be compared.",
+    "Adding up happiness can justify treating a few people unjustly.",
+    "It sides with whatever gives the greatest total, which here is the majority.",
+    "The case assumes we do know; the problem is what follows."
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "What is corporate social responsibility?",
+   "options": [
+    "Obeying every law and regulation that applies to companies",
+    "Giving a share of the profits to charity",
+    "The government's duty to regulate business",
+    "A business's duties to society and the environment, beyond profit"
+   ],
+   "answer": "D",
+   "tags": [
+    "M9",
+    "M9",
+    "M9",
+    "correct"
+   ],
+   "notes": [
+    "Obeying the law is the minimum; CSR is about responsibilities that go beyond it.",
+    "Charity can be part of it, but CSR is about how the business itself is run.",
+    "CSR is the responsibility of the business itself, not of the government.",
+    "The idea that a business answers to the community and environment as well as to its owners."
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "Milton Friedman said a business's only responsibility is to increase its profits. Why did he think spending profits on social causes was wrong?",
+   "options": [
+    "It spends the shareholders' money on things they did not choose",
+    "He believed that businesses should never help anyone",
+    "He believed that the law forbids companies to give money",
+    "He believed that stakeholders matter more than owners"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M9",
+    "M9",
+    "M9"
+   ],
+   "notes": [
+    "Managers work for the owners, so he saw it as taking the shareholders' money.",
+    "He thought profit-seeking was the best way for business to make people better off.",
+    "His argument is about whose money it is, not about what the law says.",
+    "The reverse: for Friedman the manager's duty is to the owners."
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Who is a stakeholder but not a shareholder?",
+   "options": [
+    "An investor who owns 2% of the company",
+    "A family living beside the factory",
+    "A pension fund that holds its shares",
+    "The founder, who owns half the company"
+   ],
+   "answer": "B",
+   "tags": [
+    "M9",
+    "correct",
+    "M9",
+    "M9"
+   ],
+   "notes": [
+    "Anyone who owns shares, however few, is a shareholder.",
+    "They are affected by the business but own no share in it.",
+    "A fund that owns shares is a shareholder.",
+    "An owner of half the shares is the biggest shareholder."
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "Which of these is whistle-blowing?",
+   "options": [
+    "An employee reports hidden safety failures to a regulator",
+    "A customer posts a bad review of a product",
+    "An employee sells secret details of a new product to a rival firm",
+    "A manager reports a worker for being late"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M9",
+    "M9",
+    "M9"
+   ],
+   "notes": [
+    "An insider exposes wrongdoing in the public interest.",
+    "A customer is not an insider, and a bad review exposes no hidden wrongdoing.",
+    "That is a breach of trust for personal gain, not exposing wrongdoing.",
+    "That is ordinary discipline inside the firm, not exposing the firm's wrongdoing."
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "‘Good ethics is good business.’ Why would Kant be uneasy about this slogan?",
+   "options": [
+    "He thinks that making a profit is always immoral",
+    "It makes ethics a means to profit, not a duty",
+    "He thinks results decide whether a business is ethical",
+    "He thinks businesses have no duties at all"
+   ],
+   "answer": "B",
+   "tags": [
+    "M4",
+    "correct",
+    "M8",
+    "none"
+   ],
+   "notes": [
+    "Profit is not wrong for Kant; acting well only for profit just earns no moral credit.",
+    "Like the honest shopkeeper: right act, wrong motive, no moral worth.",
+    "Judging by results is utilitarian; Kant looks at the motive and the maxim.",
+    "Kant thinks duties apply to everyone, including people in business."
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "An employee learns her firm is lying to customers. Which reason for blowing the whistle is Kantian?",
+   "options": [
+    "Deceiving customers uses them merely as a means",
+    "More people will be happier if the truth comes out",
+    "The law requires it, and duty means obeying the law",
+    "She feels sorry for the customers"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "M4",
+    "M4"
+   ],
+   "notes": [
+    "Customers cannot consent to being deceived, so the firm fails the second formula.",
+    "That is a utilitarian reason, based on consequences.",
+    "Kant's duty comes from reason, not from whatever the law happens to say.",
+    "Sympathy is an inclination; Kant wants the act done from duty."
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "Why might an act utilitarian advise against blowing the whistle in one particular case?",
+   "options": [
+    "Loyalty to an employer is a duty that cannot be broken",
+    "The harm to jobs may outweigh the good done",
+    "Whistle-blowing cannot be universalised",
+    "Utilitarians always put shareholders first"
+   ],
+   "answer": "B",
+   "tags": [
+    "M8",
+    "correct",
+    "M8",
+    "M7"
+   ],
+   "notes": [
+    "An unbreakable duty is deontological; utilitarians weigh outcomes.",
+    "Act utilitarians weigh the consequences of this act, and here they might come out against.",
+    "Universalising is Kant's test, not a utilitarian one.",
+    "Utilitarians count everyone affected, not one group."
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "A firm plans to move its factory to a country with low wages and weak safety laws. What would an act utilitarian ask?",
+   "options": [
+    "Is the move legal in that country?",
+    "Could every firm act on the same maxim?",
+    "Does it do more good than harm to all affected?",
+    "Will it make our own customers at home much happier?"
+   ],
+   "answer": "C",
+   "tags": [
+    "M9",
+    "M8",
+    "correct",
+    "M7"
+   ],
+   "notes": [
+    "Legal is not the same as ethical; the utilitarian asks about pleasure and pain.",
+    "That is Kant's universal law test.",
+    "Everyone counts: workers in both countries, customers and owners.",
+    "Customers are only some of those affected; the workers' wellbeing counts equally."
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "A patient in a persistent vegetative state cannot express any wish. Doctors withdraw feeding and he dies. Which type of euthanasia is this?",
+   "options": [
+    "Non-voluntary and passive",
+    "Voluntary and passive",
+    "Involuntary and active",
+    "Non-voluntary and active"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M10",
+    "M10",
+    "M10"
+   ],
+   "notes": [
+    "He cannot express a wish (non-voluntary) and treatment is withdrawn (passive).",
+    "Voluntary means the patient asks; this patient cannot express any wish.",
+    "Involuntary means against the patient's wishes, and nothing is done to kill him.",
+    "Non-voluntary is right, but withdrawing treatment is passive, not active."
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "Why did the law let Tony Bland die, but refuse Diane Pretty help to die?",
+   "options": [
+    "Bland had asked to die, and Pretty had not",
+    "Withdrawing his treatment was an omission; helping her would be an act",
+    "Pretty's illness was not terminal",
+    "The judges decided that Bland's life no longer had any value at all"
+   ],
+   "answer": "B",
+   "tags": [
+    "M10",
+    "correct",
+    "none",
+    "M12"
+   ],
+   "notes": [
+    "The reverse: Pretty asked, and Bland could not express any wish.",
+    "The law draws its line between letting die and actively helping someone to die.",
+    "Motor neurone disease is terminal; that was not the reason.",
+    "They held that continuing treatment was not in his best interests, not that his life was worthless."
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "Which statement gives the sanctity of life view?",
+   "options": [
+    "Life is valuable as long as the person can enjoy it",
+    "Life must be prolonged by every possible means",
+    "Life belongs to the person, to end if they choose",
+    "Life has value in itself and must not be taken"
+   ],
+   "answer": "D",
+   "tags": [
+    "M11",
+    "M11",
+    "M13",
+    "correct"
+   ],
+   "notes": [
+    "That is a quality of life view: value depends on what the life is like.",
+    "Sanctity of life forbids killing; it does not demand treatment at any cost.",
+    "That is the autonomy view, which sanctity of life rejects: life is a gift, not a possession.",
+    "Life is valuable in itself, whatever its condition."
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "Singer rejects the sanctity of life. What does he say gives a life its value?",
+   "options": [
+    "The being's self-awareness and its own preferences",
+    "Its membership of the human species, whatever its condition",
+    "Being made in the image of God",
+    "Its usefulness to the rest of society"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M11",
+    "M11",
+    "M11"
+   ],
+   "notes": [
+    "For Singer what matters is being a person: aware, with preferences about its own future.",
+    "Singer calls that 'speciesism' and rejects it.",
+    "That is the religious basis of sanctity of life, which Singer rejects.",
+    "Singer asks about the being's own interests, not its usefulness to others."
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "‘Fewer people are religious now, so the sanctity of life has no meaning.’ What is wrong with this argument?",
+   "options": [
+    "Most people in Britain still go to church",
+    "UK law is still taken directly from the Bible",
+    "Sanctity of life also has a secular form",
+    "Sanctity of life was never a religious idea"
+   ],
+   "answer": "C",
+   "tags": [
+    "none",
+    "M12",
+    "correct",
+    "M11"
+   ],
+   "notes": [
+    "That is not true, and the idea does not depend on numbers anyway.",
+    "The law is not taken from the Bible, and law and morality are separate questions.",
+    "The idea survives without God, for example in human rights and in the law on murder.",
+    "It has religious roots (Genesis 1:27, Job 1:21) as well as a secular form."
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "A dying patient refuses a burdensome operation that would add a few weeks. Why can natural law accept this?",
+   "options": [
+    "Her quality of life is too low to be worth preserving",
+    "Her autonomy overrides the precept to preserve life",
+    "Extraordinary treatment is not required, and death is not intended",
+    "Preserving life is only a secondary precept"
+   ],
+   "answer": "C",
+   "tags": [
+    "M11",
+    "M13",
+    "correct",
+    "M1"
+   ],
+   "notes": [
+    "Natural law does not rank lives by quality; it asks whether the treatment is a burden.",
+    "Natural law does not let choice override a primary precept.",
+    "Refusing burdensome treatment is not choosing death; the illness is the cause.",
+    "Preservation of life is a primary precept."
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "What is Fletcher's position on euthanasia?",
+   "options": [
+    "Right only when it is the most loving act",
+    "Always right, as rules about killing do not matter",
+    "Right whenever most people would be happier",
+    "Never right, because life is a gift from God"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M3",
+    "M8",
+    "M8"
+   ],
+   "notes": [
+    "No blanket answer: love decides each case, and persons come before rules.",
+    "Fletcher has no 'always', and rules still guide; love decides the case.",
+    "That is a utilitarian test; Fletcher's test is agape for the person.",
+    "That is the sanctity of life position, which Fletcher does not treat as absolute."
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "What do Rachels' cases of Smith and Jones aim to show?",
+   "options": [
+    "Killing is always worse than letting die",
+    "Killing is not in itself worse than letting die",
+    "Letting someone die is never wrong",
+    "The law is right to treat acts and omissions differently"
+   ],
+   "answer": "B",
+   "tags": [
+    "M12",
+    "correct",
+    "M12",
+    "M12"
+   ],
+   "notes": [
+    "That is the view Rachels is attacking.",
+    "Smith drowns the child and Jones watches him drown; we judge them the same.",
+    "Jones lets the child die and is plainly in the wrong; that is the point.",
+    "Rachels argues the opposite: the distinction has no moral weight of its own."
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "Mill's harm principle is used to support voluntary euthanasia. What limit does the principle contain?",
+   "options": [
+    "Freedom may be limited for the person's own good",
+    "Freedom covers only what the majority approve",
+    "None, as the individual's choice is always final",
+    "Freedom may be limited to protect others"
+   ],
+   "answer": "D",
+   "tags": [
+    "M13",
+    "M13",
+    "M13",
+    "correct"
+   ],
+   "notes": [
+    "Mill rejects exactly this: a person's own good is not enough reason to interfere.",
+    "Mill wrote to protect the individual from the majority.",
+    "Mill does set a limit: harm to others.",
+    "The only ground Mill accepts for interfering with someone's freedom."
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "Diane Pretty claimed a right to her husband's help in dying. Which point counts against her claim?",
+   "options": [
+    "Autonomy applies only to people who are healthy",
+    "Freedom from interference is not a right to help",
+    "She had not made clear what she wanted",
+    "Mill says the state should protect us from ourselves"
+   ],
+   "answer": "B",
+   "tags": [
+    "M13",
+    "correct",
+    "M10",
+    "M13"
+   ],
+   "notes": [
+    "Autonomy belongs to any person able to decide, ill or well.",
+    "Autonomy protects us from interference; it does not oblige another person to act.",
+    "She was entirely clear; hers was a voluntary request.",
+    "Mill says the opposite: our own good does not justify interference."
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "For Aquinas, what is conscience?",
+   "options": [
+    "The voice of God speaking within us",
+    "A feeling of guilt after doing wrong",
+    "The standards we absorbed from our parents",
+    "Reason applied to a particular case"
+   ],
+   "answer": "D",
+   "tags": [
+    "M14",
+    "M14",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "Aquinas does not treat conscience as a voice; it is reasoning that we do.",
+    "Guilt may follow, but conscience itself is a judgement of reason, not a feeling.",
+    "That is Freud's super-ego, not Aquinas' conscience.",
+    "Conscience is an act of reason, which is why it can go wrong."
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "Which of these is synderesis?",
+   "options": [
+    "The power of reason itself",
+    "The judgement that this act, here, is wrong",
+    "The habit of knowing good is to be done",
+    "God's law as revealed in scripture"
+   ],
+   "answer": "C",
+   "tags": [
+    "M14",
+    "M14",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "That is ratio, the faculty of reason.",
+    "That is conscientia, the act of applying the principle to a case.",
+    "Synderesis is the habit of grasping the first principle: do good, avoid evil.",
+    "That is divine law, one of the four tiers."
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "A man sleeps with a woman he honestly believes is his wife. Why does Aquinas excuse him?",
+   "options": [
+    "His ignorance is vincible: he really should have known",
+    "His ignorance is invincible: he could not have known",
+    "Synderesis told him that the act was right",
+    "Adultery breaks only a secondary precept"
+   ],
+   "answer": "B",
+   "tags": [
+    "M14",
+    "correct",
+    "M14",
+    "M1"
+   ],
+   "notes": [
+    "Vincible ignorance does not excuse, because the person could and should have known better.",
+    "He is mistaken about a fact that he could not reasonably have discovered.",
+    "Synderesis gives only the general principle; his mistake is about the facts of the case.",
+    "He is excused because of his ignorance, not because the rule is a lesser one."
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "Why does Aquinas say we must follow even a mistaken conscience?",
+   "options": [
+    "Conscience can never really be mistaken",
+    "God speaks to each person directly through it",
+    "Going against it is choosing what seems evil",
+    "Nobody can know the consequences in advance"
+   ],
+   "answer": "C",
+   "tags": [
+    "M14",
+    "M14",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "It can: conscience is reasoning, and reasoning can go wrong.",
+    "Aquinas does not treat conscience as God's direct voice.",
+    "To go against reason's judgement, right or wrong, is to choose what you think is evil.",
+    "His argument is about the will and reason, not about consequences."
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "A child wants a toy, hears ‘stealing is naughty’ in her head, and works out how to ask to borrow it. For Freud, which part of the mind does the working out?",
+   "options": [
+    "The ego",
+    "The id",
+    "The super-ego",
+    "Synderesis"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M15",
+    "M15",
+    "M8"
+   ],
+   "notes": [
+    "The ego manages between the id's wants, the super-ego's rules and the real world.",
+    "The id is the wanting, not the working out.",
+    "The super-ego is the 'stealing is naughty' voice, not the part that finds a way through.",
+    "Synderesis is Aquinas' term, not one of Freud's three parts."
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "For Freud, where does the content of the super-ego come from?",
+   "options": [
+    "Knowledge of good and evil that we are born with",
+    "The unconscious desires of the id",
+    "Rational reflection once we are adults",
+    "Parents and society, taken in during childhood"
+   ],
+   "answer": "D",
+   "tags": [
+    "M8",
+    "M15",
+    "M15",
+    "correct"
+   ],
+   "notes": [
+    "Inborn moral knowledge is Aquinas' synderesis; Freud's super-ego is learned.",
+    "The id is what the super-ego works against.",
+    "The super-ego is formed in childhood and is not the product of reasoning.",
+    "The super-ego is internalised authority, formed in early childhood."
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "Two thinkers explain the guilt you feel after lying. Which pairing is right?",
+   "options": [
+    "Aquinas: God speaks to you directly. Freud: the id is frustrated",
+    "Both: it proves that the act really was wrong",
+    "Both: it is a habit our parents trained into us",
+    "Aquinas: reason sees a real wrong. Freud: the super-ego punishes the ego"
+   ],
+   "answer": "D",
+   "tags": [
+    "M14",
+    "M15",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "Aquinas' conscience is reasoning, not God's voice, and Freud's guilt comes from the super-ego.",
+    "For Freud guilt shows what you were taught to feel, not what is really wrong.",
+    "That fits Freud, but Aquinas says reason recognises a real wrong.",
+    "For Aquinas guilt tracks a real wrong; for Freud it is internal conflict."
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "Huck Finn's ‘conscience’ tells him to hand Jim over, and he refuses. Why is this awkward for Freud?",
+   "options": [
+    "It shows that the super-ego does not exist",
+    "Freud cannot say why defying the super-ego was right",
+    "It shows that guilt is always a reliable guide",
+    "It shows that Huck used his reason, just as Freud predicts"
+   ],
+   "answer": "B",
+   "tags": [
+    "M15",
+    "correct",
+    "M15",
+    "M8"
+   ],
+   "notes": [
+    "Huck's guilt is exactly what a super-ego would produce; the question is whether it is right.",
+    "Huck's 'conscience' is his society's voice; Freud has no higher standard to judge it by.",
+    "The reverse: Huck's guilt points him towards the wrong act.",
+    "Reason recognising what is right is Aquinas' account, not Freud's."
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "What does the ‘umbrella term’ view of conscience claim?",
+   "options": [
+    "Conscience does not exist, so people do as they like",
+    "Conscience is the super-ego and nothing more",
+    "‘Conscience’ names many influences, not one faculty",
+    "Conscience is a mature sense of our own integrity"
+   ],
+   "answer": "C",
+   "tags": [
+    "none",
+    "M8",
+    "correct",
+    "M8"
+   ],
+   "notes": [
+    "The view says conscience is not one thing, not that people have no moral sense or integrity.",
+    "That is Freud's view: one part of the mind, not an umbrella of many factors.",
+    "Culture, environment, genes and education together, with no single faculty behind the word.",
+    "That is Fromm's mature conscience, 'the guardian of our integrity'."
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "Which of these is extramarital sex?",
+   "options": [
+    "Two single people have sex before either has married anyone",
+    "A married person has sex outside the marriage",
+    "A married couple use contraception",
+    "An unmarried couple live together for some years"
+   ],
+   "answer": "B",
+   "tags": [
+    "M16",
+    "correct",
+    "M16",
+    "M16"
+   ],
+   "notes": [
+    "That is premarital sex: sex before marriage.",
+    "Extramarital means outside an existing marriage: adultery.",
+    "That is sex within marriage; the question it raises is about contraception.",
+    "That is cohabitation; any sex involved is premarital, not extramarital."
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "‘Every sexual act must stay open to new life, because that is what sex is for.’ What kind of reason is this?",
+   "options": [
+    "Revelation: it rests on a command in scripture",
+    "Covenant: it rests on the promise the couple made",
+    "Society: it rests on the stability of families",
+    "Nature: it argues from the purpose of the act"
+   ],
+   "answer": "D",
+   "tags": [
+    "M16",
+    "M16",
+    "M16",
+    "correct"
+   ],
+   "notes": [
+    "No scripture is cited; the argument is from what sex is for.",
+    "A covenant reason would appeal to the vows, not to the purpose of sex.",
+    "A society reason would appeal to the effects on families and children.",
+    "This is natural law reasoning from telos, as in Humanae Vitae."
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "Which reason for valuing marriage could a person accept without believing in God?",
+   "options": [
+    "Scripture forbids adultery in the Ten Commandments",
+    "The couple's vows are made before God",
+    "Stable families are good for society",
+    "What God has joined, nobody should separate"
+   ],
+   "answer": "C",
+   "tags": [
+    "M16",
+    "M16",
+    "correct",
+    "M16"
+   ],
+   "notes": [
+    "A reason from revelation depends on accepting scripture.",
+    "This reason depends on God as witness to the vow.",
+    "A reason from society needs no belief in God.",
+    "This reason (Mark 10:9) depends on God joining the couple."
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "The Wolfenden Report (1957) recommended that homosexual acts in private should stop being a crime. What was its argument?",
+   "options": [
+    "Homosexual acts are morally good",
+    "The churches had by then changed their teaching on it",
+    "Most people in Britain approved of them",
+    "The law should not police private morality"
+   ],
+   "answer": "D",
+   "tags": [
+    "M12",
+    "M12",
+    "M12",
+    "correct"
+   ],
+   "notes": [
+    "The report made no moral judgement; it asked what the law should cover.",
+    "Church teaching had not changed; the question was about the law, not doctrine.",
+    "It did not rest on majority approval; most people then disapproved.",
+    "It separated crime from sin: what consenting adults do in private is not the law's business."
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "Catholic teaching on homosexuality separates the person from the act. What does it say?",
+   "options": [
+    "The orientation and the acts are both sinful",
+    "The orientation is not a sin, but the acts are wrong",
+    "Neither the orientation nor the acts are wrong",
+    "The acts are acceptable within a civil partnership"
+   ],
+   "answer": "B",
+   "tags": [
+    "M16",
+    "correct",
+    "M16",
+    "M16"
+   ],
+   "notes": [
+    "The teaching says the orientation is not itself a sin.",
+    "The teaching condemns the act, not the person or the orientation.",
+    "That is the view of some other churches, not Catholic teaching.",
+    "Catholic teaching does not accept the acts in any setting."
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "What does Mill's harm principle imply about private sexual behaviour between consenting adults?",
+   "options": [
+    "It is morally good, because the adults chose it",
+    "It may be forbidden when it offends the majority",
+    "Society may not forbid it, even if most disapprove",
+    "The state may forbid it for the adults' own good"
+   ],
+   "answer": "C",
+   "tags": [
+    "M12",
+    "M13",
+    "correct",
+    "M13"
+   ],
+   "notes": [
+    "Mill's claim is about what society may forbid, not about what is morally good.",
+    "Offence or disapproval is not harm; Mill protects the individual from the majority.",
+    "With no harm to others, Mill gives society no right to interfere.",
+    "Mill rejects interfering with adults for their own good."
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "Why does natural law traditionally oppose both premarital sex and homosexual acts?",
+   "options": [
+    "Both reduce the total happiness of society",
+    "Both are forbidden by the law of the land",
+    "Both separate sex from procreation within marriage",
+    "Both fail the test of the most loving outcome"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "M12",
+    "correct",
+    "M8"
+   ],
+   "notes": [
+    "Adding up happiness is utilitarian reasoning; natural law argues from purpose.",
+    "Neither is illegal in the UK, and natural law argues from purpose, not from human law.",
+    "For natural law the purpose of sex is procreation, and marriage is the ordered setting for it.",
+    "The most loving outcome is Fletcher's test, and he could reach the opposite answer."
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "A couple in a loving, committed relationship are not married. What would Fletcher ask?",
+   "options": [
+    "Whether the relationship serves agape for those involved",
+    "Whether a commandment or church rule forbids it",
+    "Whether it gives the couple the most pleasure",
+    "Nothing, as situation ethics allows any relationship"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M3",
+    "M8",
+    "M3"
+   ],
+   "notes": [
+    "Love, not marital status, is the test; so the answer depends on the situation.",
+    "Starting from the rule is legalism, which Fletcher rejects.",
+    "Pleasure is the utilitarian measure; agape is willing the other's good.",
+    "It is not 'anything goes': a relationship that exploits or harms would fail the test of love."
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "Why would Kant object to casual sex in which each person uses the other only for pleasure?",
+   "options": [
+    "It lowers the general happiness of society",
+    "It goes against the natural purpose of sex",
+    "It is enjoyable, and Kant thinks enjoyment is wrong",
+    "It treats a person merely as a means"
+   ],
+   "answer": "D",
+   "tags": [
+    "M8",
+    "M8",
+    "M4",
+    "correct"
+   ],
+   "notes": [
+    "That is a utilitarian objection, based on consequences.",
+    "Arguing from the purpose of sex is natural law, not Kant.",
+    "Kant does not think enjoyment is wrong; it just gives an act no moral worth.",
+    "Each uses the other as an object for pleasure, which fails the second formula."
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "Why is utilitarianism usually seen as liberal about sex between consenting adults?",
+   "options": [
+    "It says pleasure matters but consequences do not",
+    "It holds that marriage has no value to society",
+    "With consent and no harm, it finds nothing to forbid",
+    "It lets the majority decide what others may do"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "none",
+    "correct",
+    "M7"
+   ],
+   "notes": [
+    "Utilitarianism is all about consequences: pleasure and pain are the consequences it counts.",
+    "A utilitarian can value marriage highly, if it makes people happier.",
+    "If pleasure results and nobody is harmed, the calculation has no objection.",
+    "It is not majority rule, and Mill defends the individual against the majority."
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "An affair is kept secret, so nobody is hurt. What would a rule utilitarian reply?",
+   "options": [
+    "The pleasure outweighs the pain, so this affair is right",
+    "Adultery breaks one of the Ten Commandments",
+    "A general rule of faithfulness brings more happiness",
+    "The maxim of the affair cannot be universalised"
+   ],
+   "answer": "C",
+   "tags": [
+    "M6",
+    "M8",
+    "correct",
+    "M8"
+   ],
+   "notes": [
+    "That is act utilitarianism, judging this one act by its own results.",
+    "That is a reason from revelation, not a utilitarian one.",
+    "Rule utilitarians judge the rule, and a society where partners can be trusted is happier.",
+    "Universalising is Kant's test."
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "‘Sexual behaviour is entirely private.’ Which reply challenges this without appealing to religion?",
+   "options": [
+    "Sexual relationships affect others, such as partners and children",
+    "Scripture sets rules for all sexual behaviour",
+    "God made sex for procreation within marriage",
+    "Most people still disapprove of adultery"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M16",
+    "M16",
+    "M13"
+   ],
+   "notes": [
+    "A secular reply: if others are affected, it is not purely private.",
+    "That is a reason from revelation, so it appeals to religion.",
+    "That appeals to God's purpose, so it is a religious reason.",
+    "Disapproval is not harm; Mill says the majority's dislike gives no right to interfere."
+   ]
+  }
+ ],
+ "misconceptions": [
+  {
+   "id": "M1",
+   "name": "Treating natural law as a fixed rulebook",
+   "explanation": "Natural law is not a list of rules handed down. The precepts are what reason grasps of the eternal law. Primary precepts do not change, but secondary precepts are worked out from them and can fail in unusual cases."
+  },
+  {
+   "id": "M2",
+   "name": "Reading double effect as weighing up results",
+   "explanation": "Double effect is about intention and means, not about totals. The bad effect may be foreseen but must not be intended, and the good must not come about by means of the bad. A good result does not make an act right."
+  },
+  {
+   "id": "M3",
+   "name": "Misreading Fletcher: agape as a feeling, or 'anything goes'",
+   "explanation": "Agape is a choice of the will to seek another person's good, liked or not. Fletcher keeps rules as guidance and keeps love as the one absolute. So situation ethics is not legalism, and it is not antinomianism or personal preference either."
+  },
+  {
+   "id": "M4",
+   "name": "Kant: mixing up duty with inclination, self-interest or obedience",
+   "explanation": "For Kant an act has moral worth only when it is done from duty, not because we enjoy it, gain by it or are told to. A hypothetical imperative depends on a goal ('if you want X, do Y'). A categorical imperative commands whatever you want."
+  },
+  {
+   "id": "M5",
+   "name": "Kant: misreading the tests of the categorical imperative",
+   "explanation": "The universal law test does not ask whether results would be bad if everyone did it. It asks whether the maxim contradicts itself when universalised. The second formula does not ban using people; it bans using them merely as a means, without their consent."
+  },
+  {
+   "id": "M6",
+   "name": "Mixing up Bentham and Mill, or act and rule utilitarianism",
+   "explanation": "Bentham measures the quantity of pleasure with the hedonic calculus and judges each act. Mill adds quality: higher pleasures are worth more than lower ones. Rule utilitarians ask which rule, if generally followed, brings the most happiness."
+  },
+  {
+   "id": "M7",
+   "name": "Treating utilitarianism as majority rule or as selfishness",
+   "explanation": "Utilitarianism counts the pleasure and pain of everyone affected, and each person counts equally. It is not a vote, and it is not about my own happiness. That is also why critics worry about what it could allow a majority to do to a minority."
+  },
+  {
+   "id": "M8",
+   "name": "Giving one theory's idea to another theory",
+   "explanation": "You have put an idea from one theory or thinker into another. Check who says it: outcomes decide for utilitarians and for Fletcher; duty and reason decide for Kant; precepts and telos belong to Aquinas."
+  },
+  {
+   "id": "M9",
+   "name": "Misreading the key terms of business ethics",
+   "explanation": "Corporate social responsibility goes beyond obeying the law or giving to charity. Stakeholders are everyone affected by a business; shareholders are only those who own a share of it. Whistle-blowing is an insider exposing wrongdoing in the public interest."
+  },
+  {
+   "id": "M10",
+   "name": "Mixing up the types of euthanasia",
+   "explanation": "Voluntary means the person asks. Non-voluntary means the person cannot express a wish. Involuntary means it is against their wishes. Active means doing something to end life; passive means withdrawing or withholding treatment."
+  },
+  {
+   "id": "M11",
+   "name": "Misreading sanctity of life and quality of life",
+   "explanation": "Sanctity of life says life has intrinsic value, so innocent life must not be taken intentionally. It does not say life must be prolonged at any cost, and it has a secular form. Quality of life says the value of a life depends on what it is like for the person living it."
+  },
+  {
+   "id": "M12",
+   "name": "Mixing up acts and omissions, or what is legal with what is moral",
+   "explanation": "UK law treats withdrawing treatment (an omission) differently from killing (an act). Whether that difference matters morally is a separate question: Rachels says it does not. What the law allows and what is morally defensible are not the same thing."
+  },
+  {
+   "id": "M13",
+   "name": "Treating autonomy as a right with no limits",
+   "explanation": "Autonomy is the right to govern your own life. Mill limits it where others would be harmed, and he rejects limiting it for a person's own good. A right not to be interfered with is not a right to someone else's help."
+  },
+  {
+   "id": "M14",
+   "name": "Treating Aquinas' conscience as a voice or a feeling",
+   "explanation": "For Aquinas conscience is not a voice or a feeling. It is reason at work: ratio is the power to reason, synderesis is the habit of knowing good is to be done, and conscientia is the judgement in this case. Because it is reasoning, it can be mistaken."
+  },
+  {
+   "id": "M15",
+   "name": "Mixing up Freud's three parts, or treating the super-ego as a moral guide",
+   "explanation": "The id is unconscious desire, the ego manages between desire and the world, and the super-ego holds the standards taken in from parents and society. For Freud guilt is the super-ego punishing the ego. It tells us what we were taught, not what is right."
+  },
+  {
+   "id": "M16",
+   "name": "Sexual ethics: mixing up the terms, or the kinds of reason",
+   "explanation": "Premarital sex is before marriage; extramarital sex is by a married person outside it. Reasons for a teaching can come from revelation, nature, covenant or society, and only some of them need belief in God. Asking what the law should allow is a different question from asking what is morally right."
+  }
+ ],
+ "followups": [
+  {
+   "id": "F1",
+   "n": 73,
+   "misconception": "M1",
+   "stem": "Why can secondary precepts differ from one situation to another?",
+   "options": [
+    "They apply primary precepts to circumstances",
+    "The primary precepts themselves change over time",
+    "Each person chooses the precepts that suit them",
+    "Love decides which precept applies in each case"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M1",
+    "M1",
+    "M8"
+   ],
+   "notes": [
+    "Reason applies the same primary precepts to different situations, so the detailed rules can vary.",
+    "Primary precepts never change; only their application in secondary precepts varies.",
+    "Precepts are worked out by reason from human purpose, not chosen to suit ourselves.",
+    "Love deciding the case is Fletcher's situation ethics, not natural law."
+   ]
+  },
+  {
+   "id": "F2",
+   "n": 74,
+   "misconception": "M1",
+   "stem": "A student writes: ‘Natural law is just a list of rules from God.’ What is the best correction?",
+   "options": [
+    "Its precepts were revealed to Moses in scripture",
+    "Its precepts are passed by each society as its laws",
+    "Reason works its precepts out from human purpose",
+    "It has no precepts, only the duty to love"
+   ],
+   "answer": "C",
+   "tags": [
+    "M1",
+    "M1",
+    "correct",
+    "M8"
+   ],
+   "notes": [
+    "Revealed commands are divine law; natural law is what reason can work out for itself.",
+    "Laws passed by societies are human law, the lowest tier, which should follow natural law.",
+    "For Aquinas, reason reflects on what humans are for and derives the precepts from that.",
+    "'Only love' is Fletcher's position; natural law does have precepts."
+   ]
+  },
+  {
+   "id": "F3",
+   "n": 75,
+   "misconception": "M2",
+   "stem": "A woman kills an attacker while defending herself. When does Aquinas say this is justified?",
+   "options": [
+    "Whenever the attacker's death leaves more people alive",
+    "Only if she could not foresee that he might die",
+    "When her aim is to save her life, not to kill",
+    "Whenever she meant to kill him in order to stop the attack"
+   ],
+   "answer": "C",
+   "tags": [
+    "M2",
+    "M2",
+    "correct",
+    "M2"
+   ],
+   "notes": [
+    "Double effect does not count lives; it asks about intention, means and proportion.",
+    "The bad effect may be foreseen; what matters is that it is not intended.",
+    "The aim is self-defence, the death is not intended, and the force is proportionate.",
+    "If she intends his death, the act fails: the bad effect must not be intended."
+   ]
+  },
+  {
+   "id": "F4",
+   "n": 76,
+   "misconception": "M2",
+   "stem": "Which statement about double effect is true?",
+   "options": [
+    "A good enough result will justify any means",
+    "Any act that has a bad effect is forbidden",
+    "The good effect may be brought about through the bad one",
+    "A bad effect may be foreseen, but it must not be intended"
+   ],
+   "answer": "D",
+   "tags": [
+    "M2",
+    "M2",
+    "M2",
+    "correct"
+   ],
+   "notes": [
+    "That is judging by results; double effect also asks about the act, the intention and the means.",
+    "Double effect exists to permit some acts with bad side effects, under conditions.",
+    "The reverse: the bad effect must not be the means to the good effect.",
+    "Foreseeing is allowed; intending is not."
+   ]
+  },
+  {
+   "id": "F5",
+   "n": 77,
+   "misconception": "M3",
+   "stem": "Fletcher calls justice ‘love using its head’. What does this tell us about agape?",
+   "options": [
+    "It is a warm emotion towards the people we like",
+    "It means treating every case by the same fixed rule",
+    "It means doing whatever seems right to me at the time",
+    "It reasons about needs; it is not just a feeling"
+   ],
+   "answer": "D",
+   "tags": [
+    "M3",
+    "M3",
+    "M3",
+    "correct"
+   ],
+   "notes": [
+    "Agape is not an emotion and does not depend on liking; it is a choice of the will.",
+    "Fixed rules whatever the case is legalism, which Fletcher rejects.",
+    "Agape is a standard outside my preferences: what serves the other person's good.",
+    "Fletcher's love is 'calculating', not sentimental: it works out what serves people."
+   ]
+  },
+  {
+   "id": "F6",
+   "n": 78,
+   "misconception": "M3",
+   "stem": "A situationist is about to break a commandment. What must be true for Fletcher to approve?",
+   "options": [
+    "Nothing, because commandments have no value for him",
+    "A church authority has allowed the exception",
+    "Breaking it serves love better than keeping it would",
+    "The person would simply prefer not to keep it"
+   ],
+   "answer": "C",
+   "tags": [
+    "M3",
+    "M3",
+    "correct",
+    "M3"
+   ],
+   "notes": [
+    "That is antinomianism; Fletcher keeps rules as guidance and respects them.",
+    "Waiting for an approved exception is still legalism; love in the situation decides.",
+    "The rule is set aside only when love requires it.",
+    "Preference is not the test; love for the people involved is."
+   ]
+  },
+  {
+   "id": "F7",
+   "n": 79,
+   "misconception": "M4",
+   "stem": "A woman gives to charity only because it makes her feel good. For Kant, what is missing?",
+   "options": [
+    "Nothing: a kind act that she enjoys is the best kind",
+    "Good results: Kant asks how much the charity helps",
+    "The motive of duty: she is acting from inclination",
+    "Obedience: she should give only when the law says so"
+   ],
+   "answer": "C",
+   "tags": [
+    "M4",
+    "M8",
+    "correct",
+    "M4"
+   ],
+   "notes": [
+    "For Kant enjoyment adds no moral worth; the act must be done from duty.",
+    "Judging by results is utilitarian; Kant looks at the motive.",
+    "The act is right, but done for the feeling it gives, so it has no moral worth.",
+    "Duty for Kant comes from her own reason, not from obeying an outside authority."
+   ]
+  },
+  {
+   "id": "F8",
+   "n": 80,
+   "misconception": "M4",
+   "stem": "Which of these commands is categorical?",
+   "options": [
+    "Keep your promises",
+    "Keep your promises if you want people to trust you",
+    "Revise hard if you want a good grade",
+    "Be honest whenever honesty pays"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M4",
+    "M4",
+    "M4"
+   ],
+   "notes": [
+    "It commands without any 'if', whatever you happen to want.",
+    "The 'if you want' makes it hypothetical: it depends on a goal.",
+    "This depends on wanting the grade, so it is hypothetical.",
+    "This makes honesty depend on a reward, so it is hypothetical."
+   ]
+  },
+  {
+   "id": "F9",
+   "n": 81,
+   "misconception": "M5",
+   "stem": "A student says: ‘Lying fails the universal law test because a world of liars would be miserable.’ What is wrong with this?",
+   "options": [
+    "Kant's test looks for contradiction, not misery",
+    "Nothing: this is exactly how Kant argues",
+    "The test asks what most people would vote for",
+    "Kant thinks lying is wrong only because God forbids it"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M5",
+    "M5",
+    "none"
+   ],
+   "notes": [
+    "If everyone lied, nobody would be believed, so lying could not work: that is the contradiction.",
+    "Kant does not argue from results such as misery; that would be consequentialist.",
+    "The test is not a vote; it asks whether the maxim can be willed for everyone without contradiction.",
+    "Kant's argument rests on reason alone."
+   ]
+  },
+  {
+   "id": "F10",
+   "n": 82,
+   "misconception": "M5",
+   "stem": "A café owner pays her staff the agreed wage and treats them with respect. Does she break the formula of the end in itself?",
+   "options": [
+    "Yes: any use of another person is forbidden",
+    "Yes: making a profit from people treats them as things",
+    "No: the formula only applies to family and friends",
+    "No: she uses their work, but not merely as a means"
+   ],
+   "answer": "D",
+   "tags": [
+    "M5",
+    "M5",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "Kant forbids using people merely as a means, not using their help at all.",
+    "Profit from freely agreed, fairly treated work does not reduce people to things.",
+    "The formula applies to every person, which is why it matters in business.",
+    "They agree to the work and are respected, so they are treated as ends too."
+   ]
+  },
+  {
+   "id": "F11",
+   "n": 83,
+   "misconception": "M6",
+   "stem": "Who would say that reading philosophy is a better pleasure than eating, even if eating gives more pleasure?",
+   "options": [
+    "Mill, because he ranks pleasures by their quality",
+    "Bentham, because he ranks pleasures by their quality",
+    "Bentham, because the calculus measures duration",
+    "Both, because all utilitarians rank pleasures alike"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M6",
+    "M6",
+    "M6"
+   ],
+   "notes": [
+    "Mill says higher pleasures of the mind are worth more than lower ones.",
+    "Bentham measures quantity only; ranking by quality is Mill's change.",
+    "Duration is about how long a pleasure lasts, not whether it is a better kind.",
+    "Bentham and Mill differ on exactly this point."
+   ]
+  },
+  {
+   "id": "F12",
+   "n": 84,
+   "misconception": "M6",
+   "stem": "A driver on an empty road keeps to the left, although crossing over would save time and harm no one. Which approach is this?",
+   "options": [
+    "Act utilitarianism: judge this one journey by its results",
+    "Bentham's hedonic calculus applied to this one journey",
+    "Kantian duty: the rule holds whatever its results",
+    "Rule utilitarianism: keep the rule that works overall"
+   ],
+   "answer": "D",
+   "tags": [
+    "M6",
+    "M6",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "An act utilitarian would cross over here, since this one act harms no one.",
+    "The calculus applied to this journey alone would favour crossing over.",
+    "The driver's reason is the rule's good results, so this is utilitarian, not Kantian.",
+    "The rule is kept because following it generally produces the best results."
+   ]
+  },
+  {
+   "id": "F13",
+   "n": 85,
+   "misconception": "M7",
+   "stem": "Nine people would enjoy bullying a tenth. Does utilitarianism simply side with the nine?",
+   "options": [
+    "No: the victim's pain counts and may outweigh their pleasure",
+    "Yes: the greater number always wins",
+    "Yes: only the majority's pleasure is counted",
+    "No: it counts only the pleasure of the person deciding"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M7",
+    "M7",
+    "M7"
+   ],
+   "notes": [
+    "It adds up pleasure and pain for everyone, so intense suffering can outweigh mild enjoyment.",
+    "It is not a head count; how much pleasure and pain is at stake matters.",
+    "Everyone affected is counted, the minority included.",
+    "That would be egoism; utilitarianism counts everyone affected."
+   ]
+  },
+  {
+   "id": "F14",
+   "n": 86,
+   "misconception": "M7",
+   "stem": "When a utilitarian adds up happiness, whose happiness counts?",
+   "options": [
+    "The person who is making the decision",
+    "Everyone affected, each counted equally",
+    "Whichever group is the larger",
+    "The people who most deserve to be happy"
+   ],
+   "answer": "B",
+   "tags": [
+    "M7",
+    "correct",
+    "M7",
+    "none"
+   ],
+   "notes": [
+    "Counting only yourself is egoism, not utilitarianism.",
+    "No one's happiness counts for more than anyone else's.",
+    "The smaller group's pleasure and pain are counted as well.",
+    "Utilitarianism does not rank people by what they deserve."
+   ]
+  },
+  {
+   "id": "F15",
+   "n": 87,
+   "misconception": "M8",
+   "stem": "‘Could everyone act on this maxim without contradiction?’ Whose test is this?",
+   "options": [
+    "Kant",
+    "Bentham",
+    "Fletcher",
+    "Aquinas"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "M8",
+    "M8"
+   ],
+   "notes": [
+    "This is the universal law formula of the categorical imperative.",
+    "Bentham's test is the balance of pleasure over pain.",
+    "Fletcher's test is what love requires in the situation.",
+    "Aquinas' test is whether the act fits the precepts drawn from human purpose."
+   ]
+  },
+  {
+   "id": "F16",
+   "n": 88,
+   "misconception": "M8",
+   "stem": "Which thinker judges an act by whether it fits the purpose of human nature?",
+   "options": [
+    "Kant",
+    "Mill",
+    "Aquinas",
+    "Fletcher"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "M8",
+    "correct",
+    "M8"
+   ],
+   "notes": [
+    "Kant judges by duty and whether the maxim can be universalised.",
+    "Mill judges by the happiness an act or rule produces.",
+    "Natural law derives its precepts from the telos, or purpose, of human life.",
+    "Fletcher judges by what is most loving for the people involved."
+   ]
+  },
+  {
+   "id": "F17",
+   "n": 89,
+   "misconception": "M9",
+   "stem": "A company obeys every law, but its legal waste dumping harms the local river. What would a supporter of corporate social responsibility say?",
+   "options": [
+    "It has met its responsibilities by obeying the law",
+    "Legal is not enough: it answers for its impact",
+    "It should give to charity to make up for the damage",
+    "Only the government is responsible for the river"
+   ],
+   "answer": "B",
+   "tags": [
+    "M9",
+    "correct",
+    "M9",
+    "M9"
+   ],
+   "notes": [
+    "Obeying the law is the minimum; CSR goes beyond it.",
+    "CSR holds a business accountable for its effects on people and the environment.",
+    "CSR is about how the business itself behaves, not about donations afterwards.",
+    "CSR places responsibility on the business for its own impact."
+   ]
+  },
+  {
+   "id": "F18",
+   "n": 90,
+   "misconception": "M9",
+   "stem": "Suppliers, staff and local residents are all affected by a supermarket but own no part of it. What are they?",
+   "options": [
+    "Shareholders",
+    "Stakeholders",
+    "Whistle-blowers",
+    "Directors"
+   ],
+   "answer": "B",
+   "tags": [
+    "M9",
+    "correct",
+    "M9",
+    "none"
+   ],
+   "notes": [
+    "Shareholders are those who have invested in the business and own a share of it.",
+    "A stakeholder is anyone affected by a business or with an interest in it.",
+    "A whistle-blower is an employee who discloses wrongdoing.",
+    "Directors run the company; these groups are affected by it."
+   ]
+  },
+  {
+   "id": "F19",
+   "n": 91,
+   "misconception": "M10",
+   "stem": "A terminally ill woman asks her doctor for a lethal injection, and he gives it. Which type of euthanasia is this?",
+   "options": [
+    "Voluntary and passive",
+    "Non-voluntary and active",
+    "Voluntary and active",
+    "Involuntary and active"
+   ],
+   "answer": "C",
+   "tags": [
+    "M10",
+    "M10",
+    "correct",
+    "M10"
+   ],
+   "notes": [
+    "Passive means withdrawing or withholding treatment; an injection is active.",
+    "Non-voluntary means the patient cannot express a wish; she has asked.",
+    "She asks (voluntary) and the doctor does something to end her life (active).",
+    "Involuntary means against the patient's wishes; this is at her request."
+   ]
+  },
+  {
+   "id": "F20",
+   "n": 92,
+   "misconception": "M10",
+   "stem": "Which of these is involuntary euthanasia?",
+   "options": [
+    "A patient in a coma, whose wishes are unknown, is allowed to die",
+    "A patient who wants to live is killed",
+    "A patient asks to die and is helped to do so",
+    "A patient refuses treatment and dies of the illness"
+   ],
+   "answer": "B",
+   "tags": [
+    "M10",
+    "correct",
+    "M10",
+    "M10"
+   ],
+   "notes": [
+    "That is non-voluntary: the patient cannot express a wish.",
+    "Involuntary means against the person's wishes.",
+    "That is voluntary: it happens at the patient's request.",
+    "Refusing treatment is the patient's own decision; nobody acts against their wishes."
+   ]
+  },
+  {
+   "id": "F21",
+   "n": 93,
+   "misconception": "M11",
+   "stem": "A believer in the sanctity of life agrees to switch off a ventilator that is only prolonging dying. Is this consistent?",
+   "options": [
+    "No: it means prolonging life at any cost",
+    "Yes: because the patient's quality of life is low",
+    "Yes: it forbids killing, not stopping futile care",
+    "No: only non-religious people may withdraw treatment"
+   ],
+   "answer": "C",
+   "tags": [
+    "M11",
+    "M11",
+    "correct",
+    "M11"
+   ],
+   "notes": [
+    "That is a common misreading; the principle forbids intentional killing.",
+    "That reason is a quality of life judgement, not a sanctity of life one.",
+    "Sanctity of life does not demand extraordinary treatment at any cost.",
+    "Religious teaching itself accepts withdrawing burdensome, extraordinary treatment."
+   ]
+  },
+  {
+   "id": "F22",
+   "n": 94,
+   "misconception": "M11",
+   "stem": "Which of these is a quality of life claim?",
+   "options": [
+    "Every human life is sacred, whatever its condition",
+    "Life is a gift from God, who alone may take it",
+    "A life is valuable if it is useful to other people",
+    "Whether a life should continue depends on what it is like to live"
+   ],
+   "answer": "D",
+   "tags": [
+    "M11",
+    "M11",
+    "M11",
+    "correct"
+   ],
+   "notes": [
+    "That is the sanctity of life view.",
+    "That is the religious basis of the sanctity of life.",
+    "Quality of life is about the person's own experience, not their usefulness.",
+    "Quality of life weighs the experience of the life for the person living it."
+   ]
+  },
+  {
+   "id": "F23",
+   "n": 95,
+   "misconception": "M12",
+   "stem": "One doctor withdraws treatment and the patient dies. Another gives a lethal injection. UK law treats them differently. What does Rachels argue?",
+   "options": [
+    "With the same intention and result, they are morally the same",
+    "The first is always right and the second always wrong",
+    "Whatever the law allows is morally right",
+    "Neither doctor is responsible for the death"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M12",
+    "M12",
+    "M12"
+   ],
+   "notes": [
+    "The bare difference between killing and letting die does not, for Rachels, make a moral difference.",
+    "That is the acts and omissions view that Rachels is attacking.",
+    "What is legal and what is morally defensible are separate questions.",
+    "Both made a decision that led to death; Rachels holds both responsible."
+   ]
+  },
+  {
+   "id": "F24",
+   "n": 96,
+   "misconception": "M12",
+   "stem": "Jones watches a child drown when he could easily have saved him. What does this case show about omissions?",
+   "options": [
+    "An omission is never blameworthy",
+    "Jones did nothing, so he caused nothing",
+    "Letting someone die can be as bad as killing",
+    "Only the law can say whether he did wrong"
+   ],
+   "answer": "C",
+   "tags": [
+    "M12",
+    "M12",
+    "correct",
+    "M12"
+   ],
+   "notes": [
+    "Jones is plainly to blame, though he only failed to act.",
+    "Choosing not to act is still a choice with consequences he could have prevented.",
+    "We judge Jones as harshly as Smith, who drowned the child himself.",
+    "Whether the law punishes him is a separate question from whether he did wrong."
+   ]
+  },
+  {
+   "id": "F25",
+   "n": 97,
+   "misconception": "M13",
+   "stem": "For Mill, which is a good reason for the state to stop an adult's free choice?",
+   "options": [
+    "The choice is bad for the person making it",
+    "The choice would harm other people",
+    "Most people find the choice distasteful",
+    "None, as no choice may ever be stopped"
+   ],
+   "answer": "B",
+   "tags": [
+    "M13",
+    "correct",
+    "M13",
+    "M13"
+   ],
+   "notes": [
+    "Mill rejects this: a person's own good is not enough reason to interfere.",
+    "Harm to others is the only ground Mill accepts.",
+    "Mill wants to protect individuals from the 'tyranny of the majority'.",
+    "Mill does set a limit: harm to others."
+   ]
+  },
+  {
+   "id": "F26",
+   "n": 98,
+   "misconception": "M13",
+   "stem": "A patient has the right to refuse treatment. Does it follow that her doctor must help her to die?",
+   "options": [
+    "Yes: autonomy means others must do what we choose",
+    "No: a right to refuse is not a right to help",
+    "Yes: Mill says that doctors must obey their patients",
+    "No: patients lose their autonomy when they are ill"
+   ],
+   "answer": "B",
+   "tags": [
+    "M13",
+    "correct",
+    "M13",
+    "M13"
+   ],
+   "notes": [
+    "Autonomy protects our own choices; it does not command other people.",
+    "Being free from interference does not oblige another person to act.",
+    "Mill's principle limits interference with us; it does not require others to help.",
+    "Illness does not remove autonomy from a person who can still decide."
+   ]
+  },
+  {
+   "id": "F27",
+   "n": 99,
+   "misconception": "M14",
+   "stem": "A student writes: ‘For Aquinas, conscience is God telling us what to do.’ What should she write instead?",
+   "options": [
+    "Conscience is our own reason making a moral judgement",
+    "Conscience is a feeling of guilt that God puts in us",
+    "Conscience is synderesis, which decides each case",
+    "Conscience is the rules our parents taught us"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M14",
+    "M14",
+    "M8"
+   ],
+   "notes": [
+    "For Aquinas conscience is an act of reason, not a voice.",
+    "Conscience is a judgement of reason, not a feeling.",
+    "Synderesis is the general habit; conscientia is the judgement in a particular case.",
+    "That is closer to Freud's super-ego than to Aquinas."
+   ]
+  },
+  {
+   "id": "F28",
+   "n": 100,
+   "misconception": "M14",
+   "stem": "Someone did not bother to check a fact they could easily have found out, and did wrong as a result. What would Aquinas say?",
+   "options": [
+    "Invincible ignorance: they are not to blame",
+    "Conscience cannot be wrong, so no wrong was done",
+    "They followed their conscience, so they are excused",
+    "Vincible ignorance: they are to blame"
+   ],
+   "answer": "D",
+   "tags": [
+    "M14",
+    "M14",
+    "M14",
+    "correct"
+   ],
+   "notes": [
+    "Invincible ignorance is when you did all you reasonably could to find out.",
+    "Conscience is reasoning, and reasoning from poor knowledge goes wrong.",
+    "Following conscience excuses only when the ignorance was invincible.",
+    "They could and should have known better, so the ignorance does not excuse them."
+   ]
+  },
+  {
+   "id": "F29",
+   "n": 101,
+   "misconception": "M15",
+   "stem": "For Freud, which part of the mind is present from birth and seeks pleasure?",
+   "options": [
+    "The ego",
+    "The id",
+    "The super-ego",
+    "Conscientia"
+   ],
+   "answer": "B",
+   "tags": [
+    "M15",
+    "correct",
+    "M15",
+    "M8"
+   ],
+   "notes": [
+    "The ego develops later and manages the id's demands.",
+    "The id is the instinctive, pleasure-seeking part, present from birth.",
+    "The super-ego is the last to develop, at about five, from parents and society.",
+    "Conscientia is Aquinas' term, not one of Freud's three parts."
+   ]
+  },
+  {
+   "id": "F30",
+   "n": 102,
+   "misconception": "M15",
+   "stem": "A man feels guilty about dancing, because his parents taught him it was sinful. What would Freud say the guilt shows?",
+   "options": [
+    "That dancing really is wrong",
+    "What his super-ego took in, not that dancing is wrong",
+    "That his id disapproves of dancing",
+    "That his reason has judged the act to be wrong"
+   ],
+   "answer": "B",
+   "tags": [
+    "M15",
+    "correct",
+    "M15",
+    "M8"
+   ],
+   "notes": [
+    "Freud says guilt may have nothing to do with whether the act is wrong.",
+    "For Freud guilt reflects internalised rules, not the rightness or wrongness of the act.",
+    "The id seeks pleasure; disapproval comes from the super-ego.",
+    "Reason judging the act is Aquinas' account, not Freud's."
+   ]
+  },
+  {
+   "id": "F31",
+   "n": 103,
+   "misconception": "M16",
+   "stem": "‘You shall not commit adultery’ (Exodus 20:14). What kind of reason against adultery is this?",
+   "options": [
+    "Nature: an argument from the purpose of sex",
+    "Covenant: an appeal to the couple's own vows",
+    "Society: an appeal to the good of families",
+    "Revelation: a command given in scripture"
+   ],
+   "answer": "D",
+   "tags": [
+    "M16",
+    "M16",
+    "M16",
+    "correct"
+   ],
+   "notes": [
+    "A nature reason would argue from what sex and marriage are for, not quote a command.",
+    "A covenant reason would point to the promises the couple made.",
+    "A society reason would point to the effects on children and the community.",
+    "It rests on what God is believed to have revealed."
+   ]
+  },
+  {
+   "id": "F32",
+   "n": 104,
+   "misconception": "M16",
+   "stem": "An engaged couple have sex before their wedding. Which term applies?",
+   "options": [
+    "Extramarital sex",
+    "Adultery",
+    "Cohabitation",
+    "Premarital sex"
+   ],
+   "answer": "D",
+   "tags": [
+    "M16",
+    "M16",
+    "M16",
+    "correct"
+   ],
+   "notes": [
+    "Extramarital sex involves a married person and someone who is not their spouse.",
+    "Adultery is extramarital sex; neither of them is married yet.",
+    "Cohabitation means an unmarried couple living together.",
+    "Premarital means before marriage."
+   ]
+  }
+ ]
+}

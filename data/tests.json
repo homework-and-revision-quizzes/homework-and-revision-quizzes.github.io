@@ -1,0 +1,9 @@
+{
+  "tests": [
+    {
+      "id": "y13-ethics",
+      "file": "data/y13-ethics.json",
+      "expect": { "questions": 72, "sections": 8, "topics": 16, "misconceptions": 16, "followups": 32 }
+    }
+  ]
+}
