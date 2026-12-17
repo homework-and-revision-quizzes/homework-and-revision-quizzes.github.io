@@ -424,6 +424,58 @@
         T.eq(n, 2, m.id);
       });
     });
+
+    /* ===== Default second go: every wrong question, two follow-ups, retries ===== */
+
+    var DEFAULT = { perIdea: null, followupsPerIdea: 2, slips: null };
+
+    T.test('default: every wrong question comes back, plus two follow-ups per idea', function () {
+      var s = manyWrong(data);
+      var groups = E.buildRounds(data, E.profile(data, all, s.ans), DEFAULT);
+      var m3 = groups[0];
+      T.eq(m3.id, 'M3');
+      T.eq(m3.items.filter(function (k) { return k.charAt(0) === 'q'; }), s.m3.map(function (qi) { return 'q' + qi; }));
+      T.eq(m3.items.filter(function (k) { return k.charAt(0) === 'f'; }).length, 2);
+      T.eq(m3.notAsked, []);
+      var slips = groups[groups.length - 1];
+      T.eq(slips.items, s.slips.map(function (qi) { return 'q' + qi; }));
+      groups.forEach(function (g) { T.eq(g.notAsked, [], g.id + ' leaves nothing out'); });
+    });
+
+    T.test('retries: right first time is cleared; right after a retry is cleared after retries', function () {
+      var s = manyWrong(data);
+      var groups = E.buildRounds(data, E.profile(data, all, s.ans), DEFAULT);
+      var g = groups[0], first = {}, done = {};
+      // Every item right first time except the first, which is wrong, then right.
+      g.items.forEach(function (k, i) {
+        var q = E.itemQuestion(data, k);
+        first[k] = i === 0 ? (correctIdx(q) + 1) % 4 : correctIdx(q);
+      });
+      var st = E.groupStatus(data, g, first, done);
+      T.eq([st.finished, st.cleared, st.retried], [false, false, false], 'nothing done yet');
+      g.items.forEach(function (k, i) { if (i > 0) done[k] = true; });
+      st = E.groupStatus(data, g, first, done);
+      T.eq([st.finished, st.cleared, st.retried], [false, false, false], 'one still to get right');
+      done[g.items[0]] = true;
+      st = E.groupStatus(data, g, first, done);
+      T.eq([st.finished, st.cleared, st.retried, st.correct, st.total], [true, false, true, g.items.length - 1, g.items.length]);
+      var sum = E.summarise(data, all, s.ans, groups, first, done);
+      T.eq(sum.groups[0].retried, true);
+      T.ok(/cleared after retries/.test(E.summaryText(data, sum)), 'summary text says cleared after retries');
+      // The question that needed a retry is still listed to revise.
+      var listed = [];
+      sum.revise.forEach(function (r) { listed = listed.concat(r.questions); });
+      T.ok(listed.indexOf(s.m3[0] + 1) >= 0, 'retried question is listed to revise');
+    });
+
+    T.test('retries: all right first time is cleared, not retried', function () {
+      var s = manyWrong(data);
+      var groups = E.buildRounds(data, E.profile(data, all, s.ans), DEFAULT);
+      var g = groups[0], first = {}, done = {};
+      g.items.forEach(function (k) { first[k] = correctIdx(E.itemQuestion(data, k)); done[k] = true; });
+      var st = E.groupStatus(data, g, first, done);
+      T.eq([st.finished, st.cleared, st.retried], [true, true, false]);
+    });
   }
 
   root.runValidation = runValidation;

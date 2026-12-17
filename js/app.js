@@ -220,7 +220,7 @@
 
   /* ---------- one question (used in the test and the second go) ---------- */
 
-  function optionList(q, order, name, selected, onChoose, locked) {
+  function optionList(q, order, name, selected, onChoose, locked, hideCorrect) {
     return h('div', { class: 'options' }, E.displayOptions(q, order).map(function (o) {
       var id = name + '-' + o.pos;
       var input = h('input', {
@@ -231,7 +231,7 @@
       var marks = [];
       var cls = 'option';
       if (locked) {
-        if (o.correct) { marks.push(h('span', { class: 'mark mark-correct', text: 'Correct answer' })); cls += ' is-correct'; }
+        if (o.correct && !hideCorrect) { marks.push(h('span', { class: 'mark mark-correct', text: 'Correct answer' })); cls += ' is-correct'; }
         if (o.orig === selected) {
           marks.push(h('span', { class: 'mark mark-chosen', text: 'Your answer' }));
           cls += o.correct ? '' : ' is-chosen';
@@ -323,11 +323,11 @@
     show(nodes, 'Check before you submit');
   }
 
-  // Caps on the second go. Defaults: two questions per idea (one from the test and one
-  // follow-up where there is one), and up to three "Other slips". A test can override
-  // these in data/tests.json with "secondGo"; null means no cap.
+  // Caps on the second go. Defaults: every question missed in the test comes back,
+  // plus up to two follow-ups per idea. A test can override these in
+  // data/tests.json with "secondGo"; null means no cap.
   function secondGoOptions() {
-    var o = { perIdea: 2, followupsPerIdea: 1, slips: 3 };
+    var o = { perIdea: null, followupsPerIdea: 2, slips: null };
     var c = (test && test.secondGo) || {};
     Object.keys(o).forEach(function (k) { if (k in c) o[k] = c[k]; });
     return o;
@@ -336,7 +336,7 @@
   function submit() {
     var prof = E.profile(data, state.qIdxs, state.answers);
     state.groups = E.buildRounds(data, prof, secondGoOptions());
-    state.round = { g: 0, i: 0, step: 'intro', orders: {}, answers: {} };
+    state.round = { g: 0, i: 0, step: 'intro', orders: {}, answers: {}, done: {}, tries: {}, queue: null, showing: null };
     state.stage = 'results';
     save();
     renderResults();
@@ -446,7 +446,9 @@
       actions = [button('Back to your summary', function () { viewingResultsFromSummary = false; renderSummary(); })];
     } else if (state.groups.length) {
       nodes.push(h('h2', { text: 'Your second go' }),
-        h('p', { text: 'Next, you will look again at each idea above, one at a time. For each one you will answer a few questions: some from the test, with the options in a new order, and some new ones on the same idea. This time you will see feedback straight after each answer.' }),
+        h('p', { text: 'Next, you will look again at each idea above, one at a time. For each one you will answer again every question you got wrong, with the options in a new order' +
+          (data.followups.length ? ', and some new questions on the same idea.' : '.') +
+          ' This time you will see feedback straight after each answer. If you get one wrong, it comes back until you get it right.' }),
         h('p', { text: 'You will answer ' + plural(state.groups.reduce(function (n, g) { return n + g.items.length; }, 0), 'question', 'questions') + ' in all. Your progress is saved, so you can stop and come back.' }));
       actions = [button(state.stage === 'results' ? 'Start your second go' : 'Carry on with your second go', function () {
         state.stage = 'round'; save(); renderRound();
@@ -466,16 +468,40 @@
     state.round.g++;
     state.round.i = 0;
     state.round.step = 'intro';
+    state.round.queue = null;
+    state.round.showing = null;
     pendingChoice = null;
     if (state.round.g >= state.groups.length) { state.stage = 'summary'; save(); return renderSummary(); }
     save();
     renderRound();
   }
 
+  // Saved attempts from before retries existed have no done, tries or queue.
+  function upgradeRound() {
+    var r = state.round;
+    if (r.done && r.tries) return;
+    r.done = {}; r.tries = {}; r.showing = null;
+    Object.keys(r.answers).forEach(function (k) {
+      if (E.isCorrect(E.itemQuestion(data, k), r.answers[k])) r.done[k] = true;
+      else r.tries[k] = [r.answers[k]];
+    });
+    r.queue = null;
+  }
+
+  // The items of this idea still to get right, in the order they will be asked.
+  function ensureQueue(g) {
+    if (!state.round.queue) {
+      state.round.queue = g.items.filter(function (k) { return !state.round.done[k]; });
+      save();
+    }
+    return state.round.queue;
+  }
+
   function renderRound() {
     var g = currentGroup();
     if (!g) { state.stage = 'summary'; save(); return renderSummary(); }
-    if (state.round.step === 'question' && state.round.i >= g.items.length) state.round.step = 'end';
+    upgradeRound();
+    if (state.round.step === 'question' && !state.round.showing && !ensureQueue(g).length) state.round.step = 'end';
     if (state.round.step === 'intro' && !g.items.length) state.round.step = 'end';
     if (state.round.step === 'intro') return renderRoundIntro(g);
     if (state.round.step === 'question') return renderRoundQuestion(g);
@@ -493,6 +519,7 @@
     var parts = [];
     if (fromTest) parts.push(plural(fromTest, 'question', 'questions') + ' from the test');
     if (fresh) parts.push(plural(fresh, 'new question', 'new questions'));
+    var again = 'If you get one wrong, you will see why, and it will come back later with the options in a new order, until you get it right.';
     var nodes = [h('p', { class: 'meta', text: roundPosition(g) }), h('h1', { text: g.name })];
     if (g.kind === 'slips') {
       nodes.push(h('p', { text: 'These are the questions where your answer was not linked to one of the misconceptions. Read each option carefully, and the notes after you answer.' }));
@@ -501,24 +528,33 @@
         h('p', { text: g.explanation }));
     }
     nodes.push(h('p', { text: 'You will answer ' + parts.join(' and ') + '.' }),
+      h('p', { text: again }),
       h('div', { class: 'actions' }, [button('Start', function () {
-        state.round.step = 'question'; state.round.i = 0; save(); renderRound();
+        state.round.step = 'question'; state.round.i = 0; state.round.queue = null; save(); renderRound();
       })]));
     show(nodes, g.name);
   }
 
   function renderRoundQuestion(g) {
-    var key = g.items[state.round.i];
+    var r = state.round;
+    var showing = r.showing;
+    var queue = ensureQueue(g);
+    var key = showing ? showing.key : queue[0];
     var q = E.itemQuestion(data, key);
-    if (!state.round.orders[key]) { state.round.orders[key] = E.shuffledOrder(); save(); }
-    var answered = typeof state.round.answers[key] === 'number';
-    var chosen = answered ? state.round.answers[key] : pendingChoice;
+    if (!r.orders[key]) { r.orders[key] = E.shuffledOrder(); save(); }
+    var chosen = showing ? showing.choice : pendingChoice;
     var isFollowup = key.charAt(0) === 'f';
-    var heading = 'Question ' + (state.round.i + 1) + ' of ' + g.items.length;
+    var tries = (r.tries[key] || []).length;
+    var doneCount = g.items.filter(function (k) { return r.done[k]; }).length;
+    var heading = showing && showing.correct
+      ? 'Question ' + doneCount + ' of ' + g.items.length + ' done'
+      : 'Question ' + (doneCount + 1) + ' of ' + g.items.length;
 
     var source = isFollowup
       ? 'New question on this idea'
       : 'From the test: question ' + q.n + ' (' + secName(E.sectionOf(data, +key.slice(1))) + ')';
+    var attempt = showing && !showing.correct ? tries : tries + 1;
+    if (attempt > 1) source += '. Attempt ' + attempt;
 
     var feedbackBox = h('div', { class: 'feedback', id: 'feedback' });
     var err = h('p', { class: 'error', role: 'alert' });
@@ -529,33 +565,49 @@
       h('p', { class: 'paper-n', text: source }),
       h('fieldset', { class: 'question' }, [
         h('legend', { class: 'stem', text: q.stem }),
-        optionList(q, state.round.orders[key], 'r' + key, chosen, function (orig) { pendingChoice = orig; err.textContent = ''; }, answered)
+        optionList(q, r.orders[key], 'r' + key + '-' + tries, chosen, function (orig) { pendingChoice = orig; err.textContent = ''; }, !!showing, !!showing && !showing.correct)
       ]),
       err
     ];
 
-    if (answered) {
+    if (showing) {
       var fb = E.feedback(q, chosen);
-      var fbKids = fb.correct
-        ? [h('h2', { id: 'fb-h', tabindex: '-1', text: 'Correct' }),
-           h('p', { text: fb.chosen.text }),
-           h('p', { text: fb.chosen.note })]
-        : [h('h2', { id: 'fb-h', tabindex: '-1', text: 'Not the correct answer' }),
-           h('dl', { class: 'qd' }, [
-             h('dt', { text: 'Your answer' }), h('dd', { text: fb.chosen.text }),
-             h('dt', { text: 'What this shows' }), h('dd', { text: fb.chosen.note }),
-             h('dt', { text: 'The correct answer' }), h('dd', { text: fb.answer.text }),
-             h('dt', { text: 'Why' }), h('dd', { text: fb.answer.note })
-           ])];
+      var fbKids;
+      if (fb.correct) {
+        fbKids = [h('h2', { id: 'fb-h', tabindex: '-1', text: 'Correct' }),
+          h('p', { text: fb.chosen.text }),
+          h('p', { text: fb.chosen.note })];
+        if (tries) fbKids.push(h('p', { text: 'You got there on attempt ' + (tries + 1) + '.' }));
+      } else {
+        var last = queue.length === 1;
+        fbKids = [h('h2', { id: 'fb-h', tabindex: '-1', text: 'Not yet' }),
+          h('dl', { class: 'qd' }, [
+            h('dt', { text: 'Your answer' }), h('dd', { text: fb.chosen.text }),
+            h('dt', { text: 'What this shows' }), h('dd', { text: fb.chosen.note })
+          ]),
+          h('p', { text: last
+            ? 'Think about why that answer is wrong, then have another go. The options will be in a new order.'
+            : 'This question will come back after the others in this set, with the options in a new order. Think about why that answer is wrong before you try it again.' })];
+      }
       feedbackBox.className = 'feedback ' + (fb.correct ? 'feedback-correct' : 'feedback-other');
       fbKids.forEach(function (k) { feedbackBox.appendChild(k); });
-      nodes.push(feedbackBox, h('div', { class: 'actions' }, [button('Next', function () {
-        state.round.i++; pendingChoice = null; save(); renderRound();
+      nodes.push(feedbackBox, h('div', { class: 'actions' }, [button(fb.correct ? 'Next' : (queue.length === 1 ? 'Try again' : 'Next'), function () {
+        queue.shift();
+        if (!showing.correct) {
+          queue.push(key);
+          r.orders[key] = E.shuffledOrder();
+        }
+        r.showing = null; pendingChoice = null; save(); renderRound();
+        var hd = document.querySelector('h1'); if (hd) { hd.setAttribute('tabindex', '-1'); hd.focus(); }
       })]));
     } else {
       nodes.push(h('div', { class: 'actions' }, [button('Check my answer', function () {
         if (typeof pendingChoice !== 'number') { err.textContent = 'Choose an answer first.'; return; }
-        state.round.answers[key] = pendingChoice;
+        var right = E.isCorrect(q, pendingChoice);
+        if (typeof r.answers[key] !== 'number') r.answers[key] = pendingChoice; // first answer is what is scored
+        if (right) r.done[key] = true;
+        else (r.tries[key] = r.tries[key] || []).push(pendingChoice);
+        r.showing = { key: key, choice: pendingChoice, correct: right };
         pendingChoice = null;
         save();
         renderRoundQuestion(g);
@@ -567,16 +619,18 @@
   }
 
   function renderRoundEnd(g) {
-    var st = E.groupStatus(data, g, state.round.answers);
+    var st = E.groupStatus(data, g, state.round.answers, state.round.done);
     var last = state.round.g === state.groups.length - 1;
     var msg = st.cleared
-      ? 'Cleared. You answered all ' + st.total + ' questions correctly.'
-      : 'Still to work on. You answered ' + st.correct + ' of ' + st.total + ' correctly. Your summary will show what to revise.';
-    if (st.cleared && st.total === 1) msg = 'Cleared. You answered the question correctly.';
+      ? (st.total === 1 ? 'Cleared. You answered the question correctly first time.'
+                        : 'Cleared. You answered all ' + st.total + ' questions correctly first time.')
+      : st.retried
+        ? 'Cleared after some retries. You got ' + st.correct + ' of ' + st.total + ' right first time, and the rest on another go. Your summary lists them under What to revise.'
+        : 'Still to work on. Your summary will show what to revise.';
     var nodes = [
       h('p', { class: 'meta', text: roundPosition(g) }),
       h('h1', { text: g.name }),
-      h('p', { class: 'status ' + (st.cleared ? 'status-cleared' : 'status-todo'), text: msg }),
+      h('p', { class: 'status ' + (st.cleared || st.retried ? 'status-cleared' : 'status-todo'), text: msg }),
       h('div', { class: 'actions' }, [button(last ? 'See your summary' : 'Next', nextGroup)])
     ];
     show(nodes, g.name);
@@ -585,7 +639,7 @@
   /* ---------- stage 4: summary ---------- */
 
   function renderSummary() {
-    var sum = E.summarise(data, state.qIdxs, state.answers, state.groups, state.round ? state.round.answers : {});
+    var sum = E.summarise(data, state.qIdxs, state.answers, state.groups, state.round ? state.round.answers : {}, state.round ? state.round.done : undefined);
     var f = sum.first;
     var nodes = [
       h('h1', { text: 'Your summary' }),
@@ -594,7 +648,7 @@
       h('p', { text: 'First go: ' + f.correct + ' out of ' + f.total + ' (' + E.pct(f.correct, f.total) + '%).' })
     ];
     if (sum.second.total) {
-      nodes.push(h('p', { text: 'Second go: ' + sum.second.correct + ' out of ' + sum.second.total + ' correct.' }));
+      nodes.push(h('p', { text: 'Second go: ' + sum.second.correct + ' out of ' + sum.second.total + ' right first time.' }));
     }
 
     nodes.push(h('h2', { text: 'Ideas' }));
@@ -614,8 +668,10 @@
           return h('tr', {}, [
             h('th', { scope: 'row', text: g.name }),
             h('td', { text: before }),
-            h('td', {}, [h('span', { class: g.cleared ? 'status-cleared' : 'status-todo',
-              text: (g.cleared ? 'Cleared' : 'Still to work on') + ' (' + g.correct + ' of ' + g.total + ')' })])
+            h('td', {}, [h('span', { class: g.cleared || g.retried ? 'status-cleared' : 'status-todo',
+              text: g.cleared ? 'Cleared (' + g.total + ' of ' + g.total + ' first time)'
+                : g.retried ? 'Cleared after retries (' + g.correct + ' of ' + g.total + ' first time)'
+                : 'Still to work on' })])
           ]);
         }))
       ]));
@@ -625,7 +681,7 @@
     if (!sum.revise.length) {
       nodes.push(h('p', { text: 'Every question in this attempt is now answered correctly. Nothing is left to revise from it.' }));
     } else {
-      nodes.push(h('p', { text: 'These topics have questions that are still not correct. Some were not asked again in your second go, to keep it short: look at them on your results page.' }),
+      nodes.push(h('p', { text: 'These topics have questions you got wrong, in the test and again in your second go, or that you did not answer.' + (sum.revise.some(function (r) { return r.notAsked.length; }) ? ' Some were not asked again in your second go: look at them on your results page.' : '') }),
         h('ul', { class: 'revise' }, sum.revise.map(function (r) {
           var still = [], skipped = [], blank = [];
           r.questions.forEach(function (n) {
@@ -643,7 +699,7 @@
           return h('li', { text: E.titleCase(r.section) + ': ' + r.name + ' – ' + parts.join('; ') });
         })));
     }
-    var todo = sum.groups.filter(function (g) { return !g.cleared && g.kind === 'misconception'; });
+    var todo = sum.groups.filter(function (g) { return !g.cleared && !g.retried && g.kind === 'misconception'; });
     if (todo.length) {
       nodes.push(h('p', { text: 'Ideas still to work on: ' + todo.map(function (g) { return g.name; }).join('; ') + '.' }));
     }

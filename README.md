@@ -83,7 +83,7 @@ Anyone with the link can read the data file, including the answers. That's fine 
 
    `expect` is optional. Any count you give is checked, and a mismatch is reported.
 
-   `secondGo` is optional too. It caps how long the second go can be. The default is two questions per idea (one from the test and one follow-up; two from the test if there are no follow-ups) and up to three "Other slips". To change it, add for example `"secondGo": { "perIdea": 3, "followupsPerIdea": 2, "slips": 5 }`. Set a value to `null` to remove that cap. Questions that the cap leaves out still appear on the results page, and in "What to revise", marked "not asked again".
+   `secondGo` is optional too. It controls how long the second go is. By default, every question the student got wrong comes back, plus up to two follow-ups per idea. A question answered wrong in the second go comes back later in the same set, with the options in a new order, until it is answered correctly. The first answer is the one that counts: an idea is "cleared" if everything was right first time, and "cleared after retries" otherwise. To cap the length, add for example `"secondGo": { "perIdea": 3, "followupsPerIdea": 1, "slips": 5 }`. `null` means no cap. Questions that a cap leaves out still appear on the results page, and in "What to revise", marked "not asked again".
 3. Run `sh tests/run.sh` to check the new file.
 4. Give each test its own link: `…/index.html?test=y12-ethics`. With more than one test listed, the plain address shows a list to choose from, using each entry's `title`. Each test saves its progress separately.
 

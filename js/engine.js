@@ -390,31 +390,43 @@
     return groups;
   }
 
-  function groupStatus(data, group, roundAnswers) {
-    var correct = 0, answered = 0;
+  /**
+   * roundAnswers: the FIRST answer given to each item in the second go.
+   * done (optional): items finally answered correctly, after any retries.
+   * Without done, an item counts as finished once it has a first answer.
+   *   firstTime  items right first time
+   *   finished   every item answered (and, with done, finally right)
+   *   cleared    finished, all right first time
+   *   retried    finished, but some needed another go
+   */
+  function groupStatus(data, group, roundAnswers, done) {
+    var correct = 0, answered = 0, finishedItems = 0;
     group.assess.forEach(function (k) {
       var a = roundAnswers[k];
       if (typeof a === 'number') answered++;
       if (isCorrect(itemQuestion(data, k), a)) correct++;
+      if (done ? done[k] : typeof a === 'number') finishedItems++;
     });
     var total = group.assess.length;
+    var finished = finishedItems === total;
     return {
       correct: correct,
       answered: answered,
       total: total,
-      finished: answered === total,
-      cleared: total > 0 && correct === total
+      finished: finished,
+      cleared: total > 0 && finished && correct === total,
+      retried: total > 0 && !!done && finished && correct < total
     };
   }
 
   /* ---------- final summary ---------- */
 
-  function summarise(data, qIdxs, answers, groups, roundAnswers) {
+  function summarise(data, qIdxs, answers, groups, roundAnswers, done) {
     var first = score(data, qIdxs, answers);
     var rows = groups.map(function (g) {
-      var st = groupStatus(data, g, roundAnswers);
+      var st = groupStatus(data, g, roundAnswers, done);
       return { kind: g.kind, id: g.id, name: g.name, level: g.level, count: g.count,
-               correct: st.correct, total: st.total, cleared: st.cleared };
+               correct: st.correct, total: st.total, cleared: st.cleared, retried: st.retried };
     });
     var secondCorrect = 0, secondTotal = 0;
     Object.keys(roundAnswers).forEach(function (k) {
@@ -458,6 +470,11 @@
   function pct(c, t) { return t ? Math.round((100 * c) / t) : 0; }
 
   function summaryText(data, s) {
+    function status(g) {
+      if (g.cleared) return 'cleared';
+      if (g.retried) return 'cleared after retries (' + g.correct + ' of ' + g.total + ' right first time)';
+      return 'still to work on';
+    }
     var lines = [];
     lines.push(data.title);
     lines.push('');
@@ -466,7 +483,7 @@
       lines.push('  ' + titleCase(sec.name) + ': ' + sec.correct + ' out of ' + sec.total);
     });
     if (s.second.total) {
-      lines.push('Second go: ' + s.second.correct + ' out of ' + s.second.total);
+      lines.push('Second go: ' + s.second.correct + ' out of ' + s.second.total + ' right first time');
     }
     var mis = s.groups.filter(function (g) { return g.kind === 'misconception'; });
     lines.push('');
@@ -474,14 +491,14 @@
       lines.push('Misconceptions:');
       mis.forEach(function (g) {
         lines.push('  ' + g.name + ' - ' + (g.level === 'shown' ? 'shown' : 'possible') +
-                   ', now ' + (g.cleared ? 'cleared' : 'still to work on'));
+                   ', now ' + status(g));
       });
     } else {
       lines.push('Misconceptions: none found');
     }
     var slips = s.groups.filter(function (g) { return g.kind === 'slips'; })[0];
     if (slips) {
-      lines.push('Other slips: ' + slips.count + ', now ' + (slips.cleared ? 'cleared' : 'still to work on'));
+      lines.push('Other slips: ' + slips.count + ', now ' + status(slips));
     }
     return lines.join('\n');
   }
