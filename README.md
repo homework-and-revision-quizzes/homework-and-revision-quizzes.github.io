@@ -4,6 +4,7 @@ One engine, many tests. Live at https://homework-and-revision-quizzes.github.io/
 
 - Year 13 Ethics: https://homework-and-revision-quizzes.github.io/?test=y13-ethics
 - Year 12 Ethics: https://homework-and-revision-quizzes.github.io/?test=y12-ethics
+- Year 10 Sociology: https://homework-and-revision-quizzes.github.io/?test=y10-sociology
 
 A static revision self-test. Students answer the questions with no feedback. They then see their score and which misconceptions their answers point to, and get a second go at exactly those ideas, with feedback after each answer.
 

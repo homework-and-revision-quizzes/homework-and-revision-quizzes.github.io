@@ -1,0 +1,1311 @@
+{
+ "title": "Year 10 Sociology: 50-question knowledge check",
+ "intro": "Autumn 1: The Sociological Approach · Autumn 2: Research Methods",
+ "key": "DABDDCCDBBCABABACBDDBBDBDACAADCDACACACCABCDADBACBB",
+ "sections": [
+  [
+   "Autumn 1: The Sociological Approach",
+   0
+  ],
+  [
+   "Autumn 2: Research Methods",
+   25
+  ]
+ ],
+ "topics": [
+  [
+   "Autumn 1: The Sociological Approach",
+   "A. What is sociology? Conflict and consensus",
+   0
+  ],
+  [
+   "Autumn 1: The Sociological Approach",
+   "B. Durkheim and functionalism",
+   4
+  ],
+  [
+   "Autumn 1: The Sociological Approach",
+   "C. Marx and Marxism",
+   9
+  ],
+  [
+   "Autumn 1: The Sociological Approach",
+   "D. Weber and interactionism",
+   14
+  ],
+  [
+   "Autumn 1: The Sociological Approach",
+   "E. Feminism",
+   19
+  ],
+  [
+   "Autumn 1: The Sociological Approach",
+   "F. The New Right",
+   22
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "G. Designing research: aims, science and key ideas",
+   25
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "H. Experiments",
+   30
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "I. Surveys and questionnaires",
+   33
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "J. Interviews",
+   36
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "K. Observation",
+   39
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "L. Ethnography and case studies",
+   43
+  ],
+  [
+   "Autumn 2: Research Methods",
+   "M. Longitudinal studies",
+   47
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "stem": "C. Wright Mills said sociologists need a 'sociological imagination'. What does this mean?",
+   "options": [
+    "Stepping back to see the big picture and leaving individual lives out",
+    "Using creative ideas where there is no evidence available",
+    "Imagining what life would be like in a completely different society",
+    "Seeing how a person's private troubles are linked to public issues in society"
+   ],
+   "answer": "D",
+   "tags": [
+    "M2",
+    "M6",
+    "M6",
+    "correct"
+   ],
+   "notes": [
+    "Mills wanted the opposite: the sociological imagination links individual lives to the bigger picture, so it never leaves people's lives out.",
+    "Here \"imagination\" does not mean making things up; sociologists still need evidence, and Mills meant a way of seeing, not guessing.",
+    "Imagining another society is not Mills's idea; he meant linking a person's private troubles to public issues in their own society.",
+    "Right: Mills's sociological imagination links a person's private troubles to public issues, like one job loss to a whole town's factory closing."
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "Which of these is a public issue rather than a personal trouble?",
+   "options": [
+    "One in five young people in a town are out of work after its main employer closes",
+    "A student misses a job interview because they overslept",
+    "A teenager argues with a parent about getting a Saturday job",
+    "A worker is sacked for being rude to customers"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M2",
+    "M2",
+    "M2"
+   ],
+   "notes": [
+    "Right: when one in five young people lose work after a closure, it is a pattern caused by society, so it is a public issue.",
+    "Oversleeping affects one person and has a personal cause, so it is a personal trouble, not a public issue.",
+    "An argument in one family is a personal trouble; a public issue affects many people and has causes in society.",
+    "Being sacked for rudeness is about one person's behaviour, so it is a personal trouble rather than a public issue."
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "Why is Auguste Comte important in the history of sociology?",
+   "options": [
+    "He showed that labels change how people behave",
+    "He named the subject and argued society could be studied scientifically",
+    "He proved that society is held together by religion",
+    "He wrote the first study of capitalism and social class"
+   ],
+   "answer": "B",
+   "tags": [
+    "M1",
+    "correct",
+    "M1",
+    "M1"
+   ],
+   "notes": [
+    "The idea that labels change behaviour belongs to interactionists such as Becker, not to Comte.",
+    "Right: Comte, \"the father of sociology\", gave the subject its name and argued society could be studied scientifically.",
+    "Comte did not prove this; the idea that shared values hold society together belongs to Durkheim and functionalism.",
+    "Writing about capitalism and social class is Marx's work, not Comte's."
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "Which statement best describes a conflict perspective?",
+   "options": [
+    "Most people in society are unhappy or angry",
+    "Wars and riots are the main things sociologists should study",
+    "People in society disagree about nearly everything",
+    "Society is made up of groups whose interests are opposed"
+   ],
+   "answer": "D",
+   "tags": [
+    "M3",
+    "M3",
+    "M3",
+    "correct"
+   ],
+   "notes": [
+    "A conflict perspective is not about people's moods; it says groups in society have opposed interests, such as owners and workers.",
+    "Conflict theorists study all of society, not just wars and riots; \"conflict\" means groups with opposed interests.",
+    "Conflict theorists do not say people disagree about everything; they say some groups' interests are opposed, such as owners and workers.",
+    "Right: a conflict perspective sees society as made up of groups, such as classes or genders, whose interests are opposed."
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Which of these would Durkheim call a social fact?",
+   "options": [
+    "One pupil's reason for staying at home on a Monday",
+    "A head teacher's opinion about why pupils miss school",
+    "A parent's decision to take a child on holiday in term time",
+    "The absence rate in a school staying almost the same year after year"
+   ],
+   "answer": "D",
+   "tags": [
+    "M2",
+    "M2",
+    "M2",
+    "correct"
+   ],
+   "notes": [
+    "One pupil's reason is an individual act; a social fact is a pattern across society, like the overall absence rate.",
+    "A head teacher's opinion is one person's view; Durkheim's social facts are patterns that exist across society.",
+    "One parent's decision is an individual act; Durkheim looked at patterns, such as rates that stay steady over time.",
+    "Right: the absence rate staying the same each year is a social fact, a pattern bigger than any one pupil's reasons."
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "What do functionalists mean by value consensus?",
+   "options": [
+    "A belief that every person has equal value",
+    "The ruling class persuading workers to accept its ideas",
+    "Broad agreement across society about what is right and important",
+    "A decision reached when the majority vote for it"
+   ],
+   "answer": "C",
+   "tags": [
+    "M6",
+    "M1",
+    "correct",
+    "M6"
+   ],
+   "notes": [
+    "Value consensus is not about everyone being worth the same; it means broad agreement about what is right and important.",
+    "This is ruling class ideology, a Marxist idea; value consensus is a functionalist idea about values people genuinely share.",
+    "Right: for functionalists, value consensus is broad agreement about what is right and important, which helps hold society together.",
+    "Value consensus is not a majority vote; it means shared values that most people agree on without needing to vote."
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "Durkheim compared society to a body. Which criticism of this comparison would a conflict theorist make?",
+   "options": [
+    "Society is much larger and more complicated than a body",
+    "Not every society has the same institutions",
+    "Organs cannot have opposed interests, but groups in society can",
+    "A body grows old and dies, but societies carry on"
+   ],
+   "answer": "C",
+   "tags": [
+    "M3",
+    "M3",
+    "correct",
+    "M3"
+   ],
+   "notes": [
+    "That may be true, but the conflict point is that groups in society can have opposed interests, while organs cannot.",
+    "This is not the conflict criticism; conflict theorists say groups in society have opposed interests, which body parts never have.",
+    "Right: organs all work for the body, but groups in society, such as owners and workers, can want opposite things.",
+    "This criticism is not about conflict; the conflict point is that groups in society can have opposed interests, unlike body parts."
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "Which finding would most challenge the functionalist claim that Britain is a meritocracy?",
+   "options": [
+    "People who train for longer, such as doctors, are usually paid more than other workers",
+    "Some people who were born into poor families go on to become very wealthy in later life",
+    "Pupils who attend the same school leave with very different sets of exam grades",
+    "People educated at private schools hold a far larger share of top jobs than their numbers would predict"
+   ],
+   "answer": "D",
+   "tags": [
+    "M7",
+    "M7",
+    "M7",
+    "correct"
+   ],
+   "notes": [
+    "Doctors earning more fits the meritocracy claim, so it supports functionalists rather than challenging them.",
+    "Poor people becoming rich fits the idea of meritocracy, so this supports the claim rather than challenging it.",
+    "Different grades in the same school could come from ability and effort, so this does not challenge meritocracy.",
+    "Right: if private school pupils get far more top jobs, background matters, not just ability and effort, which challenges meritocracy."
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Which statement about schools would a functionalist make?",
+   "options": [
+    "Schools steer girls and boys towards different subjects and careers",
+    "Schools pass on shared values and sort people into the roles that suit their abilities",
+    "Schools teach working-class pupils to accept low-paid work without complaint",
+    "What matters in school is how teachers and pupils see and label each other"
+   ],
+   "answer": "B",
+   "tags": [
+    "M1",
+    "correct",
+    "M1",
+    "M1"
+   ],
+   "notes": [
+    "Steering girls and boys into different subjects is a feminist point about gender, not a functionalist one.",
+    "Right: functionalists say schools pass on shared values and sort people into roles that suit their abilities.",
+    "Teaching working-class pupils to accept low pay is a Marxist view of schools, not a functionalist one.",
+    "How teachers and pupils label each other is the interactionist view, which looks at small-scale interaction."
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "For Marx, what makes someone a member of the bourgeoisie?",
+   "options": [
+    "They earn a high income",
+    "They own the means of production",
+    "They hold a position in government",
+    "They have a professional, middle-class job"
+   ],
+   "answer": "B",
+   "tags": [
+    "M4",
+    "correct",
+    "M4",
+    "M4"
+   ],
+   "notes": [
+    "For Marx, class depends on ownership, not income; a high earner who owns no business is still proletariat.",
+    "Right: the bourgeoisie own the means of production, such as factories, land and machines.",
+    "Holding a government job does not make you bourgeoisie; for Marx, class depends on owning the means of production.",
+    "The bourgeoisie are not just \"middle class\"; for Marx, they are the owners of the means of production."
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "A footballer is paid £200,000 a week by his club. How would Marx classify him, and why?",
+   "options": [
+    "Bourgeoisie, because he is far richer than most people",
+    "Bourgeoisie, because he has fame and status",
+    "Proletariat, because he sells his labour and does not own the club",
+    "Neither, because sport is not part of the economy"
+   ],
+   "answer": "C",
+   "tags": [
+    "M4",
+    "M4",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "Being rich does not make him bourgeoisie; he does not own the club, so he sells his labour like any worker.",
+    "Fame and status matter more to Weber; for Marx class depends on ownership, and the footballer does not own the club.",
+    "Right: he is paid a huge wage, but he sells his labour and does not own the club, so Marx would call him proletariat.",
+    "Football clubs are businesses with owners and workers, so Marx's ideas about class apply to sport too."
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "What did Marx mean by exploitation?",
+   "options": [
+    "Owners keep part of the value that workers' labour creates, however well they treat them",
+    "Workers are paid less than the legal minimum, so the owner is breaking the law",
+    "Workers are made to work very long hours with few breaks or holidays",
+    "Owners treat their workers cruelly or unfairly, for example by shouting at them"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M5",
+    "M5",
+    "M5"
+   ],
+   "notes": [
+    "Right: for Marx, owners keep part of the value workers create as profit, so even a kind owner exploits workers.",
+    "Exploitation is not about breaking the law; owners exploit workers even when they pay well above the minimum wage.",
+    "Long hours can make things worse, but for Marx exploitation means owners keeping part of the value workers create.",
+    "Exploitation is not about cruelty; a kind, polite owner still keeps part of the value workers create."
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "Which of these belongs to the infrastructure (the economic base) rather than the superstructure?",
+   "options": [
+    "The religious beliefs and values people hold",
+    "The factories and machines used to produce goods",
+    "The schools and colleges that educate children",
+    "The courts and the legal system that punish crime"
+   ],
+   "answer": "B",
+   "tags": [
+    "M15",
+    "correct",
+    "M15",
+    "M15"
+   ],
+   "notes": [
+    "Beliefs and values are part of the superstructure, which Marx said is shaped by the economic base.",
+    "Right: factories and machines are the means of production, so they belong to the infrastructure, the economic base.",
+    "Schools and colleges are part of the superstructure; for Marx, they pass on ideas that suit the economic base.",
+    "Courts and the legal system are part of the superstructure, built on top of the economic base."
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "A warehouse worker says: 'My boss deserves his millions. Anyone can get rich if they work hard enough.' What would a Marxist call this?",
+   "options": [
+    "False consciousness",
+    "Value consensus",
+    "Social mobility",
+    "Class conflict"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M1",
+    "M15",
+    "M15"
+   ],
+   "notes": [
+    "Right: believing the system is fair when it mainly benefits the owners is what Marx called false consciousness.",
+    "Value consensus is a functionalist idea about genuinely shared values; a Marxist would say this worker has been misled.",
+    "Social mobility means moving up or down between classes; this worker is not moving, he is accepting the owners' ideas.",
+    "Class conflict would mean the worker seeing his interests as opposed to his boss's, but he believes the opposite."
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "How does Weber's work on the Protestant work ethic challenge Marx?",
+   "options": [
+    "It suggests religion always keeps workers in their place",
+    "It suggests ideas and values, not only economic class, can change society",
+    "It suggests capitalism began much earlier than Marx thought",
+    "It suggests workers in Protestant countries were not exploited"
+   ],
+   "answer": "B",
+   "tags": [
+    "M1",
+    "correct",
+    "none",
+    "none"
+   ],
+   "notes": [
+    "Religion keeping workers in their place is closer to Marx's view; Weber showed religious ideas could help change society.",
+    "Right: Weber showed Protestant ideas about hard work helped capitalism begin, so ideas and values, not only class, can change society.",
+    "Weber's argument was not about when capitalism began; it was about ideas and values helping to cause change.",
+    "Weber did not claim Protestant workers escaped exploitation; his point was that religious ideas helped bring about capitalism."
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "Staff follow a head teacher's instructions because of the post she holds and the rules that go with it. Which of Weber's types of authority is this?",
+   "options": [
+    "Legal (bureaucratic) authority",
+    "Rationalisation",
+    "Traditional authority",
+    "Charismatic authority"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M15",
+    "M15",
+    "M15"
+   ],
+   "notes": [
+    "Right: legal (bureaucratic) authority comes from the position someone holds and the rules attached to it.",
+    "Rationalisation is Weber's idea about society becoming more rule-based and efficient; it is not a type of authority.",
+    "Traditional authority comes from custom, doing things the way they have always been done, not from a post and its rules.",
+    "Charismatic authority comes from someone's personal qualities, not from the post they hold."
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "Which statement would Weber accept but Marx reject?",
+   "options": [
+    "Owners and workers have interests that are opposed, and this is the main cause of change",
+    "Everyone who works for a wage belongs to one class with the same interests",
+    "Workers are divided from one another by qualifications, skills, status and power",
+    "Capitalism will be overthrown once workers see their true position in society"
+   ],
+   "answer": "C",
+   "tags": [
+    "M1",
+    "M1",
+    "correct",
+    "M1"
+   ],
+   "notes": [
+    "This is Marx's view; Weber rejected class conflict as the main cause of change.",
+    "Marx saw all wage workers as one class; Weber argued workers are divided by qualifications, skills, status and power.",
+    "Right: Weber said workers are divided by qualifications, skills, status and power, while Marx saw them as one class.",
+    "Predicting a workers' revolution is Marx's view; Weber was a critic of communist revolution."
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "Which research question would an interactionist be most likely to ask?",
+   "options": [
+    "How does the education system keep the class structure in place?",
+    "How do the labels teachers use affect the way pupils see themselves?",
+    "Why do girls get better GCSE results than boys across the country?",
+    "What functions does education perform for society as a whole?"
+   ],
+   "answer": "B",
+   "tags": [
+    "M1",
+    "correct",
+    "M1",
+    "M1"
+   ],
+   "notes": [
+    "Keeping the class structure in place is a Marxist question about the whole of society, not an interactionist one.",
+    "Right: interactionists study small-scale interaction, such as how teachers' labels shape pupils' self-concept.",
+    "National patterns in results are a large-scale question; interactionists look at small-scale interaction and meanings.",
+    "The functions education performs for society is a functionalist question about the whole of society."
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "After a pupil is excluded once, staff and pupils see everything he does through that one label and overlook everything else about him. What is this called?",
+   "options": [
+    "Self-fulfilling prophecy",
+    "Negotiation",
+    "Self-concept",
+    "Master status"
+   ],
+   "answer": "D",
+   "tags": [
+    "M15",
+    "M15",
+    "M15",
+    "correct"
+   ],
+   "notes": [
+    "A self-fulfilling prophecy is when the pupil starts to act like his label; here, others see only the label.",
+    "Negotiation is when people resist or change a label; here, the label has taken over how he is seen.",
+    "Self-concept is how the pupil sees himself; the question is about how others see him through one label.",
+    "Right: master status is when one label, like \"excluded\", takes over and people see everything about him through it."
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "Which statement best separates feminism from Marxism?",
+   "options": [
+    "Feminists study small-scale interaction; Marxists study whole societies",
+    "Feminists want to change society; Marxists only want to describe it",
+    "Feminists are a consensus perspective; Marxists are a conflict perspective",
+    "Feminists see the main division in society as gender; Marxists see it as class"
+   ],
+   "answer": "D",
+   "tags": [
+    "M1",
+    "none",
+    "M3",
+    "correct"
+   ],
+   "notes": [
+    "Studying small-scale interaction describes interactionists, not feminists.",
+    "Marxists want to change society too; the real difference is that feminists focus on gender and Marxists on class.",
+    "Both are conflict perspectives: feminists see men's and women's interests as opposed, while Marxists see classes as opposed.",
+    "Right: feminists see gender (patriarchy) as the main division in society, while Marxists see class."
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A woman chooses to stay at home full time. Which response is the radical feminist one?",
+   "options": [
+    "It is good for society, because traditional families bring up children best",
+    "Her choice is not really free, because patriarchy shapes what women come to want",
+    "It is fine as long as she had the same opportunities and legal rights as a man",
+    "Her unpaid work mainly benefits employers, who get workers cared for at no cost"
+   ],
+   "answer": "B",
+   "tags": [
+    "M1",
+    "correct",
+    "M1",
+    "M1"
+   ],
+   "notes": [
+    "Saying traditional families bring up children best is a New Right or functionalist view, not a feminist one.",
+    "Right: radical feminists argue patriarchy (male power) shapes what women want, so a choice can feel free without being free.",
+    "Focusing on equal rights and opportunities is the liberal feminist view, not the radical one.",
+    "Unpaid work benefiting employers is the Marxist feminist view, which links women's position to capitalism."
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Why did feminists criticise early sociology?",
+   "options": [
+    "It spent too much time on the family and not enough on work",
+    "It was mostly written by men about men, and treated their lives as everyone's",
+    "It used too many interviews and not enough statistics",
+    "It claimed that women and men were already equal in law"
+   ],
+   "answer": "B",
+   "tags": [
+    "none",
+    "correct",
+    "M9",
+    "none"
+   ],
+   "notes": [
+    "Feminists criticised early sociology for leaving women out, not for spending too long on the family.",
+    "Right: feminists said early sociology was written mostly by men about men and treated men's lives as everyone's.",
+    "Feminists' criticism was about leaving women out, not about the balance of interviews and statistics.",
+    "Feminists did not criticise sociology for this; their point was that women's lives were left out."
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "What does the New Right mean by a 'culture of dependency'?",
+   "options": [
+    "Workers depend on owners because they have nothing to sell but their labour",
+    "Poor countries rely on aid from richer countries",
+    "Children depend on their parents for longer than in the past",
+    "Welfare benefits lead some people to rely on the state rather than on work"
+   ],
+   "answer": "D",
+   "tags": [
+    "M1",
+    "M6",
+    "M6",
+    "correct"
+   ],
+   "notes": [
+    "Workers depending on owners because they only have their labour to sell is Marx's idea, not the New Right's.",
+    "Poor countries relying on aid is a different topic; the culture of dependency is about welfare benefits within a country.",
+    "The culture of dependency is not about children and parents; it is the claim that benefits make people rely on the state.",
+    "Right: the New Right claim that welfare benefits lead some people to rely on the state instead of working."
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Which is a criticism of Charles Murray's idea of an underclass?",
+   "options": [
+    "It ignores the part that family life plays in bringing up children",
+    "It blames the poor for poverty and ignores causes such as unemployment and low pay",
+    "It claims that everyone in Britain has an equal chance of success",
+    "It pays too much attention to the way wealth is shared out"
+   ],
+   "answer": "B",
+   "tags": [
+    "M7",
+    "correct",
+    "M7",
+    "M7"
+   ],
+   "notes": [
+    "Murray stressed family life a lot, so saying he ignored it does not fit what he actually argued.",
+    "Right: critics say Murray blames poor people's attitudes and ignores causes such as unemployment and low pay.",
+    "Murray did not claim everyone has an equal chance, so this criticism does not fit his argument.",
+    "Murray focused on behaviour and attitudes, not on how wealth is shared out, so this criticism does not fit."
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "Which of these is an example of marketisation?",
+   "options": [
+    "A local council running all the schools in its area",
+    "Schools teaching pupils how to manage money",
+    "The government raising taxes to pay for more teachers",
+    "Universities charging fees and competing with each other for students"
+   ],
+   "answer": "D",
+   "tags": [
+    "M6",
+    "M6",
+    "M6",
+    "correct"
+   ],
+   "notes": [
+    "A council running all its schools is the opposite of marketisation, which brings competition and choice into services.",
+    "Teaching money skills is not marketisation; marketisation means making services like education work more like a market.",
+    "Raising taxes to pay for teachers is state spending; marketisation means competition, choice and paying for services.",
+    "Right: universities charging fees and competing for students is marketisation, making education work like a market."
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Which of these is a hypothesis rather than an aim?",
+   "options": [
+    "Pupils who eat breakfast score higher in tests than pupils who do not",
+    "What do pupils eat before they come to school?",
+    "To find out how pupils feel about school breakfast clubs",
+    "To explore the reasons why some pupils skip breakfast"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M10",
+    "M10",
+    "M10"
+   ],
+   "notes": [
+    "Right: a hypothesis is a statement that can be tested, like this prediction about breakfast and test scores.",
+    "This is a research question; a hypothesis is a statement that research can test as true or false.",
+    "\"To find out\" states an aim; a hypothesis is a testable statement predicting what you will find.",
+    "\"To explore\" states an aim; a hypothesis is a statement that can be tested as true or false."
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "A researcher tries her questionnaire on ten people first and finds that two questions confuse them. What has she carried out?",
+   "options": [
+    "A case study",
+    "A longitudinal study",
+    "A pilot study",
+    "A peer review"
+   ],
+   "answer": "C",
+   "tags": [
+    "M10",
+    "M10",
+    "correct",
+    "M10"
+   ],
+   "notes": [
+    "A case study looks in depth at one group or place; trying out a questionnaire first is a pilot study.",
+    "A longitudinal study follows the same people over many years; a small trial run is a pilot study.",
+    "Right: a pilot study is a small trial run that finds problems, like confusing questions, before the real research.",
+    "Peer review is when other experts check research after it is written; a trial run beforehand is a pilot study."
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "Which researcher is working in an interpretivist way?",
+   "options": [
+    "One who spends months talking with young carers to understand what caring means to them",
+    "One who compares official statistics on young carers across ten years",
+    "One who counts how many young carers there are in each region",
+    "One who tests whether young carers get lower exam grades than other pupils"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M9",
+    "M9",
+    "M9"
+   ],
+   "notes": [
+    "Right: interpretivists want to understand the meanings people give to their lives, so months of talking fits that approach.",
+    "Comparing official statistics gives numbers, which suits positivists rather than interpretivists.",
+    "Counting young carers gives quantitative data, which suits positivists, not interpretivists.",
+    "Testing whether one thing affects another is a positivist, scientific approach, not an interpretivist one."
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "A questionnaire gives the same results every time it is repeated, but many people do not answer it truthfully. How should the data be described?",
+   "options": [
+    "Reliable but not valid",
+    "Valid but not reliable",
+    "Neither valid nor reliable",
+    "Both valid and reliable"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M8",
+    "M8",
+    "M8"
+   ],
+   "notes": [
+    "Right: getting the same results each time makes it reliable, but untruthful answers mean it is not valid.",
+    "It is the other way round: the same results each time means reliable, and untruthful answers mean not valid.",
+    "It does get the same results every time, so it is reliable, even though it is not valid.",
+    "It cannot be valid if many people are not telling the truth, even though it is reliable."
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "Why do positivists prefer quantitative data?",
+   "options": [
+    "It shows the meanings people give to their own actions",
+    "It is cheaper to collect than any other kind of data",
+    "It is always more truthful than what people say in interviews",
+    "It can be measured and compared to look for patterns and causes"
+   ],
+   "answer": "D",
+   "tags": [
+    "M9",
+    "none",
+    "M8",
+    "correct"
+   ],
+   "notes": [
+    "Showing the meanings people give their actions is what interpretivists want, and that needs qualitative data.",
+    "Positivists do not choose numbers for being cheap; they want data they can measure and compare.",
+    "Numbers are not always more truthful; people can give false answers to closed questions too.",
+    "Right: positivists want to measure and compare data to find patterns and causes, as in the natural sciences."
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "What is the main ethical criticism of Milgram's obedience experiment?",
+   "options": [
+    "It took place in a laboratory at a university, so the results tell us nothing about real life",
+    "The learner was badly hurt by the electric shocks and was not given any medical help",
+    "Participants were deceived, so they could not give informed consent, and some were distressed",
+    "Participants were paid to take part, so they felt forced to carry on to the end of the study"
+   ],
+   "answer": "C",
+   "tags": [
+    "M12",
+    "none",
+    "correct",
+    "M12"
+   ],
+   "notes": [
+    "Being in a laboratory is a validity problem about real life, not an ethical one.",
+    "The learner was an actor and the shocks were fake, so nobody was actually hurt by them.",
+    "Right: participants were deceived, so they could not give informed consent, and some became very distressed.",
+    "Payment is not the main criticism; the main ethical problem was deception, which meant there was no informed consent."
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "Zimbardo's Stanford Prison Experiment was planned to last two weeks. What happened?",
+   "options": [
+    "It was extended to a month because the results were so useful",
+    "It was stopped on the first day because nobody would act as a guard",
+    "It ran for two weeks, but the results were never published",
+    "It was stopped after six days because of how the 'guards' treated the 'prisoners'"
+   ],
+   "answer": "D",
+   "tags": [
+    "none",
+    "none",
+    "none",
+    "correct"
+   ],
+   "notes": [
+    "It was not extended; it was planned for two weeks but stopped early because of how the \"guards\" behaved.",
+    "People did act as guards, and far too harshly; the experiment was stopped after six days.",
+    "It did not run the full two weeks; it was stopped after six days because of how the guards treated the prisoners.",
+    "Right: Zimbardo stopped it after six days because the \"guards\" treated the \"prisoners\" so badly."
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "Why might the findings of a laboratory experiment lack validity?",
+   "options": [
+    "People may not behave as they normally would in an artificial situation",
+    "The researcher cannot control any of the variables",
+    "Experiments can only produce qualitative data",
+    "It is hard for another researcher to repeat the experiment"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "none",
+    "M9",
+    "M8"
+   ],
+   "notes": [
+    "Right: in an artificial setting people may not act as they normally would, so the findings may not be valid.",
+    "In a laboratory the researcher can control the variables; that is the main point of an experiment.",
+    "Experiments usually produce quantitative data, numbers that can be measured and compared.",
+    "Lab experiments are easy to repeat, which makes them reliable; the problem is validity, not reliability."
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "A researcher needs to compare the answers of 2,000 people quickly. Which type of question should she mainly use, and why?",
+   "options": [
+    "Open questions, because the answers can be counted and compared",
+    "Closed questions, because people can explain what they mean",
+    "Closed questions, because the answers can be counted and compared",
+    "Open questions, because people can explain what they mean"
+   ],
+   "answer": "C",
+   "tags": [
+    "M9",
+    "M9",
+    "correct",
+    "M9"
+   ],
+   "notes": [
+    "Open questions give answers in people's own words, which are hard to count; closed questions can be counted.",
+    "Closed questions limit people to set answers, so they cannot explain; their strength is easy counting.",
+    "Right: closed questions give answers that can be counted and compared quickly, which suits 2,000 people.",
+    "Open questions let people explain, but 2,000 detailed answers would be slow to compare."
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "1,000 questionnaires are posted out and 150 come back. Why does this matter?",
+   "options": [
+    "The people who replied may not be typical of the whole sample",
+    "150 answers are too few to add up accurately",
+    "The questions must have been too difficult",
+    "The questionnaire can no longer be repeated"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M14",
+    "none",
+    "M8"
+   ],
+   "notes": [
+    "Right: with a low response rate, the people who replied may not be typical, so the results may not be representative.",
+    "150 answers can be added up accurately; the problem is whether those 150 people are typical of everyone.",
+    "We cannot tell the questions were too difficult; many people simply do not return postal questionnaires.",
+    "The questionnaire can still be repeated; the problem is that the people who replied may not be typical."
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Why is a survey often described as a 'snapshot'?",
+   "options": [
+    "It uses photographs of people as one of its main sources of evidence",
+    "It only asks a small number of questions, so it gives a small picture",
+    "It shows what people said at one moment, so it cannot show change over time",
+    "It is finished more quickly than any other method a sociologist can use"
+   ],
+   "answer": "C",
+   "tags": [
+    "M6",
+    "M6",
+    "correct",
+    "M6"
+   ],
+   "notes": [
+    "\"Snapshot\" does not mean photographs; it means the survey captures what people said at one moment in time.",
+    "\"Snapshot\" is not about the number of questions; it means a survey shows one moment, so it cannot show change.",
+    "Right: a survey shows what people said at one moment, so it cannot show how things change over time.",
+    "\"Snapshot\" is not about speed; it means the survey captures one moment, not change over time."
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "What is the strongest reason for choosing unstructured interviews?",
+   "options": [
+    "People can explain things in their own words, which gives detailed and valid data",
+    "The answers are easy to turn into statistics",
+    "Every person is asked the same questions in the same order",
+    "A large number of people can be interviewed in a short time"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M9",
+    "M8",
+    "none"
+   ],
+   "notes": [
+    "Right: unstructured interviews let people explain in their own words, giving detailed, valid qualitative data.",
+    "Unstructured interviews give detailed words, which are hard to turn into statistics; structured interviews do that better.",
+    "Asking the same questions in the same order describes structured interviews, not unstructured ones.",
+    "Unstructured interviews take a long time each, so you cannot interview many people quickly."
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "In interviews about bullying, pupils give different answers to a teacher than they give to a researcher their own age. What does this show?",
+   "options": [
+    "The observer effect",
+    "The halo effect",
+    "Interviewer bias",
+    "A low response rate"
+   ],
+   "answer": "C",
+   "tags": [
+    "M13",
+    "M13",
+    "correct",
+    "M10"
+   ],
+   "notes": [
+    "The observer effect is about being watched; here, who the interviewer is changes the answers, which is interviewer bias.",
+    "The halo effect is a good first impression colouring an observer's judgement; here the interviewer is affecting answers.",
+    "Right: the answers change depending on who asks, so the interviewer is affecting the answers, which is interviewer bias.",
+    "A low response rate is about people not replying; here pupils did reply, but their answers changed."
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "Why are structured interviews more reliable than unstructured interviews?",
+   "options": [
+    "The interviewer is free to follow up any interesting answers in more depth",
+    "People are more likely to tell the truth to an interviewer they have met",
+    "The same questions are asked in the same way, so the research can be repeated",
+    "They take much longer to carry out, so the interviewer gets to know people"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "M8",
+    "correct",
+    "none"
+   ],
+   "notes": [
+    "Following up answers in depth is a strength of unstructured interviews, and it makes them harder to repeat.",
+    "Telling the truth is about validity, not reliability, and structured interviews are not about getting to know people.",
+    "Right: structured interviews ask the same questions in the same way, so another researcher can repeat them and compare results.",
+    "Structured interviews are usually quicker, not longer, and getting to know people is not what makes research reliable."
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "James Patrick joined a Glasgow gang without telling its members he was a researcher. Which method is this?",
+   "options": [
+    "Covert participant observation",
+    "Overt non-participant observation",
+    "Overt participant observation",
+    "Covert non-participant observation"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M11",
+    "M11",
+    "M11"
+   ],
+   "notes": [
+    "Right: Patrick joined the gang (participant) and kept his research secret (covert), so this is covert participant observation.",
+    "Patrick did not tell the gang (covert) and joined in (participant), so it was neither overt nor non-participant.",
+    "He joined in, so it was participant, but he kept it secret, so it was covert, not overt.",
+    "He kept it secret, so it was covert, but he joined the gang, so it was participant, not non-participant."
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "What is the main ethical problem with covert observation?",
+   "options": [
+    "The people being studied may change their behaviour",
+    "The people being studied cannot give informed consent",
+    "The researcher has to take notes in secret",
+    "The research takes a long time to complete"
+   ],
+   "answer": "B",
+   "tags": [
+    "M12",
+    "correct",
+    "M12",
+    "M12"
+   ],
+   "notes": [
+    "People changing their behaviour is a validity problem, and covert observation actually helps to avoid it.",
+    "Right: in covert observation people do not know they are being studied, so they cannot give informed consent.",
+    "Taking notes in secret is a practical problem; the ethical problem is that people cannot give informed consent.",
+    "Time is a practical problem, not an ethical one; the ethical issue is the lack of informed consent."
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "A class behaves much better than usual while an inspector sits at the back taking notes. What is this an example of?",
+   "options": [
+    "The halo effect",
+    "Interviewer bias",
+    "The observer effect",
+    "A self-fulfilling prophecy"
+   ],
+   "answer": "C",
+   "tags": [
+    "M13",
+    "M13",
+    "correct",
+    "M15"
+   ],
+   "notes": [
+    "The halo effect is a good impression colouring an observer's judgement; here the class changes because it is watched.",
+    "Interviewer bias happens in interviews; here the class behaves differently because an observer is watching.",
+    "Right: the class behaves better because it knows it is being watched, which is the observer effect.",
+    "A self-fulfilling prophecy is when people live up to a label over time; here the class changes because it is watched."
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "An observer already thinks one pupil is 'a good student', and so records that pupil's unclear behaviour as positive. What is this called?",
+   "options": [
+    "The horn effect",
+    "Attrition",
+    "The observer effect",
+    "The halo effect"
+   ],
+   "answer": "D",
+   "tags": [
+    "M13",
+    "M10",
+    "M13",
+    "correct"
+   ],
+   "notes": [
+    "The horn effect is the opposite: a bad first impression makes the observer see behaviour negatively.",
+    "Attrition is when people drop out of a longitudinal study; it is not about how an observer records behaviour.",
+    "The observer effect is about the people being watched changing; here it is the observer's judgement that is biased.",
+    "Right: the halo effect is when a good first impression makes an observer see someone's behaviour positively."
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "William Whyte called the neighbourhood he studied 'Cornerville', which was not its real name. Why?",
+   "options": [
+    "To protect the identity of the people who lived there",
+    "Because he never found out its real name",
+    "To make the book easier to sell",
+    "Because the study was carried out covertly"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "none",
+    "M12",
+    "M11"
+   ],
+   "notes": [
+    "Right: using a made-up name (a pseudonym) protects the identity of the people who lived there.",
+    "Whyte lived there, so he knew the real name; he used \"Cornerville\" to keep the area anonymous.",
+    "The name was not about selling books; changing it is an ethical step to protect people's identities.",
+    "Changing a name protects people whether a study is covert or overt; Whyte's reason was to protect identities."
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "Margaret Mead's 'Coming of Age in Samoa' (1928) is best described as which kind of research?",
+   "options": [
+    "A longitudinal survey",
+    "A postal questionnaire",
+    "A laboratory experiment",
+    "Ethnography"
+   ],
+   "answer": "D",
+   "tags": [
+    "M10",
+    "M10",
+    "M10",
+    "correct"
+   ],
+   "notes": [
+    "Mead did not follow people over years with a survey; she lived among Samoans and observed their way of life.",
+    "Mead did not post questionnaires; she lived with the people and observed and described their way of life.",
+    "Mead did not work in a laboratory; she studied people in their own community, which is ethnography.",
+    "Right: Mead lived among Samoans to observe and describe their way of life, which is ethnography."
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "A researcher studying one school uses observation, interviews and exam results together to check her findings against each other. What is this called?",
+   "options": [
+    "A pilot study",
+    "Triangulation",
+    "Generalisation",
+    "Sampling"
+   ],
+   "answer": "B",
+   "tags": [
+    "M10",
+    "correct",
+    "M10",
+    "M10"
+   ],
+   "notes": [
+    "A pilot study is a small trial run before research; using several methods to check findings is triangulation.",
+    "Right: triangulation means using several methods together to check that the findings agree.",
+    "Generalisation means applying findings to a wider group; checking findings with several methods is triangulation.",
+    "Sampling means choosing who to study; using several methods to check findings is triangulation."
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "A researcher needs a head teacher's permission before she can study pupils in a school. What is the head teacher acting as?",
+   "options": [
+    "A gatekeeper",
+    "A cohort",
+    "A participant observer",
+    "A respondent"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M10",
+    "M11",
+    "M10"
+   ],
+   "notes": [
+    "Right: a gatekeeper controls access, like a head teacher deciding whether research can happen in a school.",
+    "A cohort is a group of people studied over time; the person who gives permission is a gatekeeper.",
+    "A participant observer is a researcher who joins in; the head teacher giving permission is a gatekeeper.",
+    "A respondent is someone who answers research questions; the person who controls access is a gatekeeper."
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "What can a longitudinal study show that a one-off survey cannot?",
+   "options": [
+    "What a large number of people think at one moment",
+    "How people behave when they do not know they are watched",
+    "How the lives of the same people change over time",
+    "What caused the results of an experiment"
+   ],
+   "answer": "C",
+   "tags": [
+    "M10",
+    "M11",
+    "correct",
+    "M10"
+   ],
+   "notes": [
+    "What many people think at one moment is what a one-off survey shows; a longitudinal study follows change over time.",
+    "Studying people without them knowing is covert observation, not a longitudinal study.",
+    "Right: a longitudinal study follows the same people over time, so it can show how their lives change.",
+    "Finding causes is what experiments try to do; a longitudinal study shows change in the same people over time."
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "Some of the children filmed for 'Seven Up!' in 1964 refused to take part in later programmes. What is this problem called?",
+   "options": [
+    "Triangulation",
+    "Attrition",
+    "The observer effect",
+    "Interviewer bias"
+   ],
+   "answer": "B",
+   "tags": [
+    "M10",
+    "correct",
+    "M13",
+    "M13"
+   ],
+   "notes": [
+    "Triangulation is using several methods to check findings; people dropping out of a study is attrition.",
+    "Right: attrition is when people drop out of a longitudinal study, which can make the group less representative.",
+    "The observer effect is people changing behaviour when watched; children refusing to take part is attrition.",
+    "Interviewer bias is the interviewer affecting answers; children dropping out of the study is attrition."
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "Why is it hard to generalise from 'Seven Up!'?",
+   "options": [
+    "It began in 1964, which is too long ago for it to tell us anything about people's lives",
+    "It followed only 14 children, chosen by the programme makers, and only four were girls",
+    "It only collected quantitative data, so we do not know what the children thought",
+    "The children did not know they were being filmed, so they could not give consent"
+   ],
+   "answer": "B",
+   "tags": [
+    "M14",
+    "correct",
+    "M9",
+    "M11"
+   ],
+   "notes": [
+    "Being old does not stop a study being useful; the problem is its small, unrepresentative sample.",
+    "Right: 14 children chosen by the programme makers, with only four girls, is too small and unrepresentative to generalise from.",
+    "Seven Up! filmed the children talking about their lives, which gives qualitative data, not only numbers.",
+    "The children knew they were being filmed; the problem with generalising is the small, unrepresentative sample."
+   ]
+  }
+ ],
+ "misconceptions": [
+  {
+   "id": "M1",
+   "name": "Mixing up which theory or thinker said what",
+   "explanation": "Each perspective looks at society in its own way: functionalists see shared values, Marxists see class, feminists see gender, interactionists see labels and meanings, and the New Right sees markets and personal responsibility. If you give one theory's idea to another, your answer will be wrong even if the idea is real. Learn one key idea and one key term for each perspective and thinker."
+  },
+  {
+   "id": "M2",
+   "name": "Seeing only one person, not the pattern",
+   "explanation": "Sociologists look for patterns across society, not just one person's choices. Mills called this the sociological imagination: linking a person's private trouble to a public issue that affects many people. Durkheim made the same point with social facts, such as a school's absence rate staying almost the same year after year."
+  },
+  {
+   "id": "M3",
+   "name": "Thinking \"conflict\" just means arguing or fighting",
+   "explanation": "In sociology, a conflict perspective does not mean people are always angry or fighting. It means society is made up of groups whose interests are opposed, such as owners and workers for Marx, or men and women for feminists. A consensus perspective, like functionalism, says society works because people share values."
+  },
+  {
+   "id": "M4",
+   "name": "Thinking class is about money, fame or job title",
+   "explanation": "For Marx, your class depends on what you own, not how much you earn. The bourgeoisie own the means of production (the factories, land and machines), and the proletariat sell their labour for a wage. A very well-paid worker is still proletariat if they do not own the business."
+  },
+  {
+   "id": "M5",
+   "name": "Thinking exploitation means being treated cruelly",
+   "explanation": "For Marx, exploitation is not about a nasty boss or breaking the law. It means owners keep part of the value that workers' labour creates, as profit. A kind, generous owner who pays well is still exploiting workers in Marx's sense."
+  },
+  {
+   "id": "M6",
+   "name": "Using the everyday meaning of a key term",
+   "explanation": "Many sociology terms sound like ordinary words but have a special meaning. For example, a survey is a \"snapshot\" because it captures one moment in time, not because it uses photos, and value consensus means broad agreement about what matters, not a vote. When you see a key term, use its sociology definition, not its everyday meaning."
+  },
+  {
+   "id": "M7",
+   "name": "Picking evidence or criticism that does not test the claim",
+   "explanation": "To challenge a claim, you need evidence that would be unlikely if the claim were true. For meritocracy (the idea that people succeed through ability and effort), private school pupils getting far more top jobs is a challenge, because it suggests background matters. A criticism must also fit what the sociologist actually said."
+  },
+  {
+   "id": "M8",
+   "name": "Mixing up reliability and validity",
+   "explanation": "Reliability means that if the research is repeated in the same way, it gets the same results. Validity means the research gives a true picture of what it is meant to measure. Research can be reliable but not valid, for example a questionnaire that gets the same answers every time when people are not telling the truth."
+  },
+  {
+   "id": "M9",
+   "name": "Mixing up quantitative and qualitative research",
+   "explanation": "Quantitative data is numbers that can be counted and compared, which positivists prefer because they want to find patterns and causes. Qualitative data is words and meanings, which interpretivists prefer because they want to understand how people see their own lives. Closed questions and structured interviews give quantitative data; open questions and unstructured interviews give qualitative data."
+  },
+  {
+   "id": "M10",
+   "name": "Mixing up the names of research steps and ideas",
+   "explanation": "Each research word names one specific thing. A pilot study is a small trial run; triangulation is using several methods to check findings; a gatekeeper is someone who controls access; attrition is people dropping out of a longitudinal study. An aim says what you want to find out, while a hypothesis is a statement you can test."
+  },
+  {
+   "id": "M11",
+   "name": "Mixing up covert, overt, participant and non-participant",
+   "explanation": "Covert means the people being studied do not know they are being researched; overt means they do know. Participant means the researcher joins in with the group; non-participant means they watch from outside. James Patrick's study of a Glasgow gang was covert participant observation."
+  },
+  {
+   "id": "M12",
+   "name": "Mixing up ethical problems with other problems",
+   "explanation": "Ethics is about how research treats people: harm, deception, informed consent (agreeing to take part knowing what it involves) and keeping identities private. Other problems are about validity (is it true?) or practical issues (time, cost and access). For example, people changing their behaviour is a validity problem, not an ethical one."
+  },
+  {
+   "id": "M13",
+   "name": "Mixing up the effects and biases in research",
+   "explanation": "The observer effect is when people change their behaviour because they know they are being watched. Interviewer bias is when the interviewer affects the answers people give. The halo effect is when a good first impression makes an observer see someone positively, and the horn effect is the opposite."
+  },
+  {
+   "id": "M14",
+   "name": "Thinking more answers always means better research",
+   "explanation": "What matters is not only how many people take part but whether they are typical of the whole group being studied, which is called being representative. If only some kinds of people reply or are chosen, you cannot generalise (apply the findings to everyone), however many answers you get."
+  },
+  {
+   "id": "M15",
+   "name": "Mixing up linked key terms within one theory",
+   "explanation": "Each theory has linked terms that are easy to swap. For Marx, the infrastructure (economic base) is how goods are produced, such as factories and machines, while the superstructure is built on top of it, such as schools, law and beliefs. For interactionists, master status is when one label takes over how others see someone, while a self-fulfilling prophecy is when that person starts to act like the label."
+  }
+ ]
+}

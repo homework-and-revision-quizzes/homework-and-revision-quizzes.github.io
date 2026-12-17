@@ -159,7 +159,7 @@
     if (data.intro) nodes.push(h('p', { text: data.intro }));
     nodes.push(
       h('p', { text: 'This is a self-test for revision. It is not an exam, and nothing you do here is sent to anyone.' }),
-      h('p', { text: 'Each answer option that is not the correct one was written to show a particular misunderstanding. When you submit, you will see which ideas your answers point to, with an explanation of each. Then you get a second go at those ideas.' }),
+      h('p', { text: 'Most of the wrong options were written to show a particular misunderstanding. When you submit, you will see which ideas your answers point to, with an explanation of each. Then you get a second go at those ideas.' }),
       h('p', { text: 'There is no time limit, and you will not see any feedback until you submit.' })
     );
 

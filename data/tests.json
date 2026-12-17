@@ -23,6 +23,18 @@
         "misconceptions": 15,
         "followups": 0
       }
+    },
+    {
+      "id": "y10-sociology",
+      "file": "data/y10-sociology.json",
+      "title": "Year 10 Sociology",
+      "expect": {
+        "questions": 50,
+        "sections": 2,
+        "topics": 13,
+        "misconceptions": 15,
+        "followups": 0
+      }
     }
   ]
 }
