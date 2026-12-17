@@ -155,7 +155,7 @@
     "correct",
     "M1",
     "M2",
-    "M8"
+    "M18"
    ],
    "notes": [
     "The precepts are what reason grasps of the eternal law, so their source has the better claim to come first.",
@@ -177,7 +177,7 @@
    "tags": [
     "M1",
     "correct",
-    "M8",
+    "M18",
     "M1"
    ],
    "notes": [
@@ -246,7 +246,7 @@
    "tags": [
     "correct",
     "M8",
-    "M8",
+    "M18",
     "none"
    ],
    "notes": [
@@ -315,7 +315,7 @@
    "tags": [
     "M3",
     "correct",
-    "M8",
+    "M18",
     "M3"
    ],
    "notes": [
@@ -406,7 +406,7 @@
    "answer": "A",
    "tags": [
     "correct",
-    "M8",
+    "M17",
     "M3",
     "none"
    ],
@@ -798,8 +798,8 @@
    "tags": [
     "correct",
     "M6",
-    "M8",
-    "M8"
+    "M18",
+    "M17"
    ],
    "notes": [
     "The rule is tested by utility, and then the act is judged by the rule.",
@@ -819,10 +819,10 @@
    ],
    "answer": "B",
    "tags": [
-    "M8",
+    "M17",
     "correct",
     "none",
-    "M8"
+    "M17"
    ],
    "notes": [
     "It is the other way round: Kant allows no exceptions to the duty not to lie.",
@@ -844,7 +844,7 @@
    "tags": [
     "M7",
     "M6",
-    "M8",
+    "M17",
     "correct"
    ],
    "notes": [
@@ -1026,9 +1026,9 @@
    ],
    "answer": "B",
    "tags": [
-    "M8",
+    "M17",
     "correct",
-    "M8",
+    "M18",
     "M7"
    ],
    "notes": [
@@ -1050,7 +1050,7 @@
    "answer": "C",
    "tags": [
     "M9",
-    "M8",
+    "M18",
     "correct",
     "M7"
    ],
@@ -1212,8 +1212,8 @@
    "tags": [
     "correct",
     "M3",
-    "M8",
-    "M8"
+    "M18",
+    "M18"
    ],
    "notes": [
     "No blanket answer: love decides each case, and persons come before rules.",
@@ -1304,7 +1304,7 @@
    "tags": [
     "M14",
     "M14",
-    "M8",
+    "M19",
     "correct"
    ],
    "notes": [
@@ -1397,7 +1397,7 @@
     "correct",
     "M15",
     "M15",
-    "M8"
+    "M15"
    ],
    "notes": [
     "The ego manages between the id's wants, the super-ego's rules and the real world.",
@@ -1417,7 +1417,7 @@
    ],
    "answer": "D",
    "tags": [
-    "M8",
+    "M19",
     "M15",
     "M15",
     "correct"
@@ -1442,7 +1442,7 @@
    "tags": [
     "M14",
     "M15",
-    "M8",
+    "M19",
     "correct"
    ],
    "notes": [
@@ -1466,7 +1466,7 @@
     "M15",
     "correct",
     "M15",
-    "M8"
+    "M19"
    ],
    "notes": [
     "Huck's guilt is exactly what a super-ego would produce; the question is whether it is right.",
@@ -1487,9 +1487,9 @@
    "answer": "C",
    "tags": [
     "none",
-    "M8",
+    "M19",
     "correct",
-    "M8"
+    "M19"
    ],
    "notes": [
     "The view says conscience is not one thing, not that people have no moral sense or integrity.",
@@ -1650,7 +1650,7 @@
     "M8",
     "M12",
     "correct",
-    "M8"
+    "M18"
    ],
    "notes": [
     "Adding up happiness is utilitarian reasoning; natural law argues from purpose.",
@@ -1672,7 +1672,7 @@
    "tags": [
     "correct",
     "M3",
-    "M8",
+    "M18",
     "M3"
    ],
    "notes": [
@@ -1694,7 +1694,7 @@
    "answer": "D",
    "tags": [
     "M8",
-    "M8",
+    "M18",
     "M4",
     "correct"
    ],
@@ -1716,7 +1716,7 @@
    ],
    "answer": "C",
    "tags": [
-    "M8",
+    "M17",
     "none",
     "correct",
     "M7"
@@ -1740,9 +1740,9 @@
    "answer": "C",
    "tags": [
     "M6",
-    "M8",
+    "M16",
     "correct",
-    "M8"
+    "M18"
    ],
    "notes": [
     "That is act utilitarianism, judging this one act by its own results.",
@@ -1813,8 +1813,8 @@
   },
   {
    "id": "M8",
-   "name": "Giving one theory's idea to another theory",
-   "explanation": "You have put an idea from one theory or thinker into another. Check who says it: outcomes decide for utilitarians and for Fletcher; duty and reason decide for Kant; precepts and telos belong to Aquinas."
+   "name": "Bringing results into a theory that judges by duty or purpose",
+   "explanation": "Kant and Aquinas do not decide right and wrong by what happens next. For Kant, an act is judged by the motive of duty and the categorical imperative. For Aquinas, it is judged against the precepts that reason draws from human purpose. Happiness, harm and results are the utilitarian's measure, and the most loving outcome is Fletcher's."
   },
   {
    "id": "M9",
@@ -1855,6 +1855,21 @@
    "id": "M16",
    "name": "Sexual ethics: mixing up the terms, or the kinds of reason",
    "explanation": "Premarital sex is before marriage; extramarital sex is by a married person outside it. Reasons for a teaching can come from revelation, nature, covenant or society, and only some of them need belief in God. Asking what the law should allow is a different question from asking what is morally right."
+  },
+  {
+   "id": "M17",
+   "name": "Taking results out of a theory that judges by them",
+   "explanation": "Utilitarianism and situation ethics are teleological: the outcome decides. An act utilitarian looks at the results of each act, and a rule utilitarian's rules are justified by their results. Fletcher's test is the most loving outcome. Saying they ignore consequences, or keep duties that can never be broken, gives them Kant's idea."
+  },
+  {
+   "id": "M18",
+   "name": "Using another theory's test",
+   "explanation": "Each theory has its own test. Aquinas asks whether the act fits the precepts drawn from human purpose. Fletcher asks what is most loving for the people involved. Bentham and Mill ask what produces the greatest happiness. Kant asks whether the maxim can be universalised and whether people are treated as ends. Check that the test matches the thinker."
+  },
+  {
+   "id": "M19",
+   "name": "Mixing up Aquinas' and Freud's accounts of conscience",
+   "explanation": "For Aquinas, conscience is reason at work: synderesis is our inborn grasp that good is to be done, and conscientia applies it to a situation. For Freud, the super-ego holds standards learned from parents and society, and the guilt it produces works largely unconsciously, not by reasoning. Other thinkers, such as Fromm, give their own accounts. Check whose account an idea belongs to."
   }
  ],
  "followups": [
@@ -2211,7 +2226,7 @@
   {
    "id": "F15",
    "n": 87,
-   "misconception": "M8",
+   "misconception": "M18",
    "stem": "‘Could everyone act on this maxim without contradiction?’ Whose test is this?",
    "options": [
     "Kant",
@@ -2222,9 +2237,9 @@
    "answer": "A",
    "tags": [
     "correct",
-    "M8",
-    "M8",
-    "M8"
+    "M18",
+    "M18",
+    "M18"
    ],
    "notes": [
     "This is the universal law formula of the categorical imperative.",
@@ -2236,7 +2251,7 @@
   {
    "id": "F16",
    "n": 88,
-   "misconception": "M8",
+   "misconception": "M18",
    "stem": "Which thinker judges an act by whether it fits the purpose of human nature?",
    "options": [
     "Kant",
@@ -2246,10 +2261,10 @@
    ],
    "answer": "C",
    "tags": [
-    "M8",
-    "M8",
+    "M18",
+    "M18",
     "correct",
-    "M8"
+    "M18"
    ],
    "notes": [
     "Kant judges by duty and whether the maxim can be universalised.",
@@ -2656,6 +2671,156 @@
     "Adultery is extramarital sex; neither of them is married yet.",
     "Cohabitation means an unmarried couple living together.",
     "Premarital means before marriage."
+   ]
+  },
+  {
+   "id": "F33",
+   "n": 105,
+   "misconception": "M8",
+   "stem": "Why would Aquinas say lying is wrong, even when a lie would make everyone happier?",
+   "options": [
+    "Because lies usually cause more unhappiness in the long run",
+    "Because it breaks a precept drawn from human purpose",
+    "Because people are usually hurt when lies are found out",
+    "Because the Church has handed down a rule against it"
+   ],
+   "answer": "B",
+   "tags": [
+    "M8",
+    "correct",
+    "M8",
+    "M1"
+   ],
+   "notes": [
+    "That is a reason from results, which is how a utilitarian argues. Aquinas judges the act itself.",
+    "Natural law judges the act against the precepts, which come from our purpose, not from the results.",
+    "Harm caused by being found out is a result. Aquinas does not judge by results.",
+    "Natural law is not a list of rules handed down. The precepts are what reason grasps."
+   ]
+  },
+  {
+   "id": "F34",
+   "n": 106,
+   "misconception": "M8",
+   "stem": "A nurse tells a patient the truth about his illness because it is her duty, though it upsets him. What would Kant say?",
+   "options": [
+    "It is wrong, because it causes him more pain than pleasure",
+    "It is right only if he ends up better off for knowing",
+    "It has moral worth, because she acts from duty",
+    "It has moral worth only if she also wants to tell him"
+   ],
+   "answer": "C",
+   "tags": [
+    "M8",
+    "M8",
+    "correct",
+    "M4"
+   ],
+   "notes": [
+    "Weighing pain and pleasure is utilitarian. Kant does not judge by results.",
+    "That makes the result decide. For Kant the motive of duty is what counts.",
+    "For Kant an act done from duty has moral worth, whatever its results.",
+    "Kant says inclination adds nothing. Acting from duty is what gives moral worth."
+   ]
+  },
+  {
+   "id": "F35",
+   "n": 107,
+   "misconception": "M17",
+   "stem": "What makes an act right for Bentham?",
+   "options": [
+    "It produces the greatest balance of pleasure over pain",
+    "It follows a duty that holds whatever the results",
+    "It is done with a good motive, whatever happens next",
+    "Most of the people affected vote in favour of it"
+   ],
+   "answer": "A",
+   "tags": [
+    "correct",
+    "M17",
+    "M17",
+    "M7"
+   ],
+   "notes": [
+    "Bentham judges each act by its results: the pleasure and pain it causes.",
+    "A duty that holds whatever the results is Kant's idea. For Bentham, results decide.",
+    "Judging by motive is Kant's approach. Bentham looks at the consequences.",
+    "Utilitarianism is not a vote. It counts everyone's pleasure and pain equally."
+   ]
+  },
+  {
+   "id": "F36",
+   "n": 108,
+   "misconception": "M17",
+   "stem": "How does Fletcher decide whether an act is right?",
+   "options": [
+    "Love is the right motive, so the results do not matter",
+    "Some acts are always wrong, so love works within them",
+    "Anything is right if the person means well",
+    "It is right if it brings about the most loving outcome"
+   ],
+   "answer": "D",
+   "tags": [
+    "M17",
+    "M17",
+    "M3",
+    "correct"
+   ],
+   "notes": [
+    "Fletcher is teleological: what matters is the most loving outcome, so results count.",
+    "For Fletcher, no act is always wrong. Love is the only absolute.",
+    "Agape is not just meaning well. It is a choice to seek the other's good, and the outcome must be loving.",
+    "Situation ethics judges by the end: the most loving outcome for the people involved."
+   ]
+  },
+  {
+   "id": "F37",
+   "n": 109,
+   "misconception": "M19",
+   "stem": "Which of these is Aquinas' view of conscience, not Freud's?",
+   "options": [
+    "Rules we took in from our parents when we were young",
+    "Guilt from the super-ego when we break its standards",
+    "Reason working out what is right in a situation",
+    "A voice from God telling us what to do"
+   ],
+   "answer": "C",
+   "tags": [
+    "M19",
+    "M19",
+    "correct",
+    "M14"
+   ],
+   "notes": [
+    "Standards taken in from parents are Freud's super-ego.",
+    "The super-ego is Freud's idea. Aquinas does not explain conscience as guilt.",
+    "For Aquinas, conscience is reason applying what we know of good to a situation.",
+    "Aquinas does not see conscience as a voice. It is reason at work."
+   ]
+  },
+  {
+   "id": "F38",
+   "n": 110,
+   "misconception": "M19",
+   "stem": "Someone feels guilty about missing church, though they no longer believe. Which account explains this best?",
+   "options": [
+    "Aquinas: synderesis tells them that good is to be done",
+    "Freud: the super-ego still holds standards learned in childhood",
+    "Aquinas: reason has correctly judged that missing church is wrong",
+    "Freud: the id is punishing them for a wrong desire"
+   ],
+   "answer": "B",
+   "tags": [
+    "M19",
+    "correct",
+    "M19",
+    "M15"
+   ],
+   "notes": [
+    "Synderesis is a grasp of good in general. It does not explain guilt about a rule they no longer accept.",
+    "Freud says guilt can come from standards we learned young, even when our reason has moved on.",
+    "They no longer believe, so their reason is not judging it wrong. This fits Freud better.",
+    "The id is desire. It is the super-ego that produces guilt."
    ]
   }
  ]

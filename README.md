@@ -69,7 +69,7 @@ Anyone with the link can read the data file, including the answers. That's fine 
    {
      "tests": [
        { "id": "y13-ethics", "file": "data/y13-ethics.json",
-         "expect": { "questions": 72, "sections": 8, "topics": 16, "misconceptions": 16, "followups": 32 } },
+         "expect": { "questions": 72, "sections": 8, "topics": 16, "misconceptions": 19, "followups": 38 } },
        { "id": "y12-ethics", "file": "data/y12-ethics.json", "title": "Year 12 Ethics",
          "expect": { "questions": 50 } }
      ]
